@@ -1,0 +1,1648 @@
+.careers-page {
+  --career-ink: #141312;
+  --career-muted: #686663;
+  --career-blue: #7d007d;
+  background: #f7f6f3;
+  color: var(--career-ink);
+}
+
+.careers-page .container {
+  max-width: 1653px;
+}
+
+.careers-section {
+  padding: 76px 0;
+}
+
+.careers-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.62fr;
+  align-items: end;
+  gap: 40px;
+  padding: 54px 0 26px;
+}
+
+.careers-intro h1 {
+  max-width: 700px;
+  margin: 0;
+  font-size: clamp(2.8rem, 5.2vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.careers-intro h1 span {
+  color: #6B6560;
+  font-weight: 400;
+}
+
+.careers-intro p {
+  max-width: 380px;
+  margin: 0 0 4px;
+  color: var(--career-muted);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.careers-hero-image {
+  height: clamp(300px, 43vw, 560px);
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.careers-hero-image img,
+.careers-story-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.careers-section-heading {
+  max-width: 550px;
+  margin-bottom: 28px;
+}
+
+.careers-section-heading .eyebrow,
+.careers-cta .eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--career-muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.careers-section-heading h2,
+.careers-story-copy h2,
+.careers-cta h2 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.careers-section-heading p,
+.careers-story-copy p {
+  margin: 0;
+  color: var(--career-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.careers-values {
+  padding-top: 64px;
+}
+
+.careers-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.careers-value-card {
+  min-height: 220px;
+  padding: 22px;
+  border-radius: 15px;
+}
+
+.careers-value-card:nth-child(1) {
+  background: #fff;
+}
+
+.careers-value-card:nth-child(2) {
+  background: #f7f6f3;
+}
+
+.careers-value-card:nth-child(3) {
+  background: rgba(184, 155, 105, 0.18);
+}
+
+.careers-value-card:nth-child(4) {
+  background: #252525;
+  color: #fff;
+}
+
+.careers-value-icon {
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 26px;
+  border: 1px solid rgba(37, 37, 37, 0.12);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.65);
+  color: var(--career-blue);
+  font-size: 16px;
+}
+
+.careers-value-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.careers-value-card p {
+  margin: 0;
+  color: var(--career-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.careers-value-card:nth-child(4) p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.careers-story {
+  display: grid;
+  grid-template-columns: 0.72fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.careers-story-copy p {
+  max-width: 390px;
+  margin-bottom: 24px;
+}
+
+.careers-story-image {
+  height: 390px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.careers-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--career-blue);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.careers-button:hover,
+.careers-button:focus-visible {
+  transform: translateY(-2px);
+  background: #6a213e;
+  color: #fff;
+}
+
+.careers-openings {
+  padding-top: 54px;
+}
+
+.careers-openings-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.careers-openings-heading .careers-section-heading {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.careers-openings-heading #careers-openings-title,
+.careers-section-title {
+  font-family: var(--font-heading, "Familjen Grotesk", sans-serif) !important;
+  font-size: 46px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  line-height: 50px !important;
+  text-transform: uppercase !important;
+  color: #141312 !important;
+  margin: 0 !important;
+}
+
+.careers-openings-heading .careers-section-heading .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+
+.careers-search-wrapper {
+  max-width: 860px;
+  margin: 0 auto 36px auto;
+  width: 100%;
+}
+
+.careers-opening-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.careers-opening-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 22px 20px 20px;
+  border: 1px solid rgba(184, 155, 105, 0.4);
+  border-radius: 14px;
+  background: #ffffff;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+  box-sizing: border-box;
+}
+
+.careers-opening-card:hover {
+  transform: translateY(-4px);
+  border-color: #7d007d;
+}
+
+.careers-opening-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 14px;
+  min-height: 82px;
+}
+
+.job-card-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 82px;
+}
+
+.job-card-logo {
+  max-height: 80px;
+  max-width: 230px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.careers-opening-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #252525;
+  margin: 0 0 14px;
+  line-height: 1.35;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+}
+
+.job-details-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+  min-height: 142px;
+  margin-bottom: 16px;
+  padding: 14px 15px;
+  background: #f7f6f3;
+  border-radius: 10px;
+  align-content: space-between;
+  box-sizing: border-box;
+}
+
+@media (max-width: 520px) {
+  .job-details-meta {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    min-height: auto;
+  }
+}
+
+.job-meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12.5px;
+  color: #6B6560;
+  line-height: 1.35;
+}
+
+.job-meta-item i {
+  color: #7d007d;
+  font-size: 12px;
+  width: 14px;
+  text-align: center;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.job-meta-item strong {
+  color: #252525;
+  font-weight: 600;
+  font-size: 12.5px;
+}
+
+.careers-job-btn {
+  margin-top: auto !important;
+  align-self: flex-start !important;
+}
+
+.careers-section-subheading {
+  margin: 54px 0 24px;
+}
+
+.careers-section-subheading h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #252525;
+  margin: 0 0 6px;
+}
+
+.careers-section-subheading p {
+  color: var(--career-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.careers-faq {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+}
+
+.careers-faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.careers-faq-list details {
+  padding: 0 18px;
+  border: 1px solid rgba(231, 225, 218, 0.8);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.careers-faq-list summary {
+  position: relative;
+  padding: 16px 28px 16px 0;
+  color: var(--career-ink);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  list-style: none;
+}
+
+.careers-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.careers-faq-list summary::after {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  color: var(--career-blue);
+  content: "+";
+  font-size: 20px;
+  transform: translateY(-50%);
+}
+
+.careers-faq-list details[open] summary::after {
+  content: "−";
+}
+
+.careers-faq-list details p {
+  margin: 0;
+  padding: 0 0 16px;
+  color: var(--career-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.careers-cta {
+  display: grid;
+  grid-template-columns: 1fr 0.7fr;
+  align-items: center;
+  gap: 36px;
+  padding: 35px;
+  overflow: hidden;
+  border: 1px solid rgba(231, 225, 218, 0.8);
+  border-radius: 18px;
+  background: #f7f6f3;
+}
+
+.careers-cta p {
+  max-width: 450px;
+  margin: 0 0 20px;
+  color: var(--career-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.careers-cta-people {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  transform: rotate(-4deg);
+}
+
+.careers-cta-people img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  border-radius: 14px;
+}
+
+/* Hero Job Search Box */
+.hero-search-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(231, 225, 218, 0.9);
+  
+  margin-bottom: 24px;
+}
+
+.hero-search-box .search-field {
+  flex: 1 1 200px;
+  display: flex;
+}
+
+.hero-search-box .search-field input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e2dbd2;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--career-ink);
+  background: #fdfcfb;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.hero-search-box .search-field input:focus {
+  border-color: #7d007d;
+  
+  background: #ffffff;
+}
+
+.hero-search-box .search-btn::after,
+.hero-search-box .search-btn::before,
+.hero-search-box .search-btn:hover::after,
+.hero-search-box .search-btn:focus-visible::after,
+.hero-search-box .search-btn .button-arrow,
+.hero-search-box .search-btn svg {
+  content: none !important;
+  display: none !important;
+}
+
+.hero-search-box .search-btn,
+.hero-search-box .search-btn.replica-button {
+  height: 50px !important;
+  min-height: 50px !important;
+  width: 175px !important;
+  min-width: 175px !important;
+  max-width: 175px !important;
+  border-radius: 6px !important;
+  padding: 0 24px !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  background: #7d007d !important;
+  border: 1px solid #7d007d !important;
+  color: #ffffff !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), background-color 300ms ease, border-color 300ms ease, box-shadow 300ms ease !important;
+  will-change: transform;
+}
+
+.hero-search-box .search-btn:hover,
+.hero-search-box .search-btn:focus-visible,
+.hero-search-box .search-btn.replica-button:hover,
+.hero-search-box .search-btn.replica-button:focus-visible,
+.replica-button:hover,
+.replica-button:focus-visible,
+.csr-btn-group .replica-button:hover,
+.csr-btn-group .replica-button:focus-visible {
+  background: #6a213e !important;
+  border-color: #6a213e !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+}
+
+.careers-job-btn {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  width: fit-content !important;
+  min-width: 155px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  padding: 0 22px !important;
+  border-radius: 6px !important;
+  background: #7d007d !important;
+  border: 1px solid #7d007d !important;
+  color: #ffffff !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  overflow: hidden !important;
+  margin-top: auto !important;
+  align-self: flex-start !important;
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), background-color 300ms ease, border-color 300ms ease, box-shadow 300ms ease !important;
+  will-change: transform;
+}
+
+.careers-job-btn:hover,
+.careers-job-btn:focus-visible {
+  background: #6a213e !important;
+  border-color: #6a213e !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 24px rgba(75, 19, 79, 0.28) !important;
+}
+
+.careers-job-btn:hover i,
+.careers-job-btn:focus-visible i {
+  transform: translateX(4px) !important;
+}
+
+/* Job Filters - Refined Minimalist Palette */
+.filters {
+  background: #ffffff;
+  border: 1px solid #EAE5E1;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(32, 37, 54, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.filter-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #EAE5E1;
+}
+
+.filter-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.filter-header-icon {
+  color: #7d007d;
+  font-size: 13px;
+}
+
+.filter-header-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #202536;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.filter-total-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: #7d007d;
+  background: #FAF4FC;
+  padding: 2px 7px;
+  border-radius: 20px;
+}
+
+.filter-clear-btn {
+  background: none;
+  border: none;
+  color: #777784;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.filter-clear-btn:hover {
+  color: #7d007d;
+  background-color: #FAF4FC;
+}
+
+/* Active Filter Chips */
+.filter-active-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #EAE5E1;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #FAF4FC;
+  border: 1px solid rgba(149, 0, 168, 0.18);
+  color: #7d007d;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 8px 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.02em;
+}
+
+.filter-chip button {
+  background: none;
+  border: none;
+  color: #7d007d;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  opacity: 0.75;
+  transition: opacity 0.15s ease;
+}
+
+.filter-chip button:hover {
+  opacity: 1;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #EAE5E1;
+}
+
+.filter-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.filter-item br {
+  display: none;
+}
+
+/* Filter Item Header (Collapsible Toggle) */
+.filter-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 8px 8px;
+  margin: 0 -8px;
+  border-radius: 8px;
+  user-select: none;
+  transition: background-color 0.16s ease;
+}
+
+.filter-item-header:hover {
+  background-color: #FAF4FC;
+}
+
+.filter-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-header-left h4 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: #202536;
+  margin: 0;
+  transition: color 0.15s ease;
+}
+
+.filter-item-header:hover .filter-header-left h4 {
+  color: #7d007d;
+}
+
+.filter-group-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ffffff;
+  background: #7d007d;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-toggle-icon {
+  font-size: 12px;
+  color: #777784;
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), color 0.15s ease;
+}
+
+.filter-item-header:hover .filter-toggle-icon {
+  color: #7d007d;
+}
+
+.filter-item.is-collapsed .filter-toggle-icon {
+  transform: rotate(-90deg);
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 4px 4px 4px 0;
+  transition: max-height 0.25s ease, opacity 0.2s ease;
+}
+
+.filter-options::-webkit-scrollbar {
+  width: 2px;
+}
+
+.filter-options::-webkit-scrollbar-thumb {
+  background: #d8cfc4;
+  border-radius: 2px;
+}
+
+.filter-options::-webkit-scrollbar-button {
+  display: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .filter-options {
+    scrollbar-width: thin;
+    scrollbar-color: #d8cfc4 transparent;
+  }
+}
+
+.filter-item.is-collapsed .filter-options {
+  display: none !important;
+}
+
+.filter-item.is-collapsed {
+  padding-bottom: 8px;
+}
+
+/* Custom Checkbox Toggle matching screenshot reference */
+.filter-item label,
+.filter-options label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 !important;
+  padding: 5px 6px !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #111827 !important;
+  text-transform: capitalize !important;
+  transition: background-color 0.15s ease, color 0.15s ease !important;
+  user-select: none !important;
+}
+
+.filter-item label:hover,
+.filter-options label:hover {
+  background-color: #f8fafc !important;
+}
+
+.filter-item input[type="checkbox"],
+.filter-options input[type="checkbox"] {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  min-height: 24px !important;
+  max-width: 24px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 7px !important;
+  background-color: #edf2fe !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+  display: inline-block !important;
+  position: relative !important;
+  vertical-align: middle !important;
+  transition: background-color 0.18s ease, transform 0.12s ease !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 14px 14px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.filter-item input[type="checkbox"]:hover,
+.filter-options input[type="checkbox"]:hover {
+  background-color: #e2ebfd !important;
+}
+
+.filter-item input[type="checkbox"]:checked,
+.filter-options input[type="checkbox"]:checked {
+  background-color: #4869ee !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='3.5 8.5 6.5 11.5 12.5 4.5'%3E%3C/polyline%3E%3C/svg%3E") !important;
+}
+
+.filter-item input[type="checkbox"]:checked:hover,
+.filter-options input[type="checkbox"]:checked:hover {
+  background-color: #3b5ce8 !important;
+}
+
+.filter-item input[type="checkbox"]:active,
+.filter-options input[type="checkbox"]:active {
+  transform: scale(0.92) !important;
+}
+
+.filter-item input[type="checkbox"]:focus-visible,
+.filter-options input[type="checkbox"]:focus-visible {
+  outline: 2px solid #4869ee !important;
+  outline-offset: 2px !important;
+}
+
+.filter-item label:has(input[type="checkbox"]:checked),
+.filter-options label:has(input[type="checkbox"]:checked) {
+  color: #111827 !important;
+  font-weight: 600 !important;
+}
+
+.careers-filter-layout {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.careers-filter-layout .filters {
+  position: sticky;
+  top: 100px;
+}
+
+.careers-filter-layout .careers-opening-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1279.98px) {
+  .careers-filter-layout {
+    grid-template-columns: 260px 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .careers-filter-layout .careers-opening-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .careers-filter-layout .careers-opening-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-search-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-search-box .search-field,
+  .hero-search-box .search-btn {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 991px) {
+  .careers-section {
+    padding: 58px 0;
+  }
+
+  .careers-filter-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-filter-layout .filters {
+    position: static;
+  }
+
+  .filters.filters-horizontal .filter-item:not(:last-child) {
+    border-right: none;
+    border-bottom: 1px solid #ede8e1;
+    padding-bottom: 16px;
+    padding-right: 0;
+  }
+
+  .careers-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .careers-opening-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .careers-story,
+  .careers-faq {
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+  }
+}
+
+@media (max-width: 767px) {
+  .careers-section {
+    padding: 44px 0;
+  }
+
+  .careers-intro {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-top: 38px;
+  }
+
+  .careers-intro h1 {
+    font-size: clamp(2.7rem, 12vw, 4rem);
+  }
+
+  .careers-intro p {
+    max-width: 520px;
+  }
+
+  .careers-hero-image {
+    height: 290px;
+    border-radius: 15px;
+  }
+
+  .careers-values {
+    padding-top: 38px;
+  }
+
+  .careers-values-grid,
+  .careers-story,
+  .careers-opening-grid,
+  .careers-faq,
+  .careers-cta {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-value-card {
+    min-height: 170px;
+  }
+
+  .careers-value-icon {
+    margin-bottom: 18px;
+  }
+
+  .careers-story-image {
+    height: 280px;
+  }
+
+  .careers-openings-heading {
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .careers-opening-card {
+    min-height: 170px;
+  }
+
+  .careers-faq {
+    gap: 24px;
+  }
+
+  .careers-cta {
+    gap: 24px;
+    padding: 25px;
+  }
+}
+
+
+/* ==========================================================================
+   GLOBAL ZERO SHADOW ENFORCEMENT (No shadows on any component site-wide)
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+/* ==========================================================================
+   UNIFIED LUXURY SECTION HEADINGS & SIGNATURE GRADIENT COLOR COMBINATION
+   - Base Color: #141312 (Deep Slate/Dark Ink Navy)
+   - Highlight Color: #141312 (Deep Slate/Dark Ink Navy)
+   - Font Family: "Familjen Grotesk", sans-serif
+   - Font Weight: 900
+   - Text Transform: uppercase
+   ========================================================================== */
+.khil-hero-01-text-gradient,
+h1 .khil-hero-01-text-gradient,
+h2 .khil-hero-01-text-gradient,
+h3 .khil-hero-01-text-gradient,
+.legacy-main-title .khil-hero-01-text-gradient,
+.bod-section-title .khil-hero-01-text-gradient,
+.cob-section-title .khil-hero-01-text-gradient,
+.client-title .khil-hero-01-text-gradient,
+.khil-sec-title .khil-hero-01-text-gradient,
+.khil-bento-title .khil-hero-01-text-gradient,
+.achievement-title .khil-hero-01-text-gradient,
+.dir-section-title .khil-hero-01-text-gradient,
+.reg46-intro-title .khil-hero-01-text-gradient,
+.inv-section-title .khil-hero-01-text-gradient,
+.inc-section-title .khil-hero-01-text-gradient,
+.notice-title .khil-hero-01-text-gradient,
+.notices-dispute-title .khil-hero-01-text-gradient,
+.usd-intro-title .khil-hero-01-text-gradient,
+.careers-section-title .khil-hero-01-text-gradient,
+.contact-main-heading .khil-hero-01-text-gradient,
+.csr-main-title .khil-hero-01-text-gradient,
+.csr-subheading .khil-hero-01-text-gradient,
+.csr-eco-title .khil-hero-01-text-gradient,
+.csr-initiatives-title .khil-hero-01-text-gradient,
+.csr-foundation-title .khil-hero-01-text-gradient,
+.csr-gallery-title .khil-hero-01-text-gradient,
+.media-section-title .khil-hero-01-text-gradient,
+.milestone-section-title .khil-hero-01-text-gradient {
+  background-image: none !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  -webkit-text-fill-color: #141312 !important;
+  color: #141312 !important;
+  display: inline-block !important;
+  text-transform: uppercase !important;
+  font-weight: 700 !important;
+}
+
+.legacy-main-title,
+.bod-section-title,
+.cob-section-title,
+.client-title,
+.khil-sec-title,
+.khil-bento-title,
+.achievement-title,
+.dir-section-title,
+.reg46-intro-title,
+.inv-section-title,
+.inc-section-title,
+.notice-title,
+.notices-dispute-title,
+.usd-intro-title,
+.careers-section-title,
+.contact-main-heading,
+.csr-main-title,
+.csr-subheading,
+.csr-eco-title,
+.csr-initiatives-title,
+.csr-foundation-title,
+.csr-gallery-title,
+.media-section-title,
+.milestone-section-title {
+  font-family: var(--font-heading, "Familjen Grotesk", sans-serif) !important;
+  font-size: 46px !important;
+  font-weight: 700 !important;
+  line-height: 50px !important;
+  letter-spacing: -0.01em !important;
+  text-transform: uppercase !important;
+  color: #141312 !important;
+}
+
+@media (max-width: 1199px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 42px !important;
+    line-height: 48px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 36px !important;
+    line-height: 42px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 28px !important;
+    line-height: 34px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 24px !important;
+    line-height: 30px !important;
+  }
+}
+
+/* ==========================================================================
+   GLOBAL UNIFIED LUXURY CONTAINER & ALIGNMENT SYSTEM
+   Standardizes all container widths to 1620px with 36px horizontal padding
+   across the entire website (Home and all 15 inner pages).
+   ========================================================================== */
+.container,
+.container-fluid.khil-container,
+.khil-header-container,
+.khil-about-container,
+.khil-hotels-bento-container,
+.khil-gallery-container,
+.bod-container,
+.cob-container,
+.dir-container,
+.reg46-container,
+.inv-container,
+.inc-container,
+.notices-container,
+.usd-container,
+.csr-container,
+.csr-eco-container,
+.contact-layout-container,
+.careers-openings,
+.careers-section,
+.media-content,
+.milestone-main,
+.desktop-snake-container,
+.khil-achievement-wrapper,
+.client-wrapper,
+.khil-who-we-are-container,
+.our-process-container,
+.footer-main-area .container,
+.khil-footer-container {
+    width: 100% !important;
+    max-width: 1620px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 36px !important;
+    padding-right: 36px !important;
+    box-sizing: border-box !important;
+}
+
+/* Ensure inner wrappers expand cleanly within the 1620px parent */
+.khil-achievement-wrapper,
+.client-wrapper,
+.seedball-collage-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+@media (max-width: 1199px) {
+    .container,
+    .container-fluid.khil-container,
+    .khil-header-container,
+    .khil-about-container,
+    .khil-hotels-bento-container,
+    .khil-gallery-container,
+    .bod-container,
+    .cob-container,
+    .dir-container,
+    .reg46-container,
+    .inv-container,
+    .inc-container,
+    .notices-container,
+    .usd-container,
+    .csr-container,
+    .csr-eco-container,
+    .contact-layout-container,
+    .careers-openings,
+    .careers-section,
+    .media-content,
+    .milestone-main,
+    .desktop-snake-container,
+    .khil-achievement-wrapper,
+    .client-wrapper,
+    .khil-who-we-are-container,
+    .our-process-container,
+    .footer-main-area .container,
+    .khil-footer-container {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .container,
+    .container-fluid.khil-container,
+    .khil-header-container,
+    .khil-about-container,
+    .khil-hotels-bento-container,
+    .khil-gallery-container,
+    .bod-container,
+    .cob-container,
+    .dir-container,
+    .reg46-container,
+    .inv-container,
+    .inc-container,
+    .notices-container,
+    .usd-container,
+    .csr-container,
+    .csr-eco-container,
+    .contact-layout-container,
+    .careers-openings,
+    .careers-section,
+    .media-content,
+    .milestone-main,
+    .desktop-snake-container,
+    .khil-achievement-wrapper,
+    .client-wrapper,
+    .khil-who-we-are-container,
+    .our-process-container,
+    .footer-main-area .container,
+    .khil-footer-container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+}
+
+/* ==========================================================================
+   GLOBAL UNIFIED SECTION VERTICAL SPACING & SECTION HEADER ALIGNMENT
+   Standardizes section vertical breathing room: 80px desktop, 60px tablet, 45px mobile.
+   ========================================================================== */
+.bod-main,
+.cob-main,
+.dir-main,
+.reg46-main,
+.inv-main,
+.inc-main,
+.notices-main,
+.usd-main,
+.careers-section,
+.contact-layout-section,
+.milestone-main,
+.media-content,
+.khil-achievement-section,
+.khil-legacy-hero-section,
+.client#brands,
+.khil-who-we-are-area,
+.our-process,
+.khil-founders-section,
+.khil-hotels-bento-section,
+.khil-blog-news-section,
+.blog-section,
+.csr-page section,
+.csr-pillars-section,
+.csr-eco-parallax-section,
+.csr-seedball-section,
+.csr-initiatives-section,
+.csr-foundation-section {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+@media (max-width: 1199px) {
+    .bod-main,
+    .cob-main,
+    .dir-main,
+    .reg46-main,
+    .inv-main,
+    .inc-main,
+    .notices-main,
+    .usd-main,
+    .careers-section,
+    .contact-layout-section,
+    .milestone-main,
+    .media-content,
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process,
+    .khil-founders-section,
+    .khil-hotels-bento-section,
+    .khil-blog-news-section,
+    .blog-section,
+    .csr-page section,
+    .csr-pillars-section,
+    .csr-eco-parallax-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .csr-foundation-section {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .bod-main,
+    .cob-main,
+    .dir-main,
+    .reg46-main,
+    .inv-main,
+    .inc-main,
+    .notices-main,
+    .usd-main,
+    .careers-section,
+    .contact-layout-section,
+    .milestone-main,
+    .media-content,
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process,
+    .khil-founders-section,
+    .khil-hotels-bento-section,
+    .khil-blog-news-section,
+    .blog-section,
+    .csr-page section,
+    .csr-pillars-section,
+    .csr-eco-parallax-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .csr-foundation-section {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+}
+
+/* ==========================================================================
+   GLOBAL UNIFIED SECTION HEADINGS (46PX) & BELOW SPACING (46PX)
+   Section heading font size: 46px on desktop, scaling below 46px on smaller screens.
+   Spacing below the heading / heading block: 46px all over website.
+   ========================================================================== */
+
+/* Signature Two-Tone Gradient Text Accent */
+.khil-hero-01-text-gradient,
+h1 .khil-hero-01-text-gradient,
+h2 .khil-hero-01-text-gradient,
+h3 .khil-hero-01-text-gradient,
+.legacy-main-title .khil-hero-01-text-gradient,
+.bod-section-title .khil-hero-01-text-gradient,
+.cob-section-title .khil-hero-01-text-gradient,
+.client-title .khil-hero-01-text-gradient,
+.khil-sec-title .khil-hero-01-text-gradient,
+.khil-bento-title .khil-hero-01-text-gradient,
+.khil-founders-title .khil-hero-01-text-gradient,
+.khil-gallery-title .khil-hero-01-text-gradient,
+.khil-blog-title .khil-hero-01-text-gradient,
+.achievement-title .khil-hero-01-text-gradient,
+.dir-section-title .khil-hero-01-text-gradient,
+.reg46-intro-title .khil-hero-01-text-gradient,
+.inv-section-title .khil-hero-01-text-gradient,
+.inc-section-title .khil-hero-01-text-gradient,
+.notice-title .khil-hero-01-text-gradient,
+.notices-dispute-title .khil-hero-01-text-gradient,
+.usd-intro-title .khil-hero-01-text-gradient,
+.careers-section-title .khil-hero-01-text-gradient,
+.contact-main-heading .khil-hero-01-text-gradient,
+.csr-main-title .khil-hero-01-text-gradient,
+.csr-subheading .khil-hero-01-text-gradient,
+.csr-eco-title .khil-hero-01-text-gradient,
+.csr-initiatives-title .khil-hero-01-text-gradient,
+.csr-foundation-title .khil-hero-01-text-gradient,
+.csr-gallery-title .khil-hero-01-text-gradient,
+.media-section-title .khil-hero-01-text-gradient,
+.milestone-section-title .khil-hero-01-text-gradient {
+    background-image: none !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  -webkit-text-fill-color: #141312 !important;
+  color: #141312 !important;
+    display: inline-block !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+}
+
+/* Standardized 46px Section Headings Across Entire Website */
+.legacy-main-title,
+.bod-section-title,
+.cob-section-title,
+.client-title,
+.khil-sec-title,
+.khil-bento-title,
+.khil-founders-title,
+.khil-gallery-title,
+.khil-blog-title,
+.khil-about-headline,
+.achievement-title,
+.dir-section-title,
+.reg46-intro-title,
+.inv-section-title,
+.inc-section-title,
+.notice-title,
+.notices-dispute-title,
+.usd-intro-title,
+.careers-section-title,
+.contact-main-heading,
+.contact-main-title,
+.csr-main-title,
+.csr-subheading,
+.csr-eco-title,
+.csr-initiatives-title,
+.csr-foundation-title,
+.csr-gallery-title,
+.media-section-title,
+.milestone-section-title,
+.title.rts-text-anime-style-1 {
+    font-family: var(--font-heading, "Familjen Grotesk", sans-serif) !important;
+    font-size: 46px !important;
+    line-height: 50px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.01em !important;
+    text-transform: uppercase !important;
+    color: #141312 !important;
+    margin-top: 0 !important;
+    margin-bottom: 14px !important;
+}
+
+/* Standalone Section Headings (Without Subtitle): 46px Space Below */
+.legacy-main-title:only-child,
+.bod-section-title:only-child,
+.cob-section-title:only-child,
+.dir-section-title:only-child,
+.reg46-intro-title:only-child,
+.inv-section-title:only-child,
+.inc-section-title:only-child,
+.notice-title:only-child,
+.notices-dispute-title:only-child,
+.usd-intro-title:only-child,
+.careers-section-title:only-child,
+.contact-main-heading:only-child,
+.csr-main-title:only-child,
+.media-section-title:only-child,
+.milestone-section-title:only-child {
+    margin-bottom: 46px !important;
+}
+
+/* SECTION HEADER BLOCK AND SUBTITLE PARAGRAPH: 46PX BELOW SPACING */
+.bod-section-heading,
+.cob-section-heading,
+.dir-section-heading,
+.reg46-section-heading,
+.inv-section-heading,
+.inc-section-heading,
+.notices-section-heading,
+.careers-openings-heading,
+.media-section-header,
+.milestone-section-header,
+.title-center-wrapper,
+.khil-founders-header,
+.khil-bento-header-block {
+    margin-bottom: 46px !important;
+}
+
+/* Subtitle Paragraphs under Section Headings: 46px Below Margin */
+.bod-section-subtitle,
+.cob-section-subtitle,
+.dir-section-subtitle,
+.reg46-intro-desc,
+.inv-section-subtitle,
+.inc-section-subtitle,
+.usd-intro-desc,
+.careers-section-subtitle,
+.media-section-subtitle,
+.milestone-section-subtitle,
+.csr-gallery-subtitle,
+.contact-lead-desc,
+.contact-subtitle,
+.client-description,
+.achievement-desc,
+.khil-founders-subtitle,
+.khil-bento-desc,
+.khil-gallery-disc,
+.khil-blog-desc,
+.csr-section-desc,
+.notices-intro-desc {
+    font-size: 19px !important;
+    line-height: 1.6 !important;
+    color: #686663 !important;
+    margin-top: 0 !important;
+    margin-bottom: 46px !important;
+    font-weight: 400 !important;
+}
+
+/* Centered Section Subtitle Max Width and Auto Margins */
+.text-center .bod-section-subtitle,
+.text-center .careers-section-subtitle,
+.text-center .media-section-subtitle,
+.text-center .milestone-section-subtitle,
+.text-center .reg46-intro-desc,
+.text-center .usd-intro-desc,
+.client-description,
+.achievement-desc {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+    max-width: 820px !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE SCALING - STRICTLY BELOW 46PX ACROSS ALL SMALLER SCREENS
+   ========================================================================== */
+@media (max-width: 1199px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 38px !important;
+        line-height: 44px !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 32px !important;
+        line-height: 38px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 26px !important;
+        line-height: 32px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 22px !important;
+        line-height: 28px !important;
+    }
+}

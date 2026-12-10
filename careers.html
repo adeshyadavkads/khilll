@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore hospitality career paths at Kamat Hotels (India) Ltd.">
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/img/android-chrome-512x512.png">
+    <title>Careers | Kamat Hotels (India) Ltd.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/plugins/swiper.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/plugins/metismenu.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/plugins/magnifying-popup.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/plugins/odometer.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css?v=14" as="style">
+
+
+    <link rel="stylesheet preload" href="assets/css/style.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/khil-header.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/custom.css?v=14" as="style">
+    <link rel="stylesheet" href="assets/css/careers.css?v=14">
+
+
+    <link rel="stylesheet" href="assets/css/inner-banner.css?v=14">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body class="radious-4 demo-default careers-page">
+
+    <script src="components/header.js"></script>
+
+    <!-- KHIL Inner Page Banner -->
+    <section class="khil-inner-banner" aria-label="Page Banner">
+ <div class="container">
+ <div class="khil-inner-banner-content">
+ <nav class="khil-inner-breadcrumb" aria-label="Breadcrumb">
+ <a href="index.html">Home</a>
+ <span class="khil-bc-sep" aria-hidden="true">/</span>
+ <span class="khil-bc-current" aria-current="page">Careers</span>
+ </nav>
+ <h1 class="khil-inner-banner-title">Grow Your Career &amp; Lead The Future Fuel Your Passion With Kamat Hotels!</h1>
+ <p class="khil-inner-banner-desc">
+ Join Asia's pioneering ecotel hospitality chain. Innovative opportunities make growing your career feel rewarding.
+ </p>
+ </div>
+ </div>
+ </section>
+
+    <main>
+        <section class="container careers-section careers-openings" id="careers-paths" aria-label="Career Openings">
+            <!-- Search Bar Directly Below Banner -->
+            <div class="careers-search-wrapper">
+                <form id="jobSearchForm" onsubmit="return false;" class="hero-search-box">
+                    <div class="search-field">
+                        <input type="text" id="searchKeyword" placeholder="Job title (e.g. Front Desk)">
+                    </div>
+
+                    <div class="search-field">
+                        <input type="text" id="searchLocation" placeholder="Location (e.g. Mumbai, Pune)">
+                    </div>
+
+                    <button type="button" class="replica-button search-btn" onclick="filterJobs()" aria-label="Search">
+                        <span class="button-label">Search</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Filter & Openings Layout -->
+            <div class="careers-filter-layout">
+                <!-- Job Filters Sidebar -->
+                <aside class="filters" aria-label="Job Filters">
+                    <div class="filter-header-row">
+                        <div class="filter-title-wrap">
+                            <i class="fa-solid fa-sliders filter-header-icon" aria-hidden="true"></i>
+                            <span class="filter-header-title">FILTERS</span>
+                            <span class="filter-total-count" id="filterTotalCount" style="display: none;"></span>
+                        </div>
+                        <button type="button" id="resetFiltersBtn" class="filter-clear-btn">Clear All</button>
+                    </div>
+
+                    <!-- Active Filter Chips (Removable) -->
+                    <div class="filter-active-chips" id="filterActiveChips" style="display: none;"></div>
+
+                    <!-- LOCATION -->
+                    <div class="filter-item is-collapsed">
+                        <div class="filter-item-header" role="button" tabindex="0" aria-expanded="false">
+                            <div class="filter-header-left">
+                                <h4>Search by Location</h4>
+                                <span class="filter-group-badge" id="badge-location" style="display: none;"></span>
+                            </div>
+                            <i class="fa-solid fa-chevron-down filter-toggle-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="filter-options">
+                            <label><input type="checkbox" class="filter-location" value="ALL" checked> ALL</label>
+                            <label><input type="checkbox" class="filter-location" value="AYODHYA"> AYODHYA</label>
+                            <label><input type="checkbox" class="filter-location" value="CHANDIGARH"> CHANDIGARH</label>
+                            <label><input type="checkbox" class="filter-location" value="GOA"> GOA</label>
+                            <label><input type="checkbox" class="filter-location" value="HYDERABAD"> HYDERABAD</label>
+                            <label><input type="checkbox" class="filter-location" value="MUMBAI"> MUMBAI</label>
+                            <label><input type="checkbox" class="filter-location" value="SHIMLA"> SHIMLA</label>
+                            <label><input type="checkbox" class="filter-location" value="UTTARAKHAND"> UTTARAKHAND</label>
+                        </div>
+                    </div>
+
+                    <!-- SUB LOCATION -->
+                    <div class="filter-item is-collapsed">
+                        <div class="filter-item-header" role="button" tabindex="0" aria-expanded="false">
+                            <div class="filter-header-left">
+                                <h4>Search by Sub Location</h4>
+                                <span class="filter-group-badge" id="badge-sublocation" style="display: none;"></span>
+                            </div>
+                            <i class="fa-solid fa-chevron-down filter-toggle-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="filter-options">
+                            <label><input type="checkbox" class="filter-sublocation" value="ALL" checked> ALL</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="HITECH CITY"> HITECH CITY</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="MAKHA PUR"> MAKHA PUR</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="PORVORIM"> PORVORIM</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="RISHIKESH"> RISHIKESH</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="SANJAULI"> SANJAULI</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="VILE PARLE"> VILE PARLE</label>
+                            <label><input type="checkbox" class="filter-sublocation" value="ZIRAKPUR"> ZIRAKPUR</label>
+                        </div>
+                    </div>
+
+                    <!-- DEPARTMENT -->
+                    <div class="filter-item is-collapsed">
+                        <div class="filter-item-header" role="button" tabindex="0" aria-expanded="false">
+                            <div class="filter-header-left">
+                                <h4>Search by Department</h4>
+                                <span class="filter-group-badge" id="badge-department" style="display: none;"></span>
+                            </div>
+                            <i class="fa-solid fa-chevron-down filter-toggle-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="filter-options">
+                            <label><input type="checkbox" class="filter-department" value="ALL" checked> ALL</label>
+                            <label><input type="checkbox" class="filter-department" value="ACCOUNTS"> ACCOUNTS</label>
+                            <label><input type="checkbox" class="filter-department" value="ENGINEERING And MAINTENANCE"> ENGINEERING And MAINTENANCE</label>
+                            <label><input type="checkbox" class="filter-department" value="F AND B - PRODUCTION"> F AND B - PRODUCTION</label>
+                            <label><input type="checkbox" class="filter-department" value="F AND B - SERVICE"> F AND B - SERVICE</label>
+                            <label><input type="checkbox" class="filter-department" value="FRONT OFFICE"> FRONT OFFICE</label>
+                            <label><input type="checkbox" class="filter-department" value="HOUSEKEEPING"> HOUSEKEEPING</label>
+                        </div>
+                    </div>
+
+                    <!-- EMPLOYMENT -->
+                    <div class="filter-item is-collapsed">
+                        <div class="filter-item-header" role="button" tabindex="0" aria-expanded="false">
+                            <div class="filter-header-left">
+                                <h4>Search by Employment Type</h4>
+                                <span class="filter-group-badge" id="badge-type" style="display: none;"></span>
+                            </div>
+                            <i class="fa-solid fa-chevron-down filter-toggle-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="filter-options">
+                            <label><input type="checkbox" class="filter-type" value="ALL" checked> ALL</label>
+                            <label><input type="checkbox" class="filter-type" value="Full Time"> Full Time</label>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Active Vacancies Grid -->
+                <div class="careers-opening-grid">
+                    <!-- Job 1: ACCOUNTS EXECUTIVE (REQ3780) -->
+                    <article class="careers-opening-card job-posting-card" data-title="ACCOUNTS EXECUTIVE" data-req="REQ3780" data-location="SHIMLA" data-sublocation="SANJAULI" data-department="ACCOUNTS" data-type="FULL TIME">
+                        <div class="careers-opening-top">
+                            <div class="job-card-brand">
+                                <img src="assets/images/Hotels/ORCHID.png" alt="Popli Regency" class="job-card-logo">
+                            </div>
+                      
+                        </div>
+                      
+                        <h3>ACCOUNTS EXECUTIVE</h3>
+                        <div class="job-details-meta">
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <span><strong>Job Id:</strong> REQ3780</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-briefcase"></i>
+                                <span><strong>Job Type:</strong> Full Time</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-location-dot"></i>
+                                <span><strong>Location:</strong> SHIMLA</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-map-pin"></i>
+                                <span><strong>Sub Location:</strong> SANJAULI</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-sitemap"></i>
+                                <span><strong>Department:</strong> ACCOUNTS</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-building"></i>
+                                <span><strong>Unit:</strong> POPLI REGENCY</span>
+                            </div>
+                        </div>
+                        <a href="https://khil.com/search-resulttest.php?req=REQ3780" target="_blank" rel="noopener noreferrer" class="careers-job-btn">View Details </a>
+                    </article>
+
+                    <!-- Job 2: SENIOR HOUSEKEEPING EXECUTIVE (REQ3786) -->
+                    <article class="careers-opening-card job-posting-card" data-title="SENIOR HOUSEKEEPING EXECUTIVE" data-req="REQ3786" data-location="MUMBAI" data-sublocation="VILE PARLE" data-department="HOUSEKEEPING" data-type="FULL TIME">
+                        <div class="careers-opening-top">
+                            <div class="job-card-brand">
+                                <img src="assets/images/Hotels/ORCHID.png" alt="The Orchid" class="job-card-logo">
+                            </div>
+                           
+                        </div>
+                       
+                        <h3>SENIOR HOUSEKEEPING EXECUTIVE</h3>
+                        <div class="job-details-meta">
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <span><strong>Job Id:</strong> REQ3786</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-briefcase"></i>
+                                <span><strong>Job Type:</strong> Full Time</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-location-dot"></i>
+                                <span><strong>Location:</strong> MUMBAI</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-map-pin"></i>
+                                <span><strong>Sub Location:</strong> VILE PARLE</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-sitemap"></i>
+                                <span><strong>Department:</strong> HOUSEKEEPING</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-building"></i>
+                                <span><strong>Unit:</strong> THE ORCHID</span>
+                            </div>
+                        </div>
+                        <a href="https://khil.com/search-resulttest.php?req=REQ3786" target="_blank" rel="noopener noreferrer" class="careers-job-btn">View Details </a>
+                    </article>
+
+                    <!-- Job 3: ASSISTANT MANAGER ENGINEERING & MAINTENANCE (REQ3713) -->
+                    <article class="careers-opening-card job-posting-card" data-title="ASSISTANT MANAGER ENGINEERING & MAINTENANCE" data-req="REQ3713" data-location="HYDERABAD" data-sublocation="HITECH CITY" data-department="ENGINEERING And MAINTENANCE" data-type="FULL TIME">
+                        <div class="careers-opening-top">
+                            <div class="job-card-brand">
+                                <img src="assets/images/Hotels/ORCHID.png" alt="Ira by Orchid" class="job-card-logo">
+                            </div>
+                     
+                        </div>
+                    
+                        <h3>ASSISTANT MANAGER ENGINEERING & MAINTENANCE</h3>
+                        <div class="job-details-meta">
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <span><strong>Job Id:</strong> REQ3713</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-briefcase"></i>
+                                <span><strong>Job Type:</strong> Full Time</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-location-dot"></i>
+                                <span><strong>Location:</strong> HYDERABAD</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-map-pin"></i>
+                                <span><strong>Sub Location:</strong> HITECH CITY</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-sitemap"></i>
+                                <span><strong>Department:</strong> ENGINEERING And MAINTENANCE</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-building"></i>
+                                <span><strong>Unit:</strong> IRA BY ORCHID HYDERABAD</span>
+                            </div>
+                        </div>
+                        <a href="https://khil.com/search-resulttest.php?req=REQ3713" target="_blank" rel="noopener noreferrer" class="careers-job-btn">View Details </a>
+                    </article>
+
+                    <!-- Job 4: FRONT OFFICE ASSOCIATE (REQ3865) -->
+                    <article class="careers-opening-card job-posting-card" data-title="FRONT OFFICE ASSOCIATE" data-req="REQ3865" data-location="AYODHYA" data-sublocation="MAKHA PUR" data-department="FRONT OFFICE" data-type="FULL TIME">
+                        <div class="careers-opening-top">
+                            <div class="job-card-brand">
+                                <img src="assets/images/Hotels/ORCHID.png" alt="Ira by Orchid" class="job-card-logo">
+                            </div>
+                        </div>
+                  
+                        <h3>FRONT OFFICE ASSOCIATE</h3>
+                        <div class="job-details-meta">
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <span><strong>Job Id:</strong> REQ3865</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-briefcase"></i>
+                                <span><strong>Job Type:</strong> Full Time</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-location-dot"></i>
+                                <span><strong>Location:</strong> AYODHYA</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-map-pin"></i>
+                                <span><strong>Sub Location:</strong> MAKHA PUR</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-sitemap"></i>
+                                <span><strong>Department:</strong> FRONT OFFICE</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-building"></i>
+                                <span><strong>Unit:</strong> IRA BY ORCHID - AYODHYA</span>
+                            </div>
+                        </div>
+                        <a href="https://khil.com/search-resulttest.php?req=REQ3865" target="_blank" rel="noopener noreferrer" class="careers-job-btn">View Details </a>
+                    </article>
+
+                    <!-- Job 5: FRONT OFFICE EXECUTIVE (REQ3862) -->
+                    <article class="careers-opening-card job-posting-card" data-title="FRONT OFFICE EXECUTIVE" data-req="REQ3862" data-location="UTTARAKHAND" data-sublocation="RISHIKESH" data-department="FRONT OFFICE" data-type="FULL TIME">
+                        <div class="careers-opening-top">
+                            <div class="job-card-brand">
+                                <img src="assets/images/Hotels/ORCHID.png" alt="The Orchid" class="job-card-logo">
+                            </div>
+                        </div>
+                       
+                        <h3>FRONT OFFICE EXECUTIVE</h3>
+                        <div class="job-details-meta">
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <span><strong>Job Id:</strong> REQ3862</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-briefcase"></i>
+                                <span><strong>Job Type:</strong> Full Time</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-location-dot"></i>
+                                <span><strong>Location:</strong> UTTARAKHAND</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-map-pin"></i>
+                                <span><strong>Sub Location:</strong> RISHIKESH</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-sitemap"></i>
+                                <span><strong>Department:</strong> FRONT OFFICE</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-building"></i>
+                                <span><strong>Unit:</strong> THE ORCHID RISHIKESH</span>
+                            </div>
+                        </div>
+                        <a href="https://khil.com/search-resulttest.php?req=REQ3862" target="_blank" rel="noopener noreferrer" class="careers-job-btn">View Details </a>
+                    </article>
+
+                    <!-- Job 6: HOUSEKEEPING MANAGER (REQ3778) -->
+                    <article class="careers-opening-card job-posting-card" data-title="HOUSEKEEPING MANAGER" data-req="REQ3778" data-location="HYDERABAD" data-sublocation="HITECH CITY" data-department="HOUSEKEEPING" data-type="FULL TIME">
+                        <div class="careers-opening-top">
+                            <div class="job-card-brand">
+                                <img src="assets/images/Hotels/ORCHID.png" alt="Ira by Orchid" class="job-card-logo">
+                            </div>
+                          
+                        </div>
+                     
+                        <h3>HOUSEKEEPING MANAGER</h3>
+                        <div class="job-details-meta">
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-hashtag"></i>
+                                <span><strong>Job Id:</strong> REQ3778</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-briefcase"></i>
+                                <span><strong>Job Type:</strong> Full Time</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-location-dot"></i>
+                                <span><strong>Location:</strong> HYDERABAD</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-map-pin"></i>
+                                <span><strong>Sub Location:</strong> HITECH CITY</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-regular fa-sitemap"></i>
+                                <span><strong>Department:</strong> HOUSEKEEPING</span>
+                            </div>
+                            <div class="job-meta-item">
+                                <i class="fa-solid fa-building"></i>
+                                <span><strong>Unit:</strong> IRA BY ORCHID HYDERABAD</span>
+                            </div>
+                        </div>
+                        <a href="https://khil.com/search-resulttest.php?req=REQ3778" target="_blank" rel="noopener noreferrer" class="careers-job-btn">View Details </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+      
+       
+    </main>
+
+        <!-- Shared KHIL footer -->
+    <script src="components/footer.js"></script>
+
+        <!-- ==========================================================================
+         KHIL CLASSIC ANIMATED LUXURY PRELOADER
+         ========================================================================== -->
+    <div class="khil-preloader-wrapper loader-wrapper" id="khil-preloader" role="status" aria-live="polite" aria-label="Loading Kamat Hotels">
+        <div class="khil-preloader-backdrop-effects">
+            <div class="khil-preloader-orb khil-preloader-orb-1"></div>
+            <div class="khil-preloader-orb khil-preloader-orb-2"></div>
+        </div>
+        
+        <div class="khil-preloader-inner loader">
+            <div class="khil-preloader-crest">
+                <svg class="khil-crest-ring-outer" viewBox="0 0 200 200" aria-hidden="true">
+                    <circle class="khil-ring-track" cx="100" cy="100" r="94" fill="none" stroke="rgba(160, 10, 168, 0.18)" stroke-width="1.5" stroke-dasharray="4 6" />
+                    <circle class="khil-ring-solid" cx="100" cy="100" r="88" fill="none" stroke="url(#khilGoldPurpleGradCareers)" stroke-width="1.2" opacity="0.75" />
+                    <circle cx="100" cy="6" r="3.5" fill="#D4AF37" />
+                    <circle cx="194" cy="100" r="3.5" fill="#A00AA8" />
+                    <circle cx="100" cy="194" r="3.5" fill="#D4AF37" />
+                    <circle cx="6" cy="100" r="3.5" fill="#A00AA8" />
+                    <defs>
+                        <linearGradient id="khilGoldPurpleGradCareers" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#A00AA8" />
+                            <stop offset="50%" stop-color="#D4AF37" />
+                            <stop offset="100%" stop-color="#140253" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+
+                <svg class="khil-crest-ring-inner" viewBox="0 0 160 160" aria-hidden="true">
+                    <circle cx="80" cy="80" r="74" fill="none" stroke="url(#khilInnerGradCareers)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="140 280" />
+                    <defs>
+                        <linearGradient id="khilInnerGradCareers" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7d007d" stop-opacity="0" />
+                            <stop offset="50%" stop-color="#A00AA8" stop-opacity="1" />
+                            <stop offset="100%" stop-color="#D4AF37" stop-opacity="1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+
+                <div class="khil-crest-glow"></div>
+
+                <div class="khil-preloader-logo">
+                    <img src="assets/images/logo-2.png" alt="Kamat Hotels (India) Limited Logo">
+                </div>
+            </div>
+
+            <div class="khil-preloader-brand">
+                <span class="khil-preloader-title">KAMAT HOTELS</span>
+                <span class="khil-preloader-corp">(INDIA) LIMITED</span>
+                
+                <div class="khil-preloader-divider">
+                    <span class="khil-divider-line"></span>
+                    <span class="khil-divider-icon">◆</span>
+                    <span class="khil-divider-line"></span>
+                </div>
+                
+                <span class="khil-preloader-sub">SINCE 1986 • ASIA'S PIONEERING HOSPITALITY</span>
+            </div>
+
+            <div class="khil-preloader-meter">
+                <div class="khil-preloader-progress-track">
+                    <div class="khil-preloader-progress-bar" id="khil-preloader-bar">
+                        <span class="khil-progress-sparkle"></span>
+                    </div>
+                </div>
+                <div class="khil-preloader-status-row">
+                    <span class="khil-preloader-status-text" id="khil-preloader-status">Curating bespoke hospitality...</span>
+                    <span class="khil-preloader-counter" id="khil-preloader-percent">0%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/khil-preloader.js"></script>
+    <!-- progress area start -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+                style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
+            </path>
+        </svg>
+    </div>
+    <!-- progress area end -->
+
+    <script defer src="assets/js/plugins/jquery.js"></script>
+    <script defer src="assets/js/plugins/jquery-appear.js"></script>
+    <script defer src="assets/js/plugins/odometer.js"></script>
+
+
+
+    <script defer src="assets/js/plugins/gsap.js"></script>
+    <script defer src="assets/js/plugins/split-text.js"></script>
+    <script defer src="assets/js/plugins/scroll-trigger.js"></script>
+    <script defer src="assets/js/plugins/smooth-scroll.js"></script>
+    <script defer src="assets/js/plugins/metismenu.js"></script>
+    <script defer src="assets/js/plugins/popup.js"></script>
+    <script defer src="assets/js/plugins/contact.form.js"></script>
+
+
+    <script defer src="assets/js/vendor/bootstrap.min.js"></script>
+    <script defer src="assets/js/plugins/odometer.js"></script>
+    <script defer src="assets/js/plugins/swiper.js"></script>
+    <script defer src="assets/js/shared-layout.js" data-main="true"></script>
+
+    <!-- Interactive Instant Investor Search Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const searchInput = document.getElementById('investorSearchInput');
+            if (searchInput) {
+                searchInput.addEventListener('input', function (e) {
+                    const term = e.target.value.toLowerCase().trim();
+                    const items = document.querySelectorAll('#investorMegaGrid .mega-links-list li');
+                    items.forEach(function (item) {
+                        const text = item.textContent.toLowerCase();
+                        const anchor = item.querySelector('a');
+                        if (!term) {
+                            item.style.display = '';
+                            if (anchor) {
+                                anchor.style.background = '';
+                                anchor.style.borderLeftColor = '';
+                            }
+                        } else if (text.includes(term)) {
+                            item.style.display = '';
+                            if (anchor) {
+                                anchor.style.background = '#fbf0fb';
+                                anchor.style.borderLeftColor = '#7d007d';
+                            }
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            }
+
+            // Mobile tap-to-flip support for KHIL flip cards
+            const flipCards = document.querySelectorAll('.khil-flip-card');
+            flipCards.forEach(function (card) {
+                card.addEventListener('click', function (e) {
+                    if (e.target.closest('a')) return;
+                    this.classList.toggle('is-flipped');
+                });
+            });
+
+            // Careers Job Filtering Engine
+            function filterJobs() {
+                const keyword = (document.getElementById('searchKeyword')?.value || '').toLowerCase().trim();
+                const locInput = (document.getElementById('searchLocation')?.value || '').toLowerCase().trim();
+
+                // Extract active filters excluding "ALL"
+                const locCheckedBoxes = Array.from(document.querySelectorAll('.filter-location:checked')).filter(cb => cb.value.toUpperCase() !== 'ALL');
+                const sublocCheckedBoxes = Array.from(document.querySelectorAll('.filter-sublocation:checked')).filter(cb => cb.value.toUpperCase() !== 'ALL');
+                const deptCheckedBoxes = Array.from(document.querySelectorAll('.filter-department:checked')).filter(cb => cb.value.toUpperCase() !== 'ALL');
+                const typeCheckedBoxes = Array.from(document.querySelectorAll('.filter-type:checked')).filter(cb => cb.value.toUpperCase() !== 'ALL');
+
+                const locChecked = locCheckedBoxes.map(cb => cb.value.toUpperCase());
+                const sublocChecked = sublocCheckedBoxes.map(cb => cb.value.toUpperCase());
+                const deptChecked = deptCheckedBoxes.map(cb => cb.value.toUpperCase());
+                const typeChecked = typeCheckedBoxes.map(cb => cb.value.toUpperCase());
+
+                // Update UI: Total active filters count and badges
+                const totalActiveCount = locChecked.length + sublocChecked.length + deptChecked.length + typeChecked.length;
+                const countBadge = document.getElementById('filterTotalCount');
+                if (countBadge) {
+                    if (totalActiveCount > 0) {
+                        countBadge.textContent = '(' + totalActiveCount + ')';
+                        countBadge.style.display = '';
+                    } else {
+                        countBadge.style.display = 'none';
+                    }
+                }
+
+                // Group badges
+                const setGroupBadge = (id, count) => {
+                    const el = document.getElementById(id);
+                    if (!el) return;
+                    if (count > 0) {
+                        el.textContent = count;
+                        el.style.display = '';
+                    } else {
+                        el.style.display = 'none';
+                    }
+                };
+                setGroupBadge('badge-location', locChecked.length);
+                setGroupBadge('badge-sublocation', sublocChecked.length);
+                setGroupBadge('badge-department', deptChecked.length);
+                setGroupBadge('badge-type', typeChecked.length);
+
+                // Render Active Filter Chips
+                const chipsContainer = document.getElementById('filterActiveChips');
+                if (chipsContainer) {
+                    chipsContainer.innerHTML = '';
+                    const allActive = [
+                        ...locCheckedBoxes.map(cb => ({ cb, label: cb.value })),
+                        ...sublocCheckedBoxes.map(cb => ({ cb, label: cb.value })),
+                        ...deptCheckedBoxes.map(cb => ({ cb, label: cb.value })),
+                        ...typeCheckedBoxes.map(cb => ({ cb, label: cb.value }))
+                    ];
+                    if (allActive.length > 0) {
+                        chipsContainer.style.display = '';
+                        allActive.forEach(item => {
+                            const chip = document.createElement('span');
+                            chip.className = 'filter-chip';
+                            chip.innerHTML = `${item.label} <button type="button" aria-label="Remove ${item.label}"><i class="fa-solid fa-xmark"></i></button>`;
+                            chip.querySelector('button').addEventListener('click', function () {
+                                item.cb.checked = false;
+                                item.cb.dispatchEvent(new Event('change'));
+                            });
+                            chipsContainer.appendChild(chip);
+                        });
+                    } else {
+                        chipsContainer.style.display = 'none';
+                    }
+                }
+
+                const cards = document.querySelectorAll('.job-posting-card');
+                let matchCount = 0;
+
+                cards.forEach(card => {
+                    const title = (card.getAttribute('data-title') || card.querySelector('h3')?.textContent || '').toUpperCase();
+                    const loc = (card.getAttribute('data-location') || '').toUpperCase();
+                    const subloc = (card.getAttribute('data-sublocation') || '').toUpperCase();
+                    const dept = (card.getAttribute('data-department') || '').toUpperCase();
+                    const type = (card.getAttribute('data-type') || '').toUpperCase();
+                    const fullText = card.textContent.toLowerCase();
+
+                    const matchKeyword = !keyword || fullText.includes(keyword);
+                    const matchLocInput = !locInput || fullText.includes(locInput);
+                    const matchLocation = locChecked.length === 0 || locChecked.some(l => loc.includes(l) || fullText.includes(l.toLowerCase()));
+                    const matchSublocation = sublocChecked.length === 0 || sublocChecked.some(sl => subloc.includes(sl) || fullText.includes(sl.toLowerCase()));
+                    const matchDept = deptChecked.length === 0 || deptChecked.some(d => dept.includes(d) || fullText.includes(d.toLowerCase()));
+                    const matchType = typeChecked.length === 0 || typeChecked.some(t => type.includes(t) || fullText.includes(t.toLowerCase()));
+
+                    if (matchKeyword && matchLocInput && matchLocation && matchSublocation && matchDept && matchType) {
+                        card.style.display = '';
+                        matchCount++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                let emptyNotice = document.getElementById('careersNoJobsNotice');
+                const grid = document.querySelector('.careers-opening-grid');
+                if (matchCount === 0) {
+                    if (!emptyNotice && grid) {
+                        emptyNotice = document.createElement('div');
+                        emptyNotice.id = 'careersNoJobsNotice';
+                        emptyNotice.style.cssText = 'grid-column: 1 / -1; padding: 48px 20px; text-align: center; background: #ffffff; border-radius: 14px; border: 1px dashed #d1c7bc; color: #6B6560;';
+                        emptyNotice.innerHTML = '<i class="fa-regular fa-folder-open" style="font-size: 32px; color: #7d007d; margin-bottom: 12px; display: block;"></i><h4 style="margin: 0 0 6px; font-size: 16px; color: #252525;">No openings matched your filters</h4><p style="margin: 0; font-size: 13px;">Try clearing filters or checking other departments or locations.</p>';
+                        grid.appendChild(emptyNotice);
+                    } else if (emptyNotice) {
+                        emptyNotice.style.display = '';
+                    }
+                } else if (emptyNotice) {
+                    emptyNotice.style.display = 'none';
+                }
+            }
+            window.filterJobs = filterJobs;
+
+            // Filter Section Accordion Toggle (Open / Close)
+            document.querySelectorAll('.filter-item-header').forEach(header => {
+                header.addEventListener('click', function () {
+                    const item = this.closest('.filter-item');
+                    if (item) {
+                        const isCollapsed = item.classList.toggle('is-collapsed');
+                        this.setAttribute('aria-expanded', !isCollapsed);
+                    }
+                });
+                header.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        this.click();
+                    }
+                });
+            });
+
+            // Input keyword & location search
+            document.querySelectorAll('#searchKeyword, #searchLocation').forEach(el => {
+                el.addEventListener('input', filterJobs);
+            });
+
+            // Coordinate "ALL" and filter triggers on every checkbox change
+            ['.filter-location', '.filter-sublocation', '.filter-department', '.filter-type'].forEach(sel => {
+                const group = document.querySelectorAll(sel);
+                const allBox = Array.from(group).find(cb => cb.value.toUpperCase() === 'ALL');
+
+                group.forEach(cb => {
+                    cb.addEventListener('change', function () {
+                        if (this === allBox) {
+                            if (this.checked) {
+                                // When ALL is clicked, uncheck specific checkboxes
+                                group.forEach(other => {
+                                    if (other !== allBox) other.checked = false;
+                                });
+                            } else {
+                                // Don't allow unchecking ALL if nothing else is selected
+                                const anyOther = Array.from(group).some(other => other !== allBox && other.checked);
+                                if (!anyOther) {
+                                    this.checked = true;
+                                }
+                            }
+                        } else {
+                            if (allBox) {
+                                if (this.checked) {
+                                    // Uncheck ALL when a specific checkbox is selected
+                                    allBox.checked = false;
+                                } else {
+                                    // Auto check ALL if all specific options are deselected
+                                    const anyOther = Array.from(group).some(other => other !== allBox && other.checked);
+                                    if (!anyOther) {
+                                        allBox.checked = true;
+                                    }
+                                }
+                            }
+                        }
+                        // Trigger filter update on every change
+                        filterJobs();
+                    });
+                });
+            });
+
+                        document.getElementById('resetFiltersBtn')?.addEventListener('click', function () {
+                document.querySelectorAll('.filter-location, .filter-sublocation, .filter-department, .filter-type').forEach(cb => {
+                    cb.checked = (cb.value.toUpperCase() === 'ALL');
+                });
+                const sk = document.getElementById('searchKeyword');
+                if (sk) sk.value = '';
+                const sl = document.getElementById('searchLocation');
+                if (sl) sl.value = '';
+                filterJobs();
+            });
+        });
+    </script>
+
+
+</body>
+</html>

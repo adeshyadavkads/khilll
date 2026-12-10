@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Kamat Hotels (India) Ltd. - Reach out for customer support, investor relations, and hospitality information.">
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/img/android-chrome-512x512.png">
+    <title>Contact | Kamat Hotels (India) Ltd.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Core Vendor & Shared Layout Styles -->
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/plugins/metismenu.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/style.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/custom.css?v=14" as="style">
+    <link rel="stylesheet preload" href="assets/css/khil-header.css?v=14" as="style">
+    <link rel="stylesheet" href="assets/css/inner-banner.css?v=14">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <style>
+        /* ==========================================================================
+           CONTACT.HTML — CLEAN CORPORATE DESIGN MATCHING INDEXNEW.HTML
+           ========================================================================== */
+        .contact-v2 {
+            --c-bg: #ffffff;
+            --c-alt: #fcf9fc;
+            --c-ink: #141312;
+            --c-mut: #686663;
+            --c-line: #e5e3dc;
+            --c-plum: #7d007d;
+            --c-plum-hover: #a81ca8;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--c-ink);
+        }
+
+        .contact-v2-w {
+            width: 100%;
+            max-width: var(--r-container-max, 1440px);
+            margin: 0 auto;
+            padding: 0 var(--r-container-pad, 28px);
+            box-sizing: border-box;
+        }
+
+        .contact-v2-sec {
+            padding: 64px 0;
+            background: var(--c-bg);
+        }
+
+        .contact-v2-sec.is-alt {
+            background: var(--c-alt);
+            border-top: 1px solid var(--c-line);
+            border-bottom: 1px solid var(--c-line);
+            padding: 36px 0;
+        }
+
+        .contact-v2-eyebrow {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--c-plum);
+            margin: 0 0 10px;
+        }
+
+        .contact-v2-h2 {
+            font-family: 'Inter', system-ui, sans-serif !important;
+            font-size: clamp(26px, 2.8vw, 38px) !important;
+            font-weight: 500 !important;
+            letter-spacing: -0.03em !important;
+            line-height: 1.15 !important;
+            color: var(--c-ink) !important;
+            text-transform: none !important;
+            margin: 0 0 12px !important;
+        }
+
+        .contact-v2-lead {
+            font-size: 15px;
+            line-height: 1.65;
+            color: var(--c-mut);
+            margin: 0 0 28px;
+        }
+
+        /* 2-Column Contact Layout */
+        .contact-v2-grid {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 44px;
+            align-items: start;
+        }
+
+        .contact-v2-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .contact-v2-info-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 18px 20px;
+            background: #ffffff;
+            border: 1px solid var(--c-line);
+            border-radius: 8px;
+            transition: border-color 0.2s ease;
+        }
+
+        .contact-v2-info-card:hover {
+            border-color: var(--c-plum);
+        }
+
+        .contact-v2-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: var(--c-alt);
+            border: 1px solid var(--c-line);
+            color: var(--c-plum);
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+        }
+
+        .contact-v2-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .contact-v2-info-title {
+            font-family: 'Inter', system-ui, sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
+            color: var(--c-ink) !important;
+            margin: 0 0 4px !important;
+            text-transform: none !important;
+        }
+
+        .contact-v2-info-val {
+            font-size: 14px;
+            line-height: 1.55;
+            color: var(--c-mut);
+            text-decoration: none;
+            display: block;
+            transition: color 0.2s ease;
+        }
+
+        a.contact-v2-info-val:hover {
+            color: var(--c-plum);
+        }
+
+        /* Form Card */
+        .contact-v2-form-card {
+            background: #ffffff;
+            border: 1px solid var(--c-line);
+            border-radius: 10px;
+            padding: 32px;
+        }
+
+        .contact-v2-form-title {
+            font-family: 'Inter', system-ui, sans-serif !important;
+            font-size: 20px !important;
+            font-weight: 600 !important;
+            letter-spacing: -0.02em !important;
+            color: var(--c-ink) !important;
+            margin: 0 0 6px !important;
+            text-transform: none !important;
+        }
+
+        .contact-v2-form-sub {
+            font-size: 13.5px;
+            color: var(--c-mut);
+            margin: 0 0 22px;
+        }
+
+        .contact-v2-form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .contact-v2-field {
+            margin-bottom: 14px;
+        }
+
+        .contact-v2-label {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 500;
+            color: var(--c-ink);
+            margin-bottom: 6px;
+        }
+
+        .contact-v2-input,
+        .contact-v2-textarea {
+            width: 100%;
+            font-family: 'Inter', system-ui, sans-serif;
+            font-size: 14px;
+            color: var(--c-ink);
+            background: #ffffff;
+            border: 1px solid var(--c-line);
+            border-radius: 6px;
+            padding: 11px 14px;
+            box-sizing: border-box;
+            transition: border-color 0.2s ease;
+        }
+
+        .contact-v2-input:focus,
+        .contact-v2-textarea:focus {
+            outline: none;
+            border-color: var(--c-plum);
+        }
+
+        .contact-v2-textarea {
+            resize: vertical;
+            min-height: 115px;
+        }
+
+        .contact-v2-submit {
+            width: 100%;
+            padding: 13px 22px;
+            border-radius: 6px;
+            border: 1px solid var(--c-plum);
+            background: var(--c-plum);
+            color: #ffffff;
+            font-family: 'Inter', system-ui, sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .contact-v2-submit:hover {
+            background: var(--c-plum-hover);
+            border-color: var(--c-plum-hover);
+        }
+
+        .contact-form-messages {
+            margin-top: 12px;
+            font-size: 13.5px;
+        }
+
+        /* Brand Marquee */
+        .contact-v2-marquee-wrap {
+            overflow: hidden;
+            position: relative;
+            mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+        }
+
+        .contact-v2-marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 48px;
+            animation: contactMarquee 28s linear infinite;
+        }
+
+        .contact-v2-marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        .contact-v2-marquee-group {
+            display: flex;
+            align-items: center;
+            gap: 48px;
+        }
+
+        .contact-v2-marquee-group img {
+            height: 44px;
+            width: auto;
+            object-fit: contain;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .contact-v2-marquee-group img:hover {
+            opacity: 1;
+        }
+
+        @keyframes contactMarquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* Map Section */
+        .contact-v2-map-head {
+            margin-bottom: 24px;
+        }
+
+        .contact-v2-map-frame {
+            border: 1px solid var(--c-line);
+            border-radius: 8px;
+            overflow: hidden;
+            height: 420px;
+            background: var(--c-alt);
+        }
+
+        .contact-v2-map-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        @media (max-width: 991.98px) {
+            .contact-v2-sec {
+                padding: 44px 0;
+            }
+
+            .contact-v2-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .contact-v2-map-frame {
+                height: 340px;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .contact-v2-sec {
+                padding: 34px 0;
+            }
+
+            .contact-v2-form-card {
+                padding: 20px;
+            }
+
+            .contact-v2-form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-v2-map-frame {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body class="radious-4 demo-default contact-page">
+
+    <!-- KHIL Preloader -->
+    <div class="khil-preloader-wrapper loader-wrapper" id="khil-preloader" role="status" aria-live="polite" aria-label="Loading Kamat Hotels">
+        <div class="khil-preloader-backdrop-effects">
+            <div class="khil-preloader-orb khil-preloader-orb-1"></div>
+            <div class="khil-preloader-orb khil-preloader-orb-2"></div>
+        </div>
+        <div class="khil-preloader-inner loader">
+            <div class="khil-preloader-crest">
+                <svg class="khil-crest-ring-outer" viewBox="0 0 200 200" aria-hidden="true">
+                    <circle class="khil-ring-track" cx="100" cy="100" r="94" fill="none" stroke="rgba(160, 10, 168, 0.18)" stroke-width="1.5" stroke-dasharray="4 6" />
+                    <circle class="khil-ring-solid" cx="100" cy="100" r="88" fill="none" stroke="url(#khilGoldPurpleGradContact)" stroke-width="1.2" opacity="0.75" />
+                    <circle cx="100" cy="6" r="3.5" fill="#D4AF37" />
+                    <circle cx="194" cy="100" r="3.5" fill="#A00AA8" />
+                    <circle cx="100" cy="194" r="3.5" fill="#D4AF37" />
+                    <circle cx="6" cy="100" r="3.5" fill="#A00AA8" />
+                    <defs>
+                        <linearGradient id="khilGoldPurpleGradContact" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#A00AA8" />
+                            <stop offset="50%" stop-color="#D4AF37" />
+                            <stop offset="100%" stop-color="#140253" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <svg class="khil-crest-ring-inner" viewBox="0 0 160 160" aria-hidden="true">
+                    <circle cx="80" cy="80" r="74" fill="none" stroke="url(#khilInnerGradContact)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="140 280" />
+                    <defs>
+                        <linearGradient id="khilInnerGradContact" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#7d007d" stop-opacity="0" />
+                            <stop offset="50%" stop-color="#A00AA8" stop-opacity="1" />
+                            <stop offset="100%" stop-color="#D4AF37" stop-opacity="1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="khil-crest-glow"></div>
+                <div class="khil-preloader-logo">
+                    <img src="assets/images/logo-2.png" alt="Kamat Hotels (India) Limited Logo">
+                </div>
+            </div>
+            <div class="khil-preloader-brand">
+                <span class="khil-preloader-title">KAMAT HOTELS</span>
+                <span class="khil-preloader-corp">(INDIA) LIMITED</span>
+                <div class="khil-preloader-divider">
+                    <span class="khil-divider-line"></span>
+                    <span class="khil-divider-icon">◆</span>
+                    <span class="khil-divider-line"></span>
+                </div>
+                <span class="khil-preloader-sub">SINCE 1986 • ASIA'S PIONEERING HOSPITALITY</span>
+            </div>
+            <div class="khil-preloader-meter">
+                <div class="khil-preloader-progress-track">
+                    <div class="khil-preloader-progress-bar" id="khil-preloader-bar">
+                        <span class="khil-progress-sparkle"></span>
+                    </div>
+                </div>
+                <div class="khil-preloader-status-row">
+                    <span class="khil-preloader-status-text" id="khil-preloader-status">Curating bespoke hospitality...</span>
+                    <span class="khil-preloader-counter" id="khil-preloader-percent">0%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/khil-preloader.js"></script>
+
+    <!-- Primary Header -->
+    <script src="components/header.js"></script>
+
+    <!-- Inner Page Banner -->
+    <section class="khil-inner-banner" aria-label="Page Banner">
+ <div class="container">
+ <div class="khil-inner-banner-content">
+ <nav class="khil-inner-breadcrumb" aria-label="Breadcrumb">
+ <a href="index.html">Home</a>
+ <span class="khil-bc-sep" aria-hidden="true">/</span>
+ <span class="khil-bc-current" aria-current="page">Contact Us</span>
+ </nav>
+ <h1 class="khil-inner-banner-title">Let's Connect</h1>
+ <p class="khil-inner-banner-desc">
+ Have a question or want to connect with our team? Our dedicated hospitality specialists are here to assist you every step of the way.
+ </p>
+ </div>
+ </div>
+ </section>
+
+    <main class="contact-v2">
+        <!-- 1. Contact Info & Form -->
+        <section class="contact-v2-sec" aria-label="Contact Us">
+            <div class="contact-v2-w">
+                <div class="contact-v2-grid">
+                    <!-- Left: Info Cards -->
+                    <div>
+                        <p class="contact-v2-eyebrow">Get In Touch</p>
+                        <h2 class="contact-v2-h2">We’d Love to Hear From You!</h2>
+                        <p class="contact-v2-lead">
+                            Whether you are planning a memorable stay, seeking corporate partnerships, or inquiring about investor &amp; hospitality services, our team is ready to help.
+                        </p>
+
+                        <div class="contact-v2-info-list">
+                            <div class="contact-v2-info-card">
+                                <div class="contact-v2-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="contact-v2-info-title">Corporate Office</h3>
+                                    <span class="contact-v2-info-val">
+                                        KHIL House, 70-C, Nehru Road,<br>
+                                        Vile Parle (East), Adjoining Orchid Hotel,<br>
+                                        Mumbai – 400 099, India.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="contact-v2-info-card">
+                                <div class="contact-v2-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="contact-v2-info-title">Phone Number</h3>
+                                    <a href="tel:+912226164000" class="contact-v2-info-val">+91 22 2616 4000</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-v2-info-card">
+                                <div class="contact-v2-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                        <polyline points="3 7 12 13 21 7"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="contact-v2-info-title">Email Address</h3>
+                                    <a href="mailto:cs@khil.com" class="contact-v2-info-val">cs@khil.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form Card -->
+                    <div class="contact-v2-form-card">
+                        <h3 class="contact-v2-form-title">Connect With Our Team</h3>
+                        <p class="contact-v2-form-sub">Send us a message and our team will get back to you promptly.</p>
+
+                        <form id="contact-form" action="mailer.php" method="POST" class="contact-form">
+                            <div class="contact-v2-form-row">
+                                <div class="contact-v2-field">
+                                    <label class="contact-v2-label" for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" class="contact-v2-input" placeholder="Your Name" required>
+                                </div>
+                                <div class="contact-v2-field">
+                                    <label class="contact-v2-label" for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" class="contact-v2-input" placeholder="Your Email" required>
+                                </div>
+                            </div>
+
+                            <div class="contact-v2-form-row">
+                                <div class="contact-v2-field">
+                                    <label class="contact-v2-label" for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="contact-v2-input" placeholder="Your Phone">
+                                </div>
+                                <div class="contact-v2-field">
+                                    <label class="contact-v2-label" for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" class="contact-v2-input" placeholder="Subject">
+                                </div>
+                            </div>
+
+                            <div class="contact-v2-field">
+                                <label class="contact-v2-label" for="message">Message</label>
+                                <textarea id="message" name="message" class="contact-v2-textarea" placeholder="How can we assist you?" rows="4" required></textarea>
+                            </div>
+
+                            <button type="submit" class="contact-v2-submit">Send Message</button>
+                            <div id="form-messages" class="contact-form-messages"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Brand Marquee Strip -->
+        <section class="contact-v2-sec is-alt" id="brands" aria-label="Our hotel brands">
+            <div class="contact-v2-w">
+                <div class="contact-v2-marquee-wrap">
+                    <div class="contact-v2-marquee-track">
+                        <div class="contact-v2-marquee-group">
+                            <img src="assets/img/logos/orchidlogo.webp" alt="The Orchid Hotels" loading="lazy">
+                            <img src="assets/img/logos/jadhavgadlogo.webp" alt="Fort JadhavGADH" loading="lazy">
+                            <img src="assets/img/logos/mahadodhilogo.webp" alt="Mahodadhi Palace" loading="lazy">
+                            <img src="assets/img/logos/lotuslogo.webp" alt="Lotus Eco Resort" loading="lazy">
+                            <img src="assets/img/logos/iralogo.webp" alt="IRA by Orchid Hotels" loading="lazy">
+                            <img src="assets/img/logos/toyamblack.webp" alt="Toyam Retreat" loading="lazy">
+                            <img src="assets/img/logos/passaros-logo.webp" alt="Passaros" loading="lazy">
+                        </div>
+                        <div class="contact-v2-marquee-group" aria-hidden="true">
+                            <img src="assets/img/logos/orchidlogo.webp" alt="" loading="lazy">
+                            <img src="assets/img/logos/jadhavgadlogo.webp" alt="" loading="lazy">
+                            <img src="assets/img/logos/mahadodhilogo.webp" alt="" loading="lazy">
+                            <img src="assets/img/logos/lotuslogo.webp" alt="" loading="lazy">
+                            <img src="assets/img/logos/iralogo.webp" alt="" loading="lazy">
+                            <img src="assets/img/logos/toyamblack.webp" alt="" loading="lazy">
+                            <img src="assets/img/logos/passaros-logo.webp" alt="" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Map Section -->
+        <section class="contact-v2-sec" aria-labelledby="contact-map-title">
+            <div class="contact-v2-w">
+                <div class="contact-v2-map-head">
+                    <p class="contact-v2-eyebrow">Our Location</p>
+                    <h2 class="contact-v2-h2" id="contact-map-title">Visit KHIL House, Mumbai</h2>
+                </div>
+                <div class="contact-v2-map-frame">
+                    <iframe
+                        src="https://maps.google.com/maps?cid=6858414189931827733&output=embed"
+                        title="Kamat Hotels (India) Ltd. location on Google Maps"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared KHIL Footer -->
+    <script src="components/footer.js"></script>
+
+    <script defer src="assets/js/plugins/jquery.js"></script>
+    <script defer src="assets/js/plugins/metismenu.js"></script>
+    <script defer src="assets/js/plugins/contact.form.js"></script>
+    <script defer src="assets/js/vendor/bootstrap.min.js"></script>
+    <script defer src="assets/js/shared-layout.js" data-main="true"></script>
+</body>
+
+</html>

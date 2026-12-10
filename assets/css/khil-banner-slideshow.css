@@ -1,0 +1,424 @@
+/* ==========================================================================
+   KHIL HERO BANNER: SPLIT LAYOUT (Left White Text Side, Right Image Side)
+   Kamat Hotels (India) Limited (KHIL)
+   Smooth Lenis-grade sliding background without any zoom/scale effects
+   Left side: Clean white background with dark luxury typography
+   Right side: Hero imagery with corner navigation
+   ========================================================================== */
+
+.khil-hero-slideshow-section.wheel-banner-section {
+    position: relative;
+    width: 100%;
+    /* min-height: calc(100vh - 84px); */
+        min-height: calc(93vh - 84px);
+    height: auto;
+    background-color: #ffffff !important;
+    overflow: hidden;
+    padding-top: 84px; /* Space for fixed white header */
+    box-sizing: border-box;
+}
+
+.khil-hero-split-wrapper {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    min-height: calc(84vh - 74px);
+    height: 720px;
+    max-height: 844px;
+    position: relative;
+    background-color: #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   Left Column: Clean White Background with Dark Luxury Typography
+   -------------------------------------------------------------------------- */
+.khil-hero-text-col {
+    flex: 0 0 50%;
+    width: 50%;
+    background-color: #ffffff !important;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 48px 48px 48px max(36px, calc((100vw - 1620px) / 2 + 36px));
+    box-sizing: border-box;
+    position: relative;
+    z-index: 5;
+}
+
+.khil-hero-text-col .wheel-banner-content {
+    width: 100%;
+    max-width: 660px;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: left !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Eyebrow Tag on White */
+.khil-hero-text-col .khil-hero-eyebrow-tag,
+.wheel-banner-section .khil-hero-eyebrow-tag,
+h3.khil-hero-eyebrow-tag {
+    display: inline-flex !important;
+    align-items: center !important;
+    /* font-family: 'Familjen Grotesk', -apple-system, sans-serif !important; */
+    font-family: var(--font-inter), sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #802b4d !important;
+    background: #fdf2f4 !important;
+    border: 1px solid rgba(128, 43, 77, 0.22) !important;
+    padding: 6px 16px !important;
+    border-radius: 999px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 20px !important;
+    text-align: left !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Heading on White - Tight editorial line-height */
+.khil-hero-text-col .wheel-banner-content h1,
+.khil-hero-text-col .wheel-banner-content h1 *,
+.khil-hero-text-col .wheel-banner-content h1 span,
+.wheel-banner-section .wheel-banner-content h1,
+.wheel-banner-section .wheel-banner-content h1 * {
+    font-family: var(--font-heading, var(--font-inter), sans-serif) !important;
+    font-size: 54px !important;
+    line-height: 0.98 !important;
+    letter-spacing: -0.015em !important;
+    color: #121826 !important;
+    padding: 0 !important;
+    margin: 0 0 0px 0 !important;
+    text-align: left !important;
+    text-transform: uppercase !important;
+}
+
+.khil-hero-text-col .hero-heading-line,
+.wheel-banner-section .hero-heading-line {
+    display: block !important;
+    text-align: left !important;
+    color: #121826 !important;
+    line-height: 0.98 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.khil-hero-text-col .hero-heading-line + .hero-heading-line,
+.wheel-banner-section .hero-heading-line + .hero-heading-line {
+    margin-top: 4px !important;
+}
+
+.khil-hero-text-col .hero-heading-accent,
+.wheel-banner-section .hero-heading-accent {
+    color: #802b4d !important;
+}
+
+/* Description paragraph on White */
+.khil-hero-text-col .wheel-banner-content p.disc {
+    font-size: 20px !important;
+    line-height: 1.45 !important;
+    color: #4a5568 !important;
+    max-width: 580px !important;
+    margin: 0 0 36px 0 !important;
+    padding: 0 !important;
+    font-weight: 400 !important;
+    text-align: left !important;
+}
+
+/* Button */
+.khil-hero-text-col .button-group {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.khil-hero-text-col .replica-button {
+    background-color: transparent !important;
+    color: #802b4d !important;
+    border: 1px solid #802b4d !important;
+    transition: all 0.3s ease !important;
+}
+
+.khil-hero-text-col .replica-button .button-label {
+    color: #802b4d !important;
+    transition: color 300ms ease !important;
+}
+
+.khil-hero-text-col .replica-button:hover {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: none !important;
+}
+
+.khil-hero-text-col .replica-button:hover .button-label {
+    color: #ffffff !important;
+}
+
+/* --------------------------------------------------------------------------
+   Right Column: Full Image Slideshow Side
+   -------------------------------------------------------------------------- */
+.khil-hero-image-col {
+    flex: 0 0 50%;
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    min-height: 100%;
+    background-color: #0b0b0b;
+}
+
+.khil-hero-static-image-wrap,
+.khil-hero-image-col .khil-hero-bg-slideshow {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.khil-hero-static-image-wrap img,
+.khil-hero-single-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.khil-hero-image-col .khil-hero-bg-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+    transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.khil-hero-image-col .khil-hero-bg-slide {
+    position: relative;
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.khil-hero-image-col .khil-hero-bg-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    transform: none !important;
+    -webkit-transform: none !important;
+    transition: none !important;
+    animation: none !important;
+    filter: none;
+}
+
+/* Specific image position adjustments */
+.khil-hero-image-col .khil-hero-bg-slide:nth-child(2) img,
+.khil-hero-image-col .khil-hero-bg-slide img[src*="1.jpg"] {
+    object-position: center 65%;
+}
+
+.khil-hero-image-col .khil-hero-bg-slide:nth-child(3) img,
+.khil-hero-image-col .khil-hero-bg-slide img[src*="2.jpg"] {
+    object-position: center center;
+}
+
+.khil-hero-image-col .khil-hero-bg-slide:nth-child(4) img,
+.khil-hero-image-col .khil-hero-bg-slide img[src*="3.jpg"] {
+    object-position: center 35%;
+}
+
+.khil-hero-image-col .khil-hero-bg-slide:nth-child(5) img,
+.khil-hero-image-col .khil-hero-bg-slide img[src*="4.jpg"] {
+    object-position: center 20%;
+}
+
+/* Right Corner 2 Arrow Navigation Controls (Dark frosted glass inside image column) */
+.khil-hero-image-col .khil-banner-nav-corner {
+    position: absolute;
+    right: 28px;
+    bottom: 28px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(18, 18, 18, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.khil-hero-image-col .khil-banner-nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1.5px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.khil-hero-image-col .khil-banner-nav-btn:hover {
+    background: #7d007d;
+    border-color: #7d007d;
+    color: #ffffff;
+}
+
+.khil-hero-image-col .khil-banner-nav-counter {
+    /* font-family: 'Familjen Grotesk', -apple-system, sans-serif; */
+    font-family: var(--font-inter), sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 0.04em;
+    padding: 0 6px;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.khil-hero-image-col .khil-banner-nav-current {
+    color: #ffffff;
+    font-weight: 700;
+    min-width: 18px;
+    text-align: center;
+}
+
+.khil-hero-image-col .khil-banner-nav-divider {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.khil-hero-image-col .khil-banner-nav-total {
+    color: rgba(255, 255, 255, 0.7);
+    min-width: 18px;
+    text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints for Split Banner
+   -------------------------------------------------------------------------- */
+@media (max-width: 1366px) {
+    .khil-hero-text-col .wheel-banner-content h1,
+    .khil-hero-text-col .wheel-banner-content h1 *,
+    .khil-hero-text-col .wheel-banner-content h1 span {
+        font-size: 48px !important;
+        line-height: 1.1 !important;
+    }
+    .khil-hero-text-col .wheel-banner-content p.disc {
+        font-size: 18px !important;
+    }
+    .khil-hero-split-wrapper {
+        height: 640px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .khil-hero-text-col .wheel-banner-content h1,
+    .khil-hero-text-col .wheel-banner-content h1 *,
+    .khil-hero-text-col .wheel-banner-content h1 span {
+        font-size: 42px !important;
+        line-height: 1.12 !important;
+    }
+    .khil-hero-text-col .wheel-banner-content p.disc {
+        font-size: 17px !important;
+        margin-bottom: 28px !important;
+    }
+    .khil-hero-split-wrapper {
+        height: 580px;
+    }
+}
+
+@media (max-width: 991px) {
+    .khil-hero-slideshow-section.wheel-banner-section {
+        height: auto;
+        min-height: auto;
+        padding-top: 75px;
+    }
+    .khil-hero-split-wrapper {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+        max-height: none;
+    }
+    .khil-hero-text-col {
+        flex: 0 0 100%;
+        width: 100%;
+        padding: 44px 28px 36px 28px !important;
+        justify-content: center;
+    }
+    .khil-hero-text-col .wheel-banner-content {
+        max-width: 100%;
+        text-align: center !important;
+        align-items: center;
+    }
+    .khil-hero-text-col .wheel-banner-content h1,
+    .khil-hero-text-col .wheel-banner-content h1 *,
+    .khil-hero-text-col .wheel-banner-content h1 span,
+    .khil-hero-text-col .hero-heading-line {
+        text-align: center !important;
+    }
+    .khil-hero-text-col .wheel-banner-content p.disc {
+        text-align: center !important;
+        max-width: 600px;
+        margin: 0 auto 28px auto !important;
+    }
+    .khil-hero-text-col .button-group {
+        justify-content: center;
+    }
+    .khil-hero-image-col {
+        flex: 0 0 100%;
+        width: 100%;
+        height: 420px;
+        min-height: 380px;
+    }
+}
+
+@media (max-width: 575px) {
+    .khil-hero-text-col {
+        padding: 36px 18px 28px 18px !important;
+    }
+    .khil-hero-text-col .wheel-banner-content h1,
+    .khil-hero-text-col .wheel-banner-content h1 *,
+    .khil-hero-text-col .wheel-banner-content h1 span {
+        font-size: 32px !important;
+        line-height: 38px !important;
+    }
+    .khil-hero-text-col .wheel-banner-content p.disc {
+        font-size: 16px !important;
+        margin-bottom: 22px !important;
+    }
+    .khil-hero-image-col {
+        height: 300px;
+        min-height: 280px;
+    }
+    .khil-hero-image-col .khil-banner-nav-corner {
+        right: 14px;
+        bottom: 14px;
+        padding: 5px 10px;
+    }
+    .khil-hero-image-col .khil-banner-nav-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+}

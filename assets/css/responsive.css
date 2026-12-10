@@ -1,0 +1,3145 @@
+/**
+ * ====================================================================
+ * RESPONSIVE.CSS
+ * Responsive media query overrides for laptop, tablet, and mobile
+ * Follows Bootstrap 5 breakpoint conventions:
+ * - xxl: >= 1400px
+ * - xl:  >= 1200px
+ * - lg:  >= 992px
+ * - md:  >= 768px
+ * - sm:  >= 576px
+ * - xs:  <  576px
+ * ====================================================================
+ */
+.wheel-banner-section .wheel-banner-content h1,
+.wheel-banner-section .wheel-banner-content h1 * {
+  font-family: var(--font-heading) !important;
+  font-size: 52px !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.015em !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  color: #121826 !important;
+}
+
+.wheel-banner-section .hero-heading-line {
+  display: block !important;
+  line-height: 0.98 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #121826 !important;
+}
+
+.wheel-banner-section .hero-heading-line + .hero-heading-line {
+  margin-top: 4px !important;
+}
+
+.wheel-banner-section .khil-hero-eyebrow-tag {
+  /* font-family: 'Familjen Grotesk', -apple-system, sans-serif !important; */
+  font-family: var(--font-inter), sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 13.5px !important;
+  letter-spacing: 0.12em !important;
+  color: #000 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 999px !important;
+  padding: 0px 0px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  text-transform: uppercase !important;
+  margin-bottom: 10px !important;
+  line-height: 1.2 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* --------------------------------------------------
+ * 1. LARGE DESKTOPS & HIGH-DPI (min-width: 1400px)
+ * -------------------------------------------------- */
+@media (max-width: 1920px) {
+
+  .container,
+  .container-fluid.khil-container,
+  body.home-three-page .container,
+  .careers-page .container,
+  .csr-page .container,
+  .csr-page .csr-section-separator,
+  .khil-header-container,
+  .khil-about-container,
+  .khil-hotels-bento-container,
+  .khil-gallery-container,
+  .bod-container,
+  .cob-container,
+  .dir-container,
+  .reg46-container,
+  .inv-container,
+  .inc-container,
+  .notices-container,
+  .usd-container,
+  .csr-container,
+  .csr-eco-container,
+  .contact-layout-container,
+  .careers-openings,
+  .careers-section,
+  .media-content,
+  .media-page .media-content,
+  .milestone-main,
+  .desktop-snake-container,
+  .khil-achievement-wrapper,
+  .client-wrapper,
+  .khil-who-we-are-container,
+  .our-process-container,
+  .our-process .our-process-container,
+  .footer-main-area .container,
+  .khil-footer-container {
+
+    max-width: 1560px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
+
+  .container > .khil-achievement-wrapper,
+  .container > .client-wrapper,
+  .milestone-main > .desktop-snake-container {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+
+  .khil-header-container,
+  .khil-hero-slideshow-section .wheel-banner-stage,
+  .khil-about-container,
+  .khil-brand-strip .container,
+  .khil-brand-strip .khil-about-container,
+  .khil-hotels-bento-container,
+  .banner-bg-attach-agency .container,
+  .khil-gallery-section .khil-gallery-container,
+  .blog-section,
+  .khil-shared-footer .container {
+
+    max-width: 1560px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
+
+  .nav-area ul.khil-nav>li.main-nav>a {
+    font-size: 16.5px !important;
+    font-weight: 500 !important;
+
+  }
+
+
+  .header-right-group .nav-area ul.khil-nav>li.main-nav>a {
+    font-size: 16.5px !important;
+  }
+
+  .replica-button .button-label,
+  .replica-button-lgr .button-label,
+  .replica-button-lgr2 .button-label,
+  .btn-employer-login span,
+  .btn-employer-login i,
+  .header-action-buttons .replica-button .button-label {
+    font-size: 16.5px !important;
+    font-weight: 500 !important;
+  }
+
+  .wheel-banner-section .khil-hero-eyebrow-tag {
+    font-size: 13.5px !important;
+    color: #802b4d !important;
+  }
+
+  .wheel-banner-section .wheel-banner-content h1,
+  .wheel-banner-section .wheel-banner-content h1 * {
+    font-family: var(--font-heading) !important;
+    font-size: 50px !important;
+    line-height: 0.98 !important;
+    letter-spacing: normal;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #121826 !important;
+  }
+
+  .wheel-banner-section .hero-heading-line {
+    line-height: 0.98 !important;
+  }
+
+  .wheel-banner-section .hero-heading-line + .hero-heading-line {
+    margin-top: 4px !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc {
+    font-size: 24px !important;
+    line-height: 1.1 !important;
+
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc {
+    margin: 0 0 40px 0 !important;
+  }
+
+  .khil-about-stat-side .stat-number {
+    font-size: 64px;
+  }
+
+  .khil-about-subdesc,
+  .khil-about-showcase-section .khil-about-subdesc,
+  .khil-founders-subtitle,
+  .khil-founders-section .khil-founders-subtitle,
+  .khil-bento-desc,
+  .khil-hotels-bento .khil-bento-desc,
+  .banner-bg-attach-agency .hero-desc,
+  .banner-bg-attach-agency .hero-desc p,
+  .banner-bg-attach-agency .hero-intro,
+  .khil-gallery-desc,
+  .khil-gallery-section .khil-gallery-desc,
+  .khil-blog-desc,
+  .khil-blog-news-section .khil-blog-desc,
+  .contact-subtitle,
+  .rts-contact-us-strip .contact-subtitle,
+  .rts-about-area .disc,
+  .csr-foundation-desc {
+
+    font-size: 20px !important;
+  }
+
+  .khil-about-stat-side .stat-label {
+    font-size: 20px;
+    letter-spacing: normal;
+  }
+
+  .bod-section-subtitle,
+  .cob-section-subtitle,
+  .dir-section-subtitle,
+  .reg46-intro-desc,
+  .inv-section-subtitle,
+  .inc-section-subtitle,
+  .usd-intro-desc,
+  .careers-section-subtitle,
+  .media-section-subtitle,
+  .milestone-section-subtitle,
+  .csr-gallery-subtitle,
+  .contact-lead-desc,
+  .contact-subtitle,
+  .client-description,
+  .achievement-desc,
+  .khil-founders-subtitle,
+  .khil-bento-desc,
+  .khil-gallery-disc,
+  .khil-blog-desc,
+  .csr-section-desc,
+  .notices-intro-desc {
+    font-size: 20px !important;
+    line-height: 1.1 !important;
+
+  }
+
+  h3,
+  .h3,
+  .bento-card-title,
+  .contact-card-item h3,
+  .contact-info-card h3,
+  .sub-heading,
+  .subheading,
+  .sub-heading-title,
+  .card-sub-title,
+  .card-subheading {
+    font-size: 28px !important;
+    line-height: 1.3 !important;
+  }
+
+  .bento-card-text-side {
+    max-width: 60%;
+  }
+
+  .banner-bg-attach-agency .ira-banner-logo {
+    display: block;
+    width: 135px;
+    height: auto;
+    margin-bottom: 51px;
+  }
+
+
+}
+
+@media (max-width: 1600px) {
+  .replica-button .button-label, .replica-button-lgr .button-label, .replica-button-lgr2 .button-label, .btn-employer-login span, .btn-employer-login i, .header-action-buttons .replica-button .button-label {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+  }
+
+  :root {
+    --r-container-max: 1320px;
+    --r-container-pad: 32px;
+    --r-banner-minh: 420px;
+    --r-banner-pt: 48px;
+    --r-banner-pb: 48px;
+    --r-fs-eyebrow: 15px;
+    --r-fs-h1: 42px;
+    --r-lh-h1: 1.12;
+    --r-fs-disc: 17px;
+    --r-fs-h2: 32px;
+    --r-lh-h2: 1.18;
+    --r-fs-sub: 16px;
+    --r-fs-h3: 20px;
+    --r-lh-h3: 1.3;
+    --r-fs-h3-sm: 17px;
+    --r-fs-blog: 18px;
+    --r-lh-blog: 1.28;
+    --r-fs-quote: 19px;
+    --r-fs-quote-mark: 56px;
+    --r-fs-narrative-h4: 18px;
+    --r-fs-feature-h4: 14px;
+    --r-fs-media-h3: 16.5px;
+    --r-fs-body-lead: 16px;
+    --r-fs-card-desc: 14.5px;
+    --r-fs-card-link: 14.5px;
+    --r-fs-caption-role: 14px;
+    --r-fs-bod-role: 13px;
+    --r-fs-pill: 14px;
+    --r-fs-meta: 13.5px;
+    --r-fs-contact-label: 14.5px;
+    --r-fs-footer-h: 16.5px;
+    --r-fs-stat: 44px;
+    --r-fs-stat-label: 15.5px;
+    --r-fs-proc-num: 44px;
+    --r-fs-th: 14px;
+    --r-fs-td: 14.5px;
+  }
+
+  .container,
+  .container-fluid.khil-container,
+  body.home-three-page .container,
+  .careers-page .container,
+  .csr-page .container,
+  .csr-page .csr-section-separator,
+  .khil-header-container,
+  .khil-hero-slideshow-section .wheel-banner-stage,
+  .khil-about-container,
+  .khil-brand-strip .container,
+  .khil-brand-strip .khil-about-container,
+  .khil-hotels-bento-container,
+  .banner-bg-attach-agency .container,
+  .khil-gallery-section .khil-gallery-container,
+  .blog-section,
+  .khil-shared-footer .container,
+  .footer-main-area .container,
+  .khil-footer-container,
+  .bod-container,
+  .cob-container,
+  .dir-container,
+  .reg46-container,
+  .inv-container,
+  .inc-container,
+  .notices-container,
+  .usd-container,
+  .csr-container,
+  .csr-eco-container,
+  .contact-layout-container,
+  .careers-openings,
+  .careers-section,
+  .media-content,
+  .media-page .media-content,
+  .milestone-main,
+  .desktop-snake-container,
+  .khil-achievement-wrapper,
+  .client-wrapper,
+  .khil-who-we-are-container,
+  .our-process-container,
+  .our-process .our-process-container {
+    max-width: var(--r-container-max) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: var(--r-container-pad) !important;
+    padding-right: var(--r-container-pad) !important;
+  }
+
+  .container > .khil-achievement-wrapper,
+  .container > .client-wrapper,
+  .milestone-main > .desktop-snake-container {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .khil-header-container {
+    padding-top: 18px !important;
+    padding-bottom: 18px !important;
+  }
+  .header-right-group .nav-area ul.khil-nav>li.main-nav>a {
+    font-size: 15px !important;
+  }
+
+  .nav-area ul.khil-nav>li.main-nav>a {
+    font-size: 15px !important;
+  }
+
+  .nav-area ul.khil-nav {
+    gap: 20px !important;
+  }
+
+  .header-right-group .nav-area ul.khil-nav {
+    gap: 18px !important;
+  }
+
+  .header-action-buttons .btn-employer-login,
+  .header-action-buttons .btn-book-now,
+  .header-action-buttons .replica-button,
+  .header-wrapper-main .header-action-buttons .btn-employer-login,
+  .header-wrapper-main .header-action-buttons .btn-book-now,
+  .header-wrapper-main .header-action-buttons .replica-button,
+  .header-one .btn-employer-login,
+  .header-one .btn-book-now {
+    font-size: 15px !important;
+  }
+
+  .nav-area ul.khil-nav>li.has-dropdown>a::after {
+    font-size: 16.5px !important;
+  }
+
+  .header-action-buttons .btn-employer-login,
+  .header-action-buttons .btn-book-now,
+  .header-action-buttons .replica-button,
+  .header-wrapper-main .header-action-buttons .btn-employer-login,
+  .header-wrapper-main .header-action-buttons .btn-book-now,
+  .header-wrapper-main .header-action-buttons .replica-button,
+  .header-one .btn-employer-login,
+  .header-one .btn-book-now {
+
+    min-height: 56px !important;
+    padding: 0 24px !important;
+    height: 56px !important;
+    max-height: 56px !important;
+  }
+
+  .header-action-buttons a.btn-employer-login i.khil-login-icon {
+    font-size: 16px !important;
+    line-height: normal !important;
+  }
+
+  .logo-area .khil-logo {
+    max-height: 80px !important;
+  }
+
+  .khil-inner-banner,
+  body section.khil-inner-banner,
+  body.csr-page section.khil-inner-banner {
+    height: auto !important;
+    min-height: var(--r-banner-minh) !important;
+    padding: var(--r-banner-pt) 0 var(--r-banner-pb) !important;
+  }
+
+  .khil-about-stat-side .stat-number,
+  .achievement-number .stat-counter,
+  .achievement-number .odometer,
+  .achievement-number .achievement-plus {
+    font-size: var(--r-fs-stat) !important;
+  }
+
+  .khil-about-stat-side .stat-label,
+  .khil-about-stat-side .stat-label span,
+  .achievement-label {
+    font-size: var(--r-fs-stat-label) !important;
+    line-height: 1.35 !important;
+    letter-spacing: normal;
+  }
+
+  .bod-stat-num {
+    font-size: var(--r-fs-h2) !important;
+  }
+
+  .our-process-number {
+    font-size: var(--r-fs-proc-num) !important;
+  }
+
+  .wheel-banner-section .khil-hero-eyebrow-tag,
+  h3.khil-hero-eyebrow-tag {
+    font-size: var(--r-fs-eyebrow) !important;
+    line-height: 1.3 !important;
+  }
+
+  .khil-hotels-intro .hero-title,
+  h1.khil-inner-banner-title,
+  .khil-inner-banner-title,
+  .khil-inner-banner-title .title-line {
+    font-size: var(--r-fs-h1) !important;
+    line-height: var(--r-lh-h1) !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc,
+  .khil-inner-banner-desc,
+  .rts-banner-content-three .disc {
+    font-size: var(--r-fs-disc) !important;
+    line-height: 1.45 !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc {
+    line-height: 1.2 !important;
+    margin: 0 0 34px 0 !important;
+  }
+
+  h1 .khil-hero-01-text-gradient,
+  h2 .khil-hero-01-text-gradient,
+  h3 .khil-hero-01-text-gradient {
+    font-size: inherit !important;
+    line-height: inherit !important;
+  }
+
+  .khil-about-headline,
+  .khil-about-showcase-section .khil-about-headline,
+  .khil-founders-title,
+  .khil-founders-section .khil-founders-title,
+  .khil-bento-title,
+  .khil-hotels-bento .khil-bento-title,
+  .khil-gallery-title,
+  .khil-gallery-section .khil-gallery-title,
+  .khil-blog-title,
+  .khil-blog-news-section .khil-blog-title,
+  .banner-bg-attach-agency .hero-title,
+  .contact-main-title,
+  .rts-contact-us-strip .contact-main-title,
+  .title.rts-text-anime-style-1,
+  .achievement-title,
+  .legacy-main-title,
+  .client-title,
+  .khil-sec-title,
+  .khil-who-we-are-header .title,
+  .bod-section-title,
+  .cob-section-title,
+  .dir-section-title,
+  .reg46-intro-title,
+  .inv-section-title,
+  .inc-section-title,
+  .notice-title,
+  .notices-dispute-title,
+  .notices-dispute-text h2,
+  .notices-dispute-text h2.notices-dispute-title,
+  .usd-intro-title,
+  .careers-section-title,
+  .careers-openings-heading #careers-openings-title,
+  .contact-main-heading,
+  .contact-map-heading h2,
+  .csr-main-title,
+  .csr-main-title.title,
+  .csr-subheading,
+  .csr-eco-title,
+  .csr-initiatives-title,
+  .csr-foundation-title,
+  .csr-gallery-title,
+  .our-process .section-title,
+  .media-section-title,
+  .milestone-section-title,
+  .milestone-main-title {
+    font-size: var(--r-fs-h2) !important;
+    line-height: var(--r-lh-h2) !important;
+  }
+
+  .khil-about-subdesc,
+  .khil-about-showcase-section .khil-about-subdesc,
+  .khil-founders-subtitle,
+  .khil-founders-section .khil-founders-subtitle,
+  .khil-bento-desc,
+  .khil-hotels-bento .khil-bento-desc,
+  .banner-bg-attach-agency .hero-desc,
+  .banner-bg-attach-agency .hero-desc p,
+  .banner-bg-attach-agency .hero-intro,
+  .khil-gallery-desc,
+  .khil-gallery-section .khil-gallery-desc,
+  .khil-gallery-disc,
+  .khil-blog-desc,
+  .khil-blog-news-section .khil-blog-desc,
+  .contact-subtitle,
+  .rts-contact-us-strip .contact-subtitle,
+  .rts-about-area .disc,
+  .csr-foundation-desc,
+  .csr-gallery-subtitle,
+  .csr-section-desc,
+  .bod-section-subtitle,
+  .cob-section-subtitle,
+  .dir-section-subtitle,
+  .reg46-intro-desc,
+  .inv-section-subtitle,
+  .inc-section-subtitle,
+  .usd-intro-desc,
+  .careers-section-subtitle,
+  .media-section-subtitle,
+  .milestone-section-subtitle,
+  .contact-lead-desc,
+  .client-description,
+  .achievement-desc,
+  .khil-sec-desc,
+  .notices-intro-desc {
+    font-size: var(--r-fs-sub) !important;
+    line-height: 1.42 !important;
+  }
+
+  .khil-about-pill-badge,
+  .khil-about-pill-badge span,
+  .khil-blog-pill,
+  .khil-blog-pill span,
+  .section-pill-badge {
+    font-size: var(--r-fs-pill) !important;
+    line-height: 1.35 !important;
+  }
+
+  h3,
+  .h3,
+  .bento-card-title,
+  .bento-card-text-side .bento-card-title,
+  .sub-heading,
+  .subheading,
+  .sub-heading-title,
+  .card-sub-title,
+  .card-subheading,
+  .our-process-title,
+  .cob-card-title,
+  .cob-gov-title,
+  .dir-card-title,
+  .forms-column-title,
+  .careers-section-subheading h3,
+  .csr-card-title,
+  .csr-card-title.title,
+  .csr-pillar-title,
+  .csr-seedball-qa-title,
+  .milestone-title,
+  .mobile-title,
+  .bod-member-top-name,
+  .bod-member-name,
+  .bod-modal-title,
+  .bod-gov-title,
+  .legacy-photo-caption h4,
+  .leader-photo-caption h4,
+  #side-bar .about-us h4,
+  #side-bar .get-in-touch h4 {
+    font-size: var(--r-fs-h3) !important;
+    line-height: var(--r-lh-h3) !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .khil-blog-card-title,
+  .khil-blog-card-title a,
+  .inc-card-head .inc-card-title,
+  .inc-card-title,
+  .notices-portal-title,
+  .usd-pane-title,
+  .inv-empty-title,
+  .formheading,
+  .contact-card-item h3 {
+    font-size: var(--r-fs-blog) !important;
+    line-height: var(--r-lh-blog) !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .inv-current-year-title,
+  .inv-doc-title,
+  .inv-resource-title,
+  .inv-contact-detail h4,
+  .inv-highlight-val,
+  .inc-highlight-val,
+  .careers-opening-card h3,
+  .careers-value-card h3 {
+    font-size: var(--r-fs-h3-sm) !important;
+    line-height: 1.35 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .legacy-quote-box .quote-text,
+  .legacy-quote-box.legacy-quote-fullwidth .quote-text {
+    font-size: var(--r-fs-quote) !important;
+    line-height: 1.5 !important;
+  }
+
+  .legacy-quote-box::after,
+  .legacy-quote-box.legacy-quote-fullwidth::before,
+  .legacy-quote-box.legacy-quote-fullwidth::after {
+    font-size: var(--r-fs-quote-mark) !important;
+  }
+
+  .legacy-quote-box .quote-icon,
+  .legacy-quote-box.legacy-quote-fullwidth .quote-icon {
+    font-size: var(--r-fs-narrative-h4) !important;
+  }
+
+  .legacy-body-narrative h4,
+  .legacy-full-narrative h4,
+  .khil-sec-body h4,
+  .khil-who-we-are-content h4 {
+    font-size: var(--r-fs-narrative-h4) !important;
+    line-height: 1.45 !important;
+  }
+
+  .csr-eco-feature-title,
+  .filter-header-left h4 {
+    font-size: var(--r-fs-feature-h4) !important;
+    line-height: 1.35 !important;
+  }
+
+  .legacy-body-narrative p,
+  .legacy-full-narrative p,
+  .khil-sec-body p,
+  .khil-who-we-are-content.text-content-below .disc p,
+  .csr-initiatives-text p,
+  .csr-eco-desc,
+  .csr-eco-desc p,
+  .csr-gallery-disc,
+  .notice-paragraph {
+    font-size: var(--r-fs-body-lead) !important;
+    line-height: 1.62 !important;
+  }
+
+  .bento-card-desc,
+  .bento-card-text-side .bento-card-desc,
+  .bod-member-bio,
+  .bod-modal-quote,
+  .bod-modal-text,
+  .bod-gov-desc,
+  .cob-gov-desc,
+  .cob-card-desc,
+  .csr-pillar-desc,
+  .csr-seedball-qa-desc,
+  .csr-foundation-text p,
+  .inc-card-person,
+  .inc-card-head .inc-card-person,
+  .notices-dispute-text p,
+  .notices-portal-desc,
+  .notices-alert-text,
+  .form-title-text,
+  .careers-faq-list summary,
+  .careers-cta p,
+  #side-bar .about-us p {
+    font-size: var(--r-fs-card-desc) !important;
+    line-height: 1.55 !important;
+  }
+
+  .legacy-photo-caption .founder-role {
+    font-size: var(--r-fs-caption-role) !important;
+    line-height: 1.45 !important;
+  }
+
+  .bento-card-link,
+  .bento-card-link span,
+  .blog-footer .read-more,
+  .read-more {
+    font-size: var(--r-fs-card-link) !important;
+    line-height: 1.4 !important;
+  }
+
+  .category,
+  .blog-card .category,
+  .blog-meta,
+  .blog-meta span,
+  .blog-meta time,
+  .cob-badge-member,
+  .form-code-label {
+    font-size: var(--r-fs-meta) !important;
+    line-height: 1.4 !important;
+  }
+
+  .cob-table thead th,
+  .dir-table thead th {
+    font-size: var(--r-fs-th) !important;
+    line-height: 1.35 !important;
+  }
+
+  .cob-table tbody td,
+  .cob-table tbody td.cob-director-name,
+  .dir-table tbody td,
+  .dir-company-name,
+  .dir-company-name.dir-nil-text,
+  .reg46-item-link,
+  .usd-doc-title {
+    font-size: var(--r-fs-td) !important;
+    line-height: 1.45 !important;
+  }
+
+  /* Keep inherently small eyebrows, badges & footer headings compact */
+  .bod-member-headline {
+    font-size: var(--r-fs-bod-role) !important;
+    line-height: 1.35 !important;
+  }
+
+  .contact-info-title,
+  .contact-info-card h3,
+  .contact-info-card h3.contact-info-title {
+    font-size: var(--r-fs-contact-label) !important;
+    line-height: 1.35 !important;
+  }
+
+  .media-card h3 {
+    font-size: var(--r-fs-media-h3) !important;
+    line-height: 1.35 !important;
+  }
+
+  .khil-shared-footer .khil-footer-heading,
+  .khil-shared-footer .khil-footer-subheading {
+    font-size: var(--r-fs-footer-h) !important;
+    line-height: 1.4 !important;
+  }
+
+  .replica-button,
+  .replica-button-lgr,
+  .replica-button-lgr2,
+  .btn-employer-login,
+  .header-action-buttons .replica-button,
+  .header-action-buttons .btn-employer-login,
+  .csr-btn-group .replica-button .button-label,
+  .csr-btn-group .replica-button-lgr,
+  .notices-dispute-btn {
+    font-size: 15px !important;
+    height: 56px !important;
+    min-height: 54px !important;
+    max-height: 56px !important;
+    padding: 0 28px !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 1A-PLUS. 1400px TO 1600px PROPORTIONS (Scoped so <=1399.98px / tablet / mobile stay isolated)
+ * -------------------------------------------------- */
+@media (min-width: 1440px) and (max-width: 1600px) {
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-employer-login,
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-employer-login:hover,
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-employer-login:focus-visible {
+    width: 214px !important;
+    min-width: 214px !important;
+    max-width: 214px !important;
+    height: 56px !important;
+    min-height: 56px !important;
+    max-height: 56px !important;
+    padding: 0 22px !important;
+    font-size: 15px !important;
+    letter-spacing: 0.65px !important;
+  }
+
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button,
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:hover,
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:focus-visible,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button:hover,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button:focus-visible {
+    width: auto !important;
+    width: fit-content !important;
+    min-width: auto !important;
+    max-width: max-content !important;
+    height: 56px !important;
+    min-height: 56px !important;
+    max-height: 56px !important;
+    padding: 0 24px !important;
+    font-size: 15px !important;
+    letter-spacing: 0.65px !important;
+  }
+
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-employer-login span,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button .button-label,
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now span {
+    font-size: 15px !important;
+    letter-spacing: 0.65px !important;
+  }
+
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-employer-login i.khil-login-icon {
+    font-size: 16px !important;
+  }
+
+  .khil-mega-dropdown {
+    max-width: min(1360px, calc(100vw - 80px)) !important;
+  }
+
+  .khil-about-hero-grid {
+    grid-template-columns: 295px 1fr 295px !important;
+  }
+
+  .bento-visual-media {
+    height: 465px !important;
+  }
+
+  .bento-card-brand-side {
+    flex: 0 0 185px !important;
+    width: 185px !important;
+    max-width: 185px !important;
+  }
+
+  .banner-bg-attach-agency .ira-banner-content {
+    max-width: 560px !important;
+  }
+
+  .banner-bg-attach-agency .ira-banner-logo {
+    width: 125px !important;
+    margin-bottom: 42px !important;
+  }
+
+  .blog-card:nth-child(1) .blog-image {
+    height: 350px !important;
+  }
+
+  .blog-card:nth-child(2) .blog-image {
+    height: 465px !important;
+  }
+
+  .blog-card:nth-child(3) .blog-image {
+    height: 292px !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 1B. BELOW 1440px LAPTOPS (max-width: 1439.98px)
+ * -------------------------------------------------- */
+@media (max-width: 1439.98px) {
+  :root {
+    --r-container-max: 1280px;
+    --r-container-pad: 30px;
+    --r-banner-minh: 400px;
+    --r-banner-pt: 116px;
+    --r-banner-pb: 54px;
+    --r-fs-eyebrow: 13.5px;
+    --r-fs-h1: 35px;
+    --r-lh-h1: 1.15;
+    --r-fs-disc: 15.5px;
+    --r-fs-h2: 28px;
+    --r-lh-h2: 1.2;
+    --r-fs-sub: 15px;
+    --r-fs-h3: 17.5px;
+    --r-fs-h3-sm: 15.5px;
+    --r-fs-blog: 17px;
+    --r-lh-blog: 1.32;
+    --r-fs-feature-h4: 13.5px;
+    --r-fs-bod-role: 12.5px;
+    --r-fs-contact-label: 14px;
+    --r-fs-footer-h: 15px;
+    --r-fs-quote: 17.5px;
+    --r-fs-quote-mark: 50px;
+    --r-fs-narrative-h4: 16px;
+    --r-fs-media-h3: 15.5px;
+    --r-fs-body-lead: 15px;
+    --r-fs-card-desc: 14px;
+    --r-fs-card-link: 13.5px;
+    --r-fs-caption-role: 13.5px;
+    --r-fs-pill: 13px;
+    --r-fs-meta: 13px;
+    --r-fs-stat: 38px;
+    --r-fs-stat-label: 14.5px;
+    --r-fs-proc-num: 40px;
+    --r-fs-th: 13.5px;
+    --r-fs-td: 14px;
+  }
+
+  .khil-header-container {
+    max-width: 1280px !important;
+    padding: 10px 30px !important;
+  }
+
+  .logo-area .khil-logo {
+    max-height: 52px !important;
+  }
+
+  .header-right-group .nav-area ul.khil-nav > li.main-nav > a,
+  .nav-area ul.khil-nav > li.main-nav > a {
+    font-size: 13.5px !important;
+  }
+
+  .nav-area ul.khil-nav {
+    gap: 14px !important;
+  }
+
+  .header-right-group .nav-area ul.khil-nav {
+    gap: 12px !important;
+  }
+
+  .nav-area ul.khil-nav > li.has-dropdown > a::after {
+    font-size: 14.5px !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc {
+    line-height: 1.5 !important;
+    margin: 0 0 32px 0 !important;
+  }
+
+  .replica-button,
+  .replica-button-lgr,
+  .replica-button-lgr2,
+  .btn-employer-login,
+  .header-action-buttons .replica-button,
+  .header-action-buttons .btn-employer-login,
+  .csr-btn-group .replica-button .button-label,
+  .csr-btn-group .replica-button-lgr,
+  .notices-dispute-btn {
+    font-size: 13px !important;
+    height: 46px !important;
+    min-height: 46px !important;
+    max-height: 46px !important;
+    padding: 0 20px !important;
+  }
+
+  /* Unified 1280px container coverage & proportional heading scaling below 1440px */
+  .container,
+  .khil-about-showcase-section .khil-about-container,
+  .khil-hotels-bento-container,
+  .khil-gallery-section .khil-gallery-container,
+  .banner-bg-attach-agency .container,
+  section.blog-section,
+  .khil-shared-footer .container,
+  .khil-achievement-wrapper,
+  .client-wrapper,
+  .khil-who-we-are-container,
+  .our-process .our-process-container,
+  .khil-legacy-hero-section > .container,
+  .khil-legacy-hero-section > .container-fluid {
+    max-width: var(--r-container-max) !important;
+    padding-left: var(--r-container-pad) !important;
+    padding-right: var(--r-container-pad) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .khil-about-headline,
+  .khil-bento-title,
+  .khil-gallery-section .khil-gallery-title,
+  .banner-bg-attach-agency .hero-title,
+  section.blog-section .khil-blog-title,
+  .achievement-title,
+  .client-title,
+  .legacy-main-title {
+    font-size: var(--r-fs-h2) !important;
+    line-height: var(--r-lh-h2) !important;
+  }
+
+  .stat-number {
+    font-size: var(--r-fs-stat) !important;
+  }
+
+  .khil-about-stat-side {
+    gap: 28px !important;
+  }
+
+  .stat-label {
+    font-size: 14.5px !important;
+  }
+
+  .khil-about-subtext {
+    font-size: 15px !important;
+    max-width: 580px !important;
+  }
+
+  .bento-card-content {
+    padding: 0 26px 14px !important;
+    gap: 18px !important;
+  }
+
+  .bento-card-brand-side {
+    flex: 0 0 155px !important;
+    width: 155px !important;
+    max-width: 155px !important;
+  }
+
+  .bento-brand-logo-img {
+    max-width: 145px !important;
+    max-height: 75px !important;
+  }
+
+  .bento-card-desc {
+    font-size: 14.5px !important;
+    line-height: 1.5 !important;
+  }
+
+  .banner-bg-attach-agency .ira-banner-logo {
+    width: 110px !important;
+    margin-bottom: 24px !important;
+  }
+
+  .banner-bg-attach-agency .hero-desc,
+  .banner-bg-attach-agency .hero-desc p,
+  .banner-bg-attach-agency .hero-values-list li {
+    font-size: 14.5px !important;
+    line-height: 1.45 !important;
+  }
+
+  .khil-shared-footer {
+    padding-top: 46px !important;
+  }
+
+  .khil-footer-brand img {
+    max-width: 108px !important;
+  }
+
+  .khil-footer-heading,
+  .khil-footer-subheading {
+    font-size: var(--r-fs-footer-h) !important;
+    line-height: 1.35 !important;
+    margin: 0 0 12px !important;
+  }
+
+  section.blog-section .blog-card h2.blog-title,
+  .blog-card .blog-title {
+    font-family: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 22px !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0px !important;
+    font-weight: 600 !important;
+  }
+
+  .khil-shared-footer .khil-footer-column a {
+    font-size: 13.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  .khil-shared-footer .khil-footer-column li {
+    margin-bottom: 6px !important;
+  }
+
+  .khil-shared-footer .khil-footer-bottom {
+    padding: 16px 0 !important;
+    font-size: 12.5px !important;
+    gap: 12px !important;
+  }
+
+  .khil-shared-footer .khil-footer-bottom-links {
+    gap: 14px !important;
+  }
+
+  .khil-shared-footer .khil-footer-bottom-links a {
+    font-size: 12.5px !important;
+  }
+}
+
+/* Desktop-only proportional grid & IRA split adjustments between 1200px and 1439.98px */
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  .khil-about-showcase-section .khil-about-hero-grid {
+    grid-template-columns: 230px 1fr 230px !important;
+    gap: 28px !important;
+  }
+
+  .khil-about-center-content {
+    max-width: 680px !important;
+  }
+
+  .khil-hotels-bento-grid {
+    gap: 28px !important;
+  }
+
+  .bento-visual-media {
+    height: 390px !important;
+  }
+
+  .blog-grid {
+    gap: 26px !important;
+  }
+
+  .blog-card:nth-child(1) .blog-image {
+    height: 325px !important;
+  }
+
+  .blog-card:nth-child(2) .blog-image {
+    height: 425px !important;
+  }
+
+  .blog-card:nth-child(3) .blog-image {
+    height: 275px !important;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1439.98px) {
+  .banner-bg-attach-agency {
+    padding: 60px 0 !important;
+  }
+
+  .banner-bg-attach-agency::before {
+    width: 57% !important;
+    background: linear-gradient(90deg, #ffffff 0%, #ffffff 84%, rgba(255, 255, 255, 0) 100%) !important;
+  }
+
+  .banner-bg-attach-agency .ira-banner-content {
+    max-width: 510px !important;
+  }
+
+  .khil-shared-footer .khil-footer-grid {
+    gap: 18px 20px !important;
+    grid-template-columns: 1fr 0.95fr 1.15fr 1.4fr 1.4fr 0.85fr !important;
+    padding-bottom: 28px !important;
+  }
+
+  .khil-shared-footer .khil-footer-social {
+    gap: 7px !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .khil-shared-footer .khil-footer-social-link {
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 2. SMALL LAPTOPS & LANDSCAPE TABLETS (max-width: 1199.98px)
+ * -------------------------------------------------- */
+@media (max-width: 1199.98px) {
+  :root {
+    --r-container-max: 100%;
+    --r-container-pad: 24px;
+    --r-banner-minh: 380px;
+    --r-banner-pt: 150px;
+    --r-banner-pb: 60px;
+    --r-fs-eyebrow: 14px;
+    --r-fs-h1: 33px;
+    --r-lh-h1: 1.16;
+    --r-fs-disc: 15px;
+    --r-fs-h2: 26px;
+    --r-lh-h2: 1.2;
+    --r-fs-sub: 15px;
+    --r-fs-h3: 16.5px;
+    --r-lh-h3: 1.3;
+    --r-fs-h3-sm: 15.5px;
+    --r-fs-blog: 16.5px;
+    --r-lh-blog: 1.34;
+    --r-fs-quote: 17.5px;
+    --r-fs-quote-mark: 48px;
+    --r-fs-narrative-h4: 16px;
+    --r-fs-feature-h4: 13.5px;
+    --r-fs-media-h3: 15.5px;
+    --r-fs-body-lead: 15px;
+    --r-fs-card-desc: 14px;
+    --r-fs-caption-role: 13.5px;
+    --r-fs-pill: 13px;
+    --r-fs-footer-h: 14.5px;
+    --r-fs-stat: 36px;
+    --r-fs-stat-label: 14.5px;
+    --r-fs-proc-num: 36px;
+    --r-fs-th: 13.5px;
+    --r-fs-td: 14px;
+  }
+
+  .achievement-label {
+    white-space: normal !important;
+  }
+
+  .khil-header-container {
+    padding: 10px 20px !important;
+  }
+
+  .logo-area .khil-logo {
+    max-height: 48px !important;
+  }
+
+  [data-aos="fade-left"],
+  [data-aos="fade-right"],
+  [data-aos="animate__bounceInLeft"],
+  [data-aos="bounceInLeft"],
+  [data-aos="animate__bounceInLeft"].aos-animate,
+  [data-aos="bounceInLeft"].aos-animate,
+  .khil-bento-hotel-card[data-aos],
+  .khil-blog-header-right[data-aos] {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .innernobanner {
+    margin-top: 82px !important;
+  }
+
+  .innernobanner .innernobanner {
+    margin-top: 0 !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 3. TABLETS (max-width: 991.98px)
+ * Bootstrap navbar collapses at this breakpoint
+ * -------------------------------------------------- */
+@media (max-width: 991.98px) {
+  :root {
+    --r-container-pad: 20px;
+    --r-banner-minh: 350px;
+    --r-banner-pt: 148px;
+    --r-banner-pb: 54px;
+    --r-fs-eyebrow: 13px;
+    --r-fs-h1: 29px;
+    --r-lh-h1: 1.18;
+    --r-fs-disc: 14.5px;
+    --r-fs-h2: 24px;
+    --r-lh-h2: 1.22;
+    --r-fs-sub: 14.5px;
+    --r-fs-h3: 16.5px;
+    --r-fs-h3-sm: 15.5px;
+    --r-fs-blog: 16px;
+    --r-fs-quote: 16.5px;
+    --r-fs-quote-mark: 44px;
+    --r-fs-narrative-h4: 15.5px;
+    --r-fs-body-lead: 14.5px;
+    --r-fs-card-desc: 13.5px;
+    --r-fs-card-link: 13.5px;
+    --r-fs-caption-role: 13px;
+    --r-fs-bod-role: 12.5px;
+    --r-fs-pill: 12.5px;
+    --r-fs-meta: 13px;
+    --r-fs-contact-label: 14px;
+    --r-fs-footer-h: 16px;
+    --r-fs-stat: 34px;
+    --r-fs-stat-label: 14px;
+    --r-fs-proc-num: 36px;
+    --r-fs-th: 13px;
+    --r-fs-td: 13.5px;
+  }
+
+  .csr-btn-group .replica-button .button-label,
+  .csr-btn-group .replica-button-lgr,
+  .notices-dispute-btn {
+    font-size: 12.5px !important;
+  }
+
+  .csr-gallery-header-left,
+  .csr-gallery-header-right {
+    flex: 0 0 auto !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc {
+    margin: 0 auto 24px auto !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content {
+    margin: 0 auto !important;
+    text-align: center !important;
+    align-items: center;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-stage {
+    justify-content: center;
+  }
+
+  section.blog-section .blog-card h2.blog-title,
+  .blog-card .blog-title {
+    font-size: 20px !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0px !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 4. MOBILE LANDSCAPE & SMALL TABLETS (max-width: 767.98px)
+ * -------------------------------------------------- */
+@media (max-width: 767.98px) {
+  :root {
+    --r-container-pad: 16px;
+    --r-banner-minh: 320px;
+    --r-banner-pt: 146px;
+    --r-banner-pb: 48px;
+    --r-fs-eyebrow: 12.5px;
+    --r-fs-h1: 25px;
+    --r-lh-h1: 1.2;
+    --r-fs-disc: 14px;
+    --r-fs-h2: 22px;
+    --r-lh-h2: 1.24;
+    --r-fs-sub: 14px;
+    --r-fs-h3: 16px;
+    --r-fs-h3-sm: 15px;
+    --r-fs-blog: 15.5px;
+    --r-lh-blog: 1.35;
+    --r-fs-quote: 15.5px;
+    --r-fs-quote-mark: 38px;
+    --r-fs-narrative-h4: 15px;
+    --r-fs-feature-h4: 13px;
+    --r-fs-media-h3: 15px;
+    --r-fs-body-lead: 14px;
+    --r-fs-contact-label: 13.5px;
+    --r-fs-footer-h: 15.5px;
+    --r-fs-stat: 32px;
+    --r-fs-stat-label: 13.5px;
+    --r-fs-proc-num: 32px;
+    --r-fs-td: 13px;
+  }
+
+  .khil-header-container {
+    padding: 8px 16px !important;
+  }
+
+  .logo-area .khil-logo {
+    max-height: 44px !important;
+  }
+
+  /* Prevent mid-word wraps and squeezed columns on mobile bento & notice cards */
+  .bento-card-main-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+  }
+
+  .bento-card-text-side {
+    max-width: 100% !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .bento-card-title,
+  .bento-card-text-side .bento-card-title,
+  .notices-dispute-title,
+  .notices-dispute-text h2 {
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: none !important;
+  }
+
+  .notices-dispute-left {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+  }
+
+  .innernobanner {
+    margin-top: 86px !important;
+  }
+
+  .khil-hero-slideshow-section .wheel-banner-content p.disc {
+    margin: 0 auto 20px auto !important;
+  }
+
+  .innernobanner .innernobanner {
+    margin-top: 0 !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 5. SMALL MOBILE PHONES (max-width: 575.98px)
+ * -------------------------------------------------- */
+@media (max-width: 575.98px) {
+  :root {
+    --r-container-pad: 14px;
+    --r-banner-minh: 300px;
+    --r-banner-pt: 142px;
+    --r-banner-pb: 44px;
+    --r-fs-eyebrow: 12px;
+    --r-fs-h1: 22px;
+    --r-lh-h1: 1.22;
+    --r-fs-disc: 13.5px;
+    --r-fs-h2: 20px;
+    --r-lh-h2: 1.25;
+    --r-fs-sub: 13.5px;
+    --r-fs-h3: 15.5px;
+    --r-fs-h3-sm: 14.5px;
+    --r-fs-blog: 15px;
+    --r-fs-quote: 14.5px;
+    --r-fs-quote-mark: 32px;
+    --r-fs-narrative-h4: 14.5px;
+    --r-fs-feature-h4: 12.5px;
+    --r-fs-media-h3: 14.5px;
+    --r-fs-body-lead: 13.5px;
+    --r-fs-card-desc: 13px;
+    --r-fs-card-link: 13px;
+    --r-fs-caption-role: 12.5px;
+    --r-fs-bod-role: 12px;
+    --r-fs-pill: 12px;
+    --r-fs-meta: 12.5px;
+    --r-fs-footer-h: 15px;
+    --r-fs-stat: 28px;
+    --r-fs-stat-label: 13px;
+    --r-fs-proc-num: 30px;
+    --r-fs-th: 12.5px;
+    --r-fs-td: 12.5px;
+  }
+
+  .cob-table,
+  .dir-table {
+    min-width: 0 !important;
+    width: 100% !important;
+    table-layout: auto !important;
+  }
+
+  .cob-table thead th,
+  .cob-table tbody td,
+  .dir-table thead th,
+  .dir-table tbody td {
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+
+  .cob-table thead th:first-child,
+  .cob-table tbody td:first-child {
+    padding-left: 14px !important;
+    padding-right: 8px !important;
+  }
+
+  .cob-table thead th:last-child,
+  .cob-table tbody td:last-child {
+    width: 116px !important;
+    padding-left: 8px !important;
+    padding-right: 14px !important;
+  }
+
+  .cob-badge-member {
+    padding: 2px 6px !important;
+  }
+
+  .dir-table thead th:first-child,
+  .dir-table tbody td:first-child {
+    width: 42px !important;
+    white-space: nowrap !important;
+    padding-left: 12px !important;
+    padding-right: 4px !important;
+  }
+
+  .dir-table thead th:nth-child(2),
+  .dir-table tbody td:nth-child(2) {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .dir-table thead th {
+    letter-spacing: 0.2px !important;
+  }
+
+  .dir-table thead th:last-child,
+  .dir-table tbody td:last-child {
+    width: 118px !important;
+    padding-left: 6px !important;
+    padding-right: 12px !important;
+  }
+
+  .dir-table thead th:last-child {
+    white-space: nowrap !important;
+  }
+
+  .dir-designation-badge {
+    white-space: normal !important;
+    max-width: 100% !important;
+    line-height: 1.3 !important;
+    padding: 3px 7px !important;
+  }
+
+  section.blog-section .blog-card h2.blog-title,
+  .blog-card .blog-title {
+    font-size: 18px !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0px !important;
+  }
+}
+
+/* --------------------------------------------------
+ * 6. EXTRA SMALL PHONES (max-width: 380px)
+ * -------------------------------------------------- */
+@media (max-width: 380px) {
+  :root {
+    --r-fs-h1: 20px;
+    --r-fs-h2: 18px;
+    --r-fs-h3: 15px;
+    --r-fs-h3-sm: 14px;
+    --r-fs-blog: 14.5px;
+    --r-fs-quote: 14px;
+    --r-fs-narrative-h4: 14px;
+    --r-fs-body-lead: 13px;
+    --r-fs-card-desc: 12.5px;
+    --r-fs-stat: 25px;
+    --r-fs-stat-label: 12px;
+    --r-fs-th: 12px;
+    --r-fs-td: 12px;
+  }
+}
+
+/* ==========================================================================
+   HEADER & FOOTER ONLY: 90% CONTAINER SIZE (ACROSS ALL RESPONSIVE BREAKPOINTS)
+   ========================================================================== */
+.khil-header-container,
+header.header-one .khil-header-container,
+.header-one .khil-header-container,
+body header .khil-header-container {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+.khil-shared-footer .container,
+footer.khil-shared-footer .container,
+body footer.khil-shared-footer .container,
+body footer .container {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+
+/* ==========================================================================
+   GLOBAL REMOVAL OF SHADOWS ON HEADER AND ALL BUTTONS
+   ========================================================================== */
+header,
+header.header-one,
+.header-one,
+.header-one.header-relative,
+header.header--sticky,
+header.header-sticky,
+.header-sticky,
+body .header-one,
+body.radious-4 .header-one.header-relative,
+body.home-three-page .header-one.header-relative,
+body.brands-page .header-one.header-relative {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+/* All Buttons (Default, Hover, Focus, Active, and Pseudo-Elements) */
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.btn,
+.rts-btn,
+.replica-button,
+.replica-button-lgr,
+.replica-button-lgr2,
+.btn-employer-login,
+.btn-book-now,
+.khil-btn-outline,
+.khil-brands-slider-btn,
+.khil-banner-nav-btn,
+.gallery-nav-btn,
+.khil-hero-btn,
+.khil-about-btn-primary,
+.khil-about-btn-story,
+.khil-bento-btn-primary,
+.custom-submit-btn,
+.careers-button,
+.careers-job-btn,
+.search-btn,
+.csr-btn-donate,
+.csr-btn-read-more,
+.bod-member-btn,
+.btn-primary,
+.button-group a,
+.button-group button,
+.header-action-buttons a,
+.header-action-buttons button,
+.khil-hero-text-col .replica-button,
+.khil-hero-text-col a.replica-button {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+    text-shadow: none !important;
+}
+
+button:hover,
+button:focus,
+button:active,
+button:focus-visible,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.btn:hover,
+.btn:focus,
+.btn:active,
+.rts-btn:hover,
+.rts-btn:focus,
+.replica-button:hover,
+.replica-button:focus,
+.replica-button:active,
+.replica-button:focus-visible,
+.replica-button-lgr:hover,
+.replica-button-lgr2:hover,
+.btn-employer-login:hover,
+.btn-employer-login:focus,
+.btn-book-now:hover,
+.btn-book-now:focus,
+.khil-btn-outline:hover,
+.khil-brands-slider-btn:hover,
+.khil-brands-slider-btn:focus,
+.khil-banner-nav-btn:hover,
+.khil-banner-nav-btn:focus,
+.gallery-nav-btn:hover,
+.gallery-nav-btn:focus,
+.khil-hero-btn:hover,
+.khil-about-btn-primary:hover,
+.khil-about-btn-story:hover,
+.khil-bento-btn-primary:hover,
+.custom-submit-btn:hover,
+.careers-button:hover,
+.careers-job-btn:hover,
+.search-btn:hover,
+.csr-btn-donate:hover,
+.csr-btn-read-more:hover,
+.bod-member-btn:hover,
+.btn-primary:hover,
+.button-group a:hover,
+.button-group button:hover,
+.header-action-buttons a:hover,
+.header-action-buttons button:hover,
+.khil-hero-text-col .replica-button:hover,
+.khil-hero-text-col a.replica-button:hover,
+.replica-button::before,
+.replica-button:hover::before,
+.replica-button-lgr::before,
+.replica-button-lgr:hover::before,
+.btn-employer-login::before,
+.btn-employer-login:hover::before {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+/* Global Overflow & Inner Banner Container Alignment Across All Screen Sizes */
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+.khil-inner-banner .container {
+    width: 100% !important;
+    max-width: var(--r-container-max, 1440px) !important;
+    padding-left: var(--r-container-pad, 28px) !important;
+    padding-right: var(--r-container-pad, 28px) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+/* Vertically center inner banner content and scale proportionally across screens */
+.khil-inner-banner,
+body section.khil-inner-banner,
+body.csr-page section.khil-inner-banner {
+    display: flex !important;
+    align-items: center !important;
+    min-height: 500px !important;
+    height: auto !important;
+    padding: 48px 0 !important;
+}
+
+@media (max-width: 1600px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        min-height: 400px !important;
+        padding: 44px 0 !important;
+    }
+
+    .bod-main,
+    .cob-main,
+    .dir-main,
+    .inv-main,
+    .reg46-main,
+    .inc-main,
+    .notices-main,
+    .usd-main,
+    .careers-openings {
+        padding-top: 44px !important;
+        padding-bottom: 56px !important;
+    }
+}
+
+@media (max-width: 1439.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        min-height: 340px !important;
+        padding: 36px 0 !important;
+    }
+
+    .bod-main,
+    .cob-main,
+    .dir-main,
+    .inv-main,
+    .reg46-main,
+    .inc-main,
+    .notices-main,
+    .usd-main,
+    .careers-openings {
+        padding-top: 36px !important;
+        padding-bottom: 48px !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        min-height: 280px !important;
+        padding: 32px 0 !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        min-height: 230px !important;
+        padding: 28px 0 !important;
+    }
+}
+
+/* Tablet & Below 1280px Fluid Container & Typography Polish */
+@media (max-width: 1279.98px) {
+    :root {
+        --r-container-max: 100%;
+        --r-container-pad: 28px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    :root {
+        --r-container-max: 100%;
+        --r-container-pad: 22px;
+    }
+
+    #news-section.khil-news-index-match .blog-card .blog-title {
+        font-size: 16px !important;
+        line-height: 1.35 !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    :root {
+        --r-container-pad: 16px;
+    }
+}
+
+/* ==========================================================================
+   UNIFIED CORPORATE DESIGN SYSTEM (MATCHING INDEXNEW.HTML HOMEPAGE)
+   Applies clean, professional corporate palette, typography, borders,
+   cards, tables, and buttons across all inner pages.
+   ========================================================================== */
+:root {
+    --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body:not(.home-three-page) {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #141312;
+    background-color: #ffffff;
+}
+
+/* Warm stone inner banner with ineerbanner.png background & zero-overlap text safe zone */
+.khil-inner-banner,
+body section.khil-inner-banner,
+body.csr-page section.khil-inner-banner {
+    position: relative !important;
+    background-color: #fcf9fc !important;
+    background-image: url('../../ineerbanner.png') !important;
+    background-size: auto 100% !important;
+    background-position: right center !important;
+    background-repeat: no-repeat !important;
+    border-bottom: 1px solid #e5e3dc !important;
+}
+
+.khil-inner-banner::before {
+    display: none !important;
+}
+
+.khil-inner-banner::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 1 !important;
+    background: linear-gradient(90deg, rgba(252, 249, 252, 0.96) 0%, rgba(252, 249, 252, 0.88) 42%, rgba(252, 249, 252, 0) 64%) !important;
+    pointer-events: none !important;
+}
+
+.khil-inner-banner .container {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+.khil-inner-banner-content {
+    max-width: min(620px, 48%) !important;
+}
+
+@media (max-width: 1199.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        background-size: auto 88% !important;
+        background-position: right bottom !important;
+    }
+
+    .khil-inner-banner::after {
+        background: linear-gradient(90deg, rgba(252, 249, 252, 0.96) 0%, rgba(252, 249, 252, 0.9) 50%, rgba(252, 249, 252, 0) 74%) !important;
+    }
+
+    .khil-inner-banner-content {
+        max-width: 54% !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        background-size: auto 76% !important;
+        background-position: right bottom !important;
+    }
+
+    .khil-inner-banner::after {
+        background: linear-gradient(90deg, rgba(252, 249, 252, 0.97) 0%, rgba(252, 249, 252, 0.92) 56%, rgba(252, 249, 252, 0.1) 82%) !important;
+    }
+
+    .khil-inner-banner-content {
+        max-width: 58% !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        background-size: 92% auto !important;
+        background-position: right bottom !important;
+        padding-bottom: 112px !important;
+    }
+
+    .khil-inner-banner::after {
+        background: linear-gradient(180deg, rgba(252, 249, 252, 0.98) 0%, rgba(252, 249, 252, 0.94) 58%, rgba(252, 249, 252, 0.15) 100%) !important;
+    }
+
+    .khil-inner-banner-content {
+        max-width: 100% !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .khil-inner-banner,
+    body section.khil-inner-banner,
+    body.csr-page section.khil-inner-banner {
+        background-size: 115% auto !important;
+        background-position: right bottom !important;
+        padding-bottom: 96px !important;
+    }
+}
+
+.khil-inner-banner-title,
+.khil-inner-banner-title *,
+.khil-inner-banner-title .gradient-purple,
+.khil-inner-banner-title .gradient-blue,
+.khil-hero-01-text-gradient {
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    -webkit-text-fill-color: currentColor !important;
+}
+
+.khil-inner-banner-title {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    color: #141312 !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+    letter-spacing: -0.03em !important;
+    line-height: 1.12 !important;
+}
+
+.khil-inner-banner-desc {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+    color: #686663 !important;
+    max-width: 350px;
+}
+
+/* Clean corporate section headings matching indexnew.html (Inter, weight 500, -0.03em) */
+body:not(.home-three-page) h1,
+body:not(.home-three-page) h2,
+body:not(.home-three-page) h3,
+.khil-sec-title,
+.khil-bento-title,
+.achievement-title,
+.bod-section-title,
+.cob-section-title,
+.dir-section-title,
+.inc-section-title,
+.inv-section-title,
+.reg46-intro-title,
+.usd-intro-title,
+.notices-dispute-title,
+.careers-section-title,
+.csr-foundation-title,
+.csr-gallery-title,
+.contact-main-title,
+.contact-map-heading,
+.legacy-main-title,
+.client-title,
+.khil-blog-title {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+    letter-spacing: -0.03em !important;
+    line-height: 1.12 !important;
+    color: #141312 !important;
+}
+
+body:not(.home-three-page) h4,
+.our-process-title,
+.bod-member-top-name,
+.cob-card-title,
+.dir-card-title,
+.inc-card-title,
+.blog-title,
+.milestone-title {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
+    letter-spacing: -0.015em !important;
+    color: #141312 !important;
+}
+
+.khil-inner-banner-desc,
+.achievement-desc,
+.client-description,
+.khil-sec-desc,
+.our-process-details,
+.legacy-body-narrative p,
+.csr-eco-desc p,
+.khil-who-we-are-content .disc p {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    color: #686663 !important;
+}
+
+.khil-hero-01-text-gradient {
+    color: #7d007d !important;
+}
+
+/* Unified crisp corporate cards (1px #e5e3dc border, 8px radius, flat) */
+.achievement-card,
+.bod-member-card,
+.cob-card,
+.dir-card,
+.inc-card,
+.notices-dispute-card,
+.careers-opening-card,
+.careers-filter-layout .filters,
+.csr-card-inner,
+.csr-card-wrapper .inner,
+.csr-seedball-qa-card,
+.inv-table-view,
+.reg46-table-card,
+.usd-table-card {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+.achievement-card:hover,
+.bod-member-card:hover,
+.inc-card:hover,
+.careers-opening-card:hover,
+.csr-seedball-qa-card:hover {
+    border-color: #7d007d !important;
+    box-shadow: none !important;
+}
+
+/* Unified corporate tables */
+.cob-table thead th,
+.dir-table thead th,
+.reg46-table thead th,
+.inv-table thead th,
+.usd-table thead th {
+    background: #fcf9fc !important;
+    color: #141312 !important;
+    border-bottom: 1px solid #e5e3dc !important;
+    font-family: Inter, system-ui, sans-serif !important;
+    font-weight: 600 !important;
+}
+
+.cob-table td,
+.dir-table td,
+.reg46-table td,
+.inv-table td,
+.usd-table td {
+    border-bottom: 1px solid #e5e3dc !important;
+    color: #141312 !important;
+}
+
+.cob-card-header,
+.dir-card-header {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e3dc !important;
+}
+
+/* Unified corporate buttons matching indexnew.html .btn */
+.replica-button,
+.csr-btn-donate,
+.careers-job-btn,
+.search-btn,
+.notices-dispute-btn,
+.inc-btn-action.primary,
+.inv-btn-download,
+.bod-member-btn,
+.custom-submit-btn {
+    background: #7d007d !important;
+    border: 1px solid #7d007d !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+    font-family: Inter, system-ui, sans-serif !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+}
+
+.replica-button:hover,
+.csr-btn-donate:hover,
+.careers-job-btn:hover,
+.search-btn:hover,
+.notices-dispute-btn:hover,
+.inc-btn-action.primary:hover,
+.inv-btn-download:hover,
+.bod-member-btn:hover,
+.custom-submit-btn:hover {
+    background: #a81ca8 !important;
+    border-color: #a81ca8 !important;
+    color: #ffffff !important;
+}
+
+.replica-button.replica-btn-outline,
+.csr-eco-btn,
+.inc-btn-action.outline,
+.inv-toggle-btn,
+.usd-tab-btn {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    color: #141312 !important;
+    border-radius: 6px !important;
+    font-family: Inter, system-ui, sans-serif !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+}
+
+.replica-button.replica-btn-outline:hover,
+.csr-eco-btn:hover,
+.inc-btn-action.outline:hover,
+.inv-toggle-btn:hover,
+.usd-tab-btn:hover {
+    background: #ffffff !important;
+    border-color: #7d007d !important;
+    color: #7d007d !important;
+}
+
+.inv-toggle-btn.active,
+.usd-tab-btn.active {
+    background: #7d007d !important;
+    border-color: #7d007d !important;
+    color: #ffffff !important;
+}
+
+/* ==========================================================================
+   ABOUT.HTML UNIFORM CONTAINER ALIGNMENT & ALTERNATING SECTION RHYTHM
+   Ensures header, every section on about.html, and footer share the exact
+   same container width, horizontal padding, and vertical rhythm.
+   ========================================================================== */
+:root {
+    --r-container-max: 1600px;
+    --r-container-pad: 28px;
+}
+
+@media (max-width: 1920px) {
+    :root {
+        --r-container-max: 1440px;
+        --r-container-pad: 28px;
+    }
+}
+
+@media (max-width: 1600px) {
+    :root {
+        --r-container-max: 1320px;
+        --r-container-pad: 28px;
+    }
+}
+
+@media (max-width: 1439.98px) {
+    :root {
+        --r-container-max: 1240px;
+        --r-container-pad: 28px;
+    }
+}
+
+@media (max-width: 1279.98px) {
+    :root {
+        --r-container-max: 100%;
+        --r-container-pad: 28px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    :root {
+        --r-container-max: 100%;
+        --r-container-pad: 22px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    :root {
+        --r-container-max: 100%;
+        --r-container-pad: 16px;
+    }
+}
+
+.khil-header-container,
+.khil-inner-banner .container,
+.khil-achievement-section .container,
+.khil-legacy-hero-section .container,
+.client#brands .container,
+.khil-who-we-are-area .khil-who-we-are-container,
+.our-process .our-process-container,
+.csr-eco-parallax-section .csr-eco-container,
+#news-section.khil-news-index-match .khil-about-news-w,
+.bod-container,
+.cob-container,
+.dir-container,
+.inv-container,
+.reg46-container,
+.inc-container,
+.notices-container,
+.usd-container,
+.csr-container,
+.contact-layout-container,
+.careers-openings,
+.careers-section,
+.media-content,
+.milestone-main,
+.brands-page .container,
+.khil-shared-footer .container,
+body footer.khil-shared-footer .container,
+body footer .container,
+.footer-main-area .container {
+    width: 100% !important;
+    max-width: var(--r-container-max) !important;
+    padding-left: var(--r-container-pad) !important;
+    padding-right: var(--r-container-pad) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+/* Prevent double horizontal padding on nested wrappers inside .container */
+.khil-achievement-wrapper,
+.client-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Clean alternating corporate surfaces & uniform vertical spacing */
+.khil-achievement-section {
+    background-color: #ffffff !important;
+    padding: 56px 0 !important;
+}
+
+.khil-legacy-hero-section {
+    background-color: #fcf9fc !important;
+    border-top: 1px solid #e5e3dc !important;
+    border-bottom: 1px solid #e5e3dc !important;
+    padding: 56px 0 !important;
+}
+
+.client#brands {
+    background-color: #ffffff !important;
+    padding: 56px 0 !important;
+}
+
+.khil-who-we-are-area {
+    background-color: #fcf9fc !important;
+    border-top: 1px solid #e5e3dc !important;
+    border-bottom: 1px solid #e5e3dc !important;
+    padding: 56px 0 !important;
+}
+
+.our-process {
+    background-color: #ffffff !important;
+    padding: 56px 0 !important;
+}
+
+@media (max-width: 1600px) {
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process {
+        padding: 48px 0 !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process {
+        padding: 40px 0 !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process {
+        padding: 32px 0 !important;
+    }
+}
+
+/* ==========================================================================
+   ABOUT.HTML HOMEPAGE-CONSISTENT CARDS, EYEBROWS & TYPOGRAPHY
+   ========================================================================== */
+.khil-sec-pill {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin-bottom: 10px !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.08em !important;
+    color: #7d007d !important;
+}
+
+.khil-sec-pill .khil-pill-icon {
+    display: none !important;
+}
+
+.khil-legacy-photo-card,
+.leader-photo-card,
+.our-process-card,
+.client-logo-card,
+.client-logo-item {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+.leader-photo-box,
+.khil-legacy-photo-card img {
+    border-radius: 6px !important;
+}
+
+.legacy-quote-box,
+.legacy-quote-box.legacy-quote-fullwidth {
+    background: #141312 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 28px 32px !important;
+    box-shadow: none !important;
+}
+
+.legacy-quote-box .quote-text {
+    color: #ffffff !important;
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.65 !important;
+}
+
+.our-process-number {
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 600 !important;
+    color: #7d007d !important;
+    line-height: 1 !important;
+}
+
+.csr-eco-parallax-section .csr-eco-content-card {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 56px 40px 56px 0 !important;
+    box-shadow: none !important;
+}
+
+.csr-eco-parallax-section.csr-eco-reverse .csr-eco-content-card {
+    padding: 56px 0 56px 40px !important;
+}
+
+.csr-eco-eyebrow,
+.csr-eco-eyebrow i {
+    color: #7d007d !important;
+}
+
+.csr-eco-features-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    width: 100% !important;
+}
+
+.csr-eco-feature-item {
+    min-width: 0 !important;
+    padding: 16px 8px !important;
+}
+
+.csr-eco-feature-title {
+    font-size: 12.5px !important;
+    line-height: 1.3 !important;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 1360px) {
+    .csr-eco-features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .csr-eco-parallax-section .csr-eco-content-card,
+    .csr-eco-parallax-section.csr-eco-reverse .csr-eco-content-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 40px 0 !important;
+    }
+}
+
+.csr-eco-content-card .khil-blog-title,
+.csr-eco-content-card .khil-blog-title span,
+.csr-eco-content-card .khil-hero-01-text-gradient {
+    text-transform: none !important;
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.03em !important;
+    line-height: 1.15 !important;
+}
+
+.achievement-title,
+.legacy-main-title,
+.client-title,
+.khil-sec-title,
+.csr-eco-content-card .khil-blog-title,
+.csr-main-title,
+.csr-subheading,
+.csr-initiatives-title,
+.media-section-title,
+.contact-main-heading,
+.notice-title,
+.milestone-section-title {
+    font-size: clamp(26px, 2.8vw, 38px) !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.03em !important;
+    line-height: 1.15 !important;
+    color: #141312 !important;
+    text-transform: none !important;
+}
+
+/* Unified Eyebrows & Cards across CSR, Media, Brands, Contact, Investors & Milestones */
+.csr-eyebrow,
+.eyebrow {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.08em !important;
+    color: #7d007d !important;
+}
+
+.csr-eyebrow .khil-pill-icon,
+.eyebrow .khil-pill-icon {
+    display: none !important;
+}
+
+.khil-brand-card,
+.csr-initiative-card,
+.media-card,
+.contact-form-card,
+.contact-info-card,
+.notice-content-card,
+.notice-form-card,
+.inv-years-bar-wrapper,
+.inv-card,
+.milestone-card {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+.khil-brand-card:hover,
+.csr-initiative-card:hover,
+.media-card:hover,
+.notice-form-card:hover,
+.inv-card:hover {
+    border-color: #7d007d !important;
+    box-shadow: none !important;
+}
+
+/* Alternating corporate surfaces on CSR page */
+.csr-section {
+    background-color: #ffffff !important;
+}
+
+.csr-foundation-section,
+.csr-seedball-section,
+.csr-gallery-section {
+    background-color: #fcf9fc !important;
+    border-top: 1px solid #e5e3dc !important;
+    border-bottom: 1px solid #e5e3dc !important;
+}
+
+.csr-pillars-section,
+.csr-initiatives-section {
+    background-color: #ffffff !important;
+}
+
+/* ==========================================================================
+   CSR.HTML CORPORATE POLISH (MATCHING INDEXNEW.HTML)
+   ========================================================================== */
+.csr-section-separator {
+    display: none !important;
+}
+
+.csr-section,
+.csr-foundation-section,
+.csr-pillars-section,
+.csr-seedball-section,
+.csr-initiatives-section,
+.khil-gallery-section {
+    padding: 56px 0 !important;
+}
+
+@media (max-width: 1600px) {
+    .csr-section,
+    .csr-foundation-section,
+    .csr-pillars-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .khil-gallery-section {
+        padding: 48px 0 !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .csr-section,
+    .csr-foundation-section,
+    .csr-pillars-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .khil-gallery-section {
+        padding: 40px 0 !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .csr-section,
+    .csr-foundation-section,
+    .csr-pillars-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .khil-gallery-section {
+        padding: 32px 0 !important;
+    }
+}
+
+/* Sleek homepage-sized buttons on CSR */
+.csr-btn-group .replica-button {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    line-height: 1.4 !important;
+    padding: 12px 22px !important;
+    font-size: 14px !important;
+    border-radius: 6px !important;
+}
+
+.csr-btn-group .replica-button .button-label {
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+}
+
+/* Clean corporate cards, icons & images on CSR */
+.csr-pillar-card,
+.csr-eco-feature-item {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+.csr-pillar-card:hover,
+.csr-eco-feature-item:hover {
+    border-color: #7d007d !important;
+    box-shadow: none !important;
+}
+
+.csr-eco-feature-item:hover .csr-eco-feature-icon,
+.csr-eco-feature-item:hover .csr-eco-feature-title {
+    color: #7d007d !important;
+}
+
+.csr-foundation-image-wrapper,
+.csr-card-image,
+.khil-collage-item,
+.collage-item-top-left,
+.collage-item-bottom-right,
+.collage-item-full {
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+.khil-gallery-section .csr-container {
+    width: 100% !important;
+    max-width: var(--r-container-max) !important;
+    padding-left: var(--r-container-pad) !important;
+    padding-right: var(--r-container-pad) !important;
+    margin: 0 auto !important;
+}
+
+/* ==========================================================================
+   FINAL GLOBAL CORPORATE UNIFORMITY (BRANDS, MEDIA, CONTACT, INVESTORS)
+   ========================================================================== */
+:root {
+    --khil-font-serif: 'Inter', system-ui, -apple-system, sans-serif;
+    --khil-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Uniform flat corporate cards & zero shadows across Brands, Media, Contact, Investors */
+.khil-brand-card,
+.khil-brand-card:hover,
+.media-card,
+.media-card:hover,
+.contact-form-card,
+.contact-info-card,
+.contact-map-wrapper,
+.inv-years-bar-wrapper,
+.inv-card,
+.inv-card:hover,
+.inc-card,
+.inc-card:hover,
+.notices-dispute-card,
+.notice-content-card,
+.notice-form-card {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    border-radius: 8px !important;
+}
+
+/* Uniform corporate form inputs & focus states */
+.contact-form-card input,
+.contact-form-card textarea,
+.contact-form-card select,
+.careers-search-wrapper input,
+.inv-search-box input,
+.reg46-search-input {
+    font-family: 'Inter', system-ui, sans-serif !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 6px !important;
+    background: #ffffff !important;
+    color: #141312 !important;
+    box-shadow: none !important;
+}
+
+.contact-form-card input:focus,
+.contact-form-card textarea:focus,
+.contact-form-card select:focus,
+.careers-search-wrapper input:focus,
+.inv-search-box input:focus,
+.reg46-search-input:focus {
+    border-color: #7d007d !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Uniform year tabs & media filter pills */
+.inv-year-tab,
+.media-filter-btn {
+    font-family: 'Inter', system-ui, sans-serif !important;
+    border-radius: 6px !important;
+    border: 1px solid #e5e3dc !important;
+    background: #ffffff !important;
+    color: #141312 !important;
+    box-shadow: none !important;
+}
+
+.inv-year-tab.active,
+.media-filter-btn.active {
+    background: #7d007d !important;
+    border-color: #7d007d !important;
+    color: #ffffff !important;
+}
+
+/* Accessible keyboard focus indicator across all pages */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+    outline: 2px solid #7d007d;
+    outline-offset: 2px;
+}
+
+/* ==========================================================================
+   CSR.HTML IMPACT STRIP & 2x2 PARTNER SHOWCASE GRID
+   ========================================================================== */
+.csr-impact-strip {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e3dc;
+    padding: 28px 0;
+}
+
+.csr-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    align-items: center;
+}
+
+.csr-impact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 6px 12px;
+    position: relative;
+}
+
+.csr-impact-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 15%;
+    height: 70%;
+    width: 1px;
+    background: #e5e3dc;
+}
+
+.csr-impact-num {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(24px, 2.2vw, 32px);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: #141312;
+    line-height: 1.15;
+}
+
+.csr-impact-label {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #7d007d;
+    margin-top: 4px;
+}
+
+.csr-impact-sub {
+    font-size: 12px;
+    color: #686663;
+    margin-top: 2px;
+}
+
+/* 2x2 Partner NGO Showcase Grid */
+.csr-cards-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    align-items: stretch !important;
+}
+
+.csr-cards-list .csr-card-wrapper {
+    width: 100% !important;
+    margin: 0 !important;
+    display: flex !important;
+}
+
+.csr-cards-list .csr-card-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    padding: 20px !important;
+    gap: 18px !important;
+    transition: border-color 0.2s ease, transform 0.2s ease !important;
+}
+
+.csr-cards-list .csr-card-inner:hover {
+    border-color: #7d007d !important;
+    transform: translateY(-2px) !important;
+}
+
+.csr-cards-list .csr-card-image {
+    width: 100% !important;
+    height: 260px !important;
+    min-height: 260px !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.csr-cards-list .csr-card-content {
+    width: 100% !important;
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0 !important;
+}
+
+.csr-cards-list .csr-card-disc {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #686663 !important;
+    margin-bottom: 18px !important;
+}
+
+.csr-cards-list .csr-btn-group {
+    margin-top: auto !important;
+}
+
+.csr-foundation-eyebrow {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.08em !important;
+    color: #7d007d !important;
+    margin-bottom: 10px !important;
+}
+
+@media (max-width: 991.98px) {
+    .csr-impact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+
+    .csr-impact-item:nth-child(2)::after {
+        display: none;
+    }
+
+    .csr-cards-list {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .csr-impact-strip {
+        padding: 22px 0;
+    }
+
+    .csr-impact-item::after {
+        display: none;
+    }
+
+    .csr-cards-list .csr-card-image {
+        height: 220px !important;
+        min-height: 220px !important;
+    }
+}
+
+/* ==========================================================================
+   CSR.HTML CREATIVE EDITORIAL POLISH FOR ALL SECTIONS
+   ========================================================================== */
+/* 1. Green Pillars: Numbered editorial cards with icon framing & hover lift */
+.csr-pillars-grid {
+    gap: 24px !important;
+    align-items: stretch !important;
+}
+
+.csr-pillar-card {
+    position: relative;
+    height: 100% !important;
+    padding: 28px 26px !important;
+    text-align: left !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    transition: border-color 0.25s ease, transform 0.25s ease !important;
+}
+
+.csr-pillar-card:hover {
+    transform: translateY(-4px) !important;
+}
+
+.csr-pillar-card::after {
+    content: "Explore Initiative →";
+    margin-top: auto;
+    padding-top: 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #7d007d;
+    opacity: 0.85;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.csr-pillar-card:hover::after {
+    opacity: 1;
+    transform: translateX(4px);
+}
+
+.csr-pillar-icon {
+    position: static !important;
+    transform: none !important;
+    width: 56px !important;
+    height: 56px !important;
+    flex-shrink: 0 !important;
+    background: #fcf9fc !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 0 18px 0 !important;
+    padding: 10px !important;
+    overflow: hidden !important;
+}
+
+.csr-pillar-icon img {
+    position: static !important;
+    transform: none !important;
+    width: 34px !important;
+    height: 34px !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+.csr-pillar-title {
+    margin: 0 0 8px 0 !important;
+    text-align: left !important;
+}
+
+.csr-pillar-title a {
+    color: #141312 !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease;
+}
+
+.csr-pillar-card:hover .csr-pillar-title a {
+    color: #7d007d !important;
+}
+
+.csr-pillar-desc {
+    text-align: left !important;
+    margin: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #686663 !important;
+}
+
+.csr-pillar-desc br {
+    display: none !important;
+}
+
+/* 2. Foundation Editorial Showcase Cards */
+.csr-foundation-block {
+    display: flex;
+    flex-direction: column;
+    gap: 28px !important;
+}
+
+.csr-foundation-row {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 10px !important;
+    padding: 28px !important;
+    align-items: stretch !important;
+    gap: 32px !important;
+}
+
+.csr-foundation-image-wrapper {
+    height: 100% !important;
+    min-height: 360px !important;
+    overflow: hidden !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+}
+
+.csr-foundation-image-wrapper img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    transition: transform 0.5s ease !important;
+}
+
+.csr-foundation-row:hover .csr-foundation-image-wrapper img {
+    transform: scale(1.03);
+}
+
+.csr-foundation-content-col,
+.csr-foundation-row.csr-foundation-row-reverse .csr-foundation-content-col {
+    border-top: none !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    text-align: left !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start !important;
+}
+
+.csr-foundation-section .csr-foundation-title,
+.csr-foundation-section .csr-foundation-title span,
+.csr-foundation-title .khil-hero-01-text-gradient {
+    font-family: 'Inter', system-ui, sans-serif !important;
+    font-size: clamp(24px, 2.2vw, 32px) !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.025em !important;
+    line-height: 1.18 !important;
+    text-transform: none !important;
+    text-align: left !important;
+    margin-bottom: 16px !important;
+}
+
+.csr-foundation-text,
+.csr-foundation-text p {
+    text-align: left !important;
+    font-size: 14.5px !important;
+    line-height: 1.65 !important;
+    color: #686663 !important;
+}
+
+@media (max-width: 991.98px) {
+    .csr-foundation-row {
+        padding: 20px !important;
+        gap: 22px !important;
+    }
+
+    .csr-foundation-image-wrapper {
+        min-height: 260px !important;
+    }
+}
+
+/* 3. Seed Ball Q&A Cards & Collages */
+.csr-seedball-qa-card {
+    border-left: 3px solid #7d007d !important;
+    padding: 22px 24px !important;
+    transition: transform 0.2s ease, border-color 0.2s ease !important;
+}
+
+.csr-seedball-qa-card:hover {
+    transform: translateY(-3px) !important;
+}
+
+.csr-seedball-qa-icon {
+    background: #fcf9fc !important;
+    color: #7d007d !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 6px !important;
+}
+
+.khil-collage-item img,
+.collage-item-top-left img,
+.collage-item-bottom-right img,
+.collage-item-full img {
+    transition: transform 0.45s ease !important;
+}
+
+.khil-collage-item:hover img,
+.collage-item-top-left:hover img,
+.collage-item-bottom-right:hover img,
+.collage-item-full:hover img {
+    transform: scale(1.04);
+}
+
+/* 4. CSR Activity Gallery Frames */
+.khil-gallery-section .gallery-item,
+.khil-gallery-section .swiper-slide {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+.khil-gallery-section img {
+    border-radius: 8px !important;
+    transition: transform 0.45s ease !important;
+}
+
+.khil-gallery-section .swiper-slide:hover img {
+    transform: scale(1.03);
+}
+
+/* ==========================================================================
+   BRANDS.HTML & MEDIA.HTML EYE-CATCHING CORPORATE POLISH
+   ========================================================================== */
+.khil-hotels-bento-container {
+    width: 100% !important;
+    max-width: var(--r-container-max) !important;
+    padding-left: var(--r-container-pad) !important;
+    padding-right: var(--r-container-pad) !important;
+    margin: 0 auto !important;
+}
+
+.khil-bento-hotel-card {
+    background: #ffffff !important;
+    border: 1px solid #e5e3dc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    transition: border-color 0.25s ease, transform 0.25s ease !important;
+}
+
+.khil-bento-hotel-card:hover {
+    border-color: #7d007d !important;
+    transform: translateY(-3px) !important;
+}
+
+.khil-bento-hotel-card .bento-visual-media img {
+    transition: transform 0.5s ease !important;
+}
+
+.khil-bento-hotel-card:hover .bento-visual-media img {
+    transform: scale(1.04) !important;
+}
+
+.khil-bento-btn-primary {
+    background: #7d007d !important;
+    border: 1px solid #7d007d !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+.khil-bento-btn-primary:hover {
+    background: #a81ca8 !important;
+    border-color: #a81ca8 !important;
+}
+
+.bento-card-link {
+    color: #7d007d !important;
+    font-weight: 600 !important;
+}
+
+.media-card {
+    transition: border-color 0.25s ease, transform 0.25s ease !important;
+}
+
+.media-card:hover {
+    transform: translateY(-3px) !important;
+}
+
+.media-card-image img {
+    transition: transform 0.5s ease !important;
+}
+
+.media-card:hover .media-card-image img {
+    transform: scale(1.04) !important;
+}
+
+.media-card-tag {
+    background: rgba(255, 255, 255, 0.95) !important;
+    color: #141312 !important;
+    border-radius: 5px !important;
+    font-weight: 500 !important;
+    backdrop-filter: blur(6px);
+}
+
+.media-card details summary {
+    color: #7d007d !important;
+    font-weight: 600 !important;
+}

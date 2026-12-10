@@ -1,0 +1,236 @@
+/* ==========================================================================
+   KAMAT HOTELS (INDIA) LTD. (KHIL) - INNER PAGE BANNER
+   Warm stone corporate header styling matching homepage:
+   - Warm stone surface (#f7f6f3) with bottom divider (#e5e3dc)
+   - Deep charcoal heading (#141312) & muted stone subtitle (#686663)
+   - Left-aligned, balanced proportions
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.khil-inner-banner {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 460px;
+  background-color: #fcf9fc;
+  background-image: url('../../ineerbanner.png');
+  background-size: auto 100%;
+  background-position: right center;
+  background-repeat: no-repeat;
+  border-bottom: 1px solid #e5e3dc;
+  padding: 56px 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.khil-inner-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(252, 249, 252, 0.96) 0%, rgba(252, 249, 252, 0.88) 42%, rgba(252, 249, 252, 0) 64%);
+  pointer-events: none;
+}
+
+.khil-inner-banner .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--r-container-max, 1440px);
+  padding-left: var(--r-container-pad, 28px);
+  padding-right: var(--r-container-pad, 28px);
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.khil-inner-banner-content {
+  max-width: min(620px, 48%);
+  margin: 0;
+  text-align: left;
+  padding: 0;
+}
+
+/* Breadcrumb Navigation */
+.khil-inner-breadcrumb {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #686663;
+  text-align: left;
+}
+
+.khil-inner-breadcrumb a {
+  color: #686663;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.khil-inner-breadcrumb a:hover {
+  color: #a81ca8;
+}
+
+.khil-inner-breadcrumb .khil-bc-sep {
+  color: #9ca3af;
+  font-size: 12px;
+  user-select: none;
+}
+
+.khil-inner-breadcrumb .khil-bc-current {
+  color: #7d007d;
+  font-weight: 600;
+}
+
+/* Main Headline: Clean Corporate Charcoal */
+.khil-inner-banner-title {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: #141312;
+  margin: 0;
+  text-align: left;
+  text-shadow: none;
+}
+
+.khil-inner-banner-title .title-line {
+  display: inline;
+}
+
+/* Subtitle / Description: Corporate Muted Stone */
+.khil-inner-banner-desc {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(15px, 1.6vw, 17px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: #686663;
+  margin: 18px 0 0;
+  max-width: 680px;
+  text-align: left;
+  text-shadow: none;
+}
+
+.khil-inner-banner-desc br {
+  display: none;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1600px) {
+  .khil-inner-banner {
+    min-height: 400px;
+    padding: 44px 0;
+  }
+}
+
+@media (max-width: 1439.98px) {
+  .khil-inner-banner {
+    min-height: 340px;
+    padding: 36px 0;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .khil-inner-banner {
+    background-size: auto 88%;
+    background-position: right bottom;
+  }
+
+  .khil-inner-banner::after {
+    background: linear-gradient(90deg, rgba(252, 249, 252, 0.96) 0%, rgba(252, 249, 252, 0.9) 50%, rgba(252, 249, 252, 0) 74%);
+  }
+
+  .khil-inner-banner-content {
+    max-width: 54%;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .khil-inner-banner {
+    min-height: 280px;
+    padding: 32px 0;
+    background-size: auto 76%;
+    background-position: right bottom;
+  }
+
+  .khil-inner-banner::after {
+    background: linear-gradient(90deg, rgba(252, 249, 252, 0.97) 0%, rgba(252, 249, 252, 0.92) 56%, rgba(252, 249, 252, 0.1) 82%);
+  }
+
+  .khil-inner-banner-content {
+    max-width: 58%;
+  }
+
+  .khil-inner-banner-title {
+    font-size: clamp(26px, 4.4vw, 38px);
+    line-height: 1.18;
+  }
+
+  .khil-inner-banner-desc {
+    font-size: 15px;
+    margin-top: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .khil-inner-banner {
+    background-size: 92% auto;
+    background-position: right bottom;
+    padding-bottom: 112px;
+  }
+
+  .khil-inner-banner::after {
+    background: linear-gradient(180deg, rgba(252, 249, 252, 0.98) 0%, rgba(252, 249, 252, 0.94) 58%, rgba(252, 249, 252, 0.15) 100%);
+  }
+
+  .khil-inner-banner-content {
+    max-width: 100%;
+  }
+
+  .khil-inner-banner-desc br {
+    display: none;
+  }
+
+  .khil-inner-breadcrumb {
+    font-size: 12.5px;
+    margin-bottom: 14px;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .khil-inner-banner {
+    min-height: 230px;
+    padding: 28px 0 96px;
+    background-size: 115% auto;
+    background-position: right bottom;
+  }
+
+  .khil-inner-breadcrumb {
+    font-size: 12px;
+    margin-bottom: 12px;
+    gap: 6px;
+  }
+
+  .khil-inner-banner-title {
+    font-size: 24px;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+  }
+
+  .khil-inner-banner-desc {
+    font-size: 14px;
+    line-height: 1.55;
+    margin-top: 12px;
+  }
+}

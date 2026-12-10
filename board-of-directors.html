@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Board of Directors | Kamat Hotels (India) Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+  <!-- Core Vendor Styles for KHIL Header & Footer -->
+  <link rel="stylesheet" href="assets/css/plugins/fontawesome.css?v=14">
+  <link rel="stylesheet" href="assets/css/plugins/metismenu.css?v=14">
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css?v=14">
+  <link rel="stylesheet" href="assets/css/style.css?v=14">
+  <link rel="stylesheet" href="assets/css/khil-header.css?v=14">
+  <link rel="stylesheet" href="assets/css/custom.css?v=14">
+
+  <!-- Dedicated Board of Directors Stylesheet (No inline CSS) -->
+  <link rel="stylesheet" href="assets/css/board-of-directors.css?v=14">
+    <link rel="stylesheet" href="assets/css/inner-banner.css?v=14">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body class="radious-4 demo-default board-directors-page">
+
+  <!-- ==========================================================================
+       KHIL CLASSIC ANIMATED LUXURY PRELOADER
+       ========================================================================== -->
+  <div class="khil-preloader-wrapper loader-wrapper" id="khil-preloader" role="status" aria-live="polite" aria-label="Loading Kamat Hotels">
+      <div class="khil-preloader-backdrop-effects">
+          <div class="khil-preloader-orb khil-preloader-orb-1"></div>
+          <div class="khil-preloader-orb khil-preloader-orb-2"></div>
+      </div>
+      
+      <div class="khil-preloader-inner loader">
+          <div class="khil-preloader-crest">
+              <svg class="khil-crest-ring-outer" viewBox="0 0 200 200" aria-hidden="true">
+                  <circle class="khil-ring-track" cx="100" cy="100" r="94" fill="none" stroke="rgba(160, 10, 168, 0.18)" stroke-width="1.5" stroke-dasharray="4 6" />
+                  <circle class="khil-ring-solid" cx="100" cy="100" r="88" fill="none" stroke="url(#khilGoldPurpleGradBod)" stroke-width="1.2" opacity="0.75" />
+                  <circle cx="100" cy="6" r="3.5" fill="#D4AF37" />
+                  <circle cx="194" cy="100" r="3.5" fill="#A00AA8" />
+                  <circle cx="100" cy="194" r="3.5" fill="#D4AF37" />
+                  <circle cx="6" cy="100" r="3.5" fill="#A00AA8" />
+                  <defs>
+                      <linearGradient id="khilGoldPurpleGradBod" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#A00AA8" />
+                          <stop offset="50%" stop-color="#D4AF37" />
+                          <stop offset="100%" stop-color="#140253" />
+                      </linearGradient>
+                  </defs>
+              </svg>
+
+              <svg class="khil-crest-ring-inner" viewBox="0 0 160 160" aria-hidden="true">
+                  <circle cx="80" cy="80" r="74" fill="none" stroke="url(#khilInnerGradBod)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="140 280" />
+                  <defs>
+                      <linearGradient id="khilInnerGradBod" x1="0%" y1="0%" x2="100%" y2="0%">
+                          <stop offset="0%" stop-color="#7d007d" stop-opacity="0" />
+                          <stop offset="50%" stop-color="#A00AA8" stop-opacity="1" />
+                          <stop offset="100%" stop-color="#D4AF37" stop-opacity="1" />
+                      </linearGradient>
+                  </defs>
+              </svg>
+
+              <div class="khil-crest-glow"></div>
+
+              <div class="khil-preloader-logo">
+                  <img src="assets/images/logo-2.png" alt="Kamat Hotels (India) Limited Logo">
+              </div>
+          </div>
+
+          <div class="khil-preloader-brand">
+              <span class="khil-preloader-title">KAMAT HOTELS</span>
+              <span class="khil-preloader-corp">(INDIA) LIMITED</span>
+              
+              <div class="khil-preloader-divider">
+                  <span class="khil-divider-line"></span>
+                  <span class="khil-divider-icon">◆</span>
+                  <span class="khil-divider-line"></span>
+              </div>
+              
+              <span class="khil-preloader-sub">SINCE 1986 • ASIA'S PIONEERING HOSPITALITY</span>
+          </div>
+
+          <div class="khil-preloader-meter">
+              <div class="khil-preloader-progress-track">
+                  <div class="khil-preloader-progress-bar" id="khil-preloader-bar">
+                      <span class="khil-progress-sparkle"></span>
+                  </div>
+              </div>
+              <div class="khil-preloader-status-row">
+                  <span class="khil-preloader-status-text" id="khil-preloader-status">Curating bespoke hospitality...</span>
+                  <span class="khil-preloader-counter" id="khil-preloader-percent">0%</span>
+              </div>
+          </div>
+      </div>
+  </div>
+  <script src="assets/js/khil-preloader.js"></script>
+
+  <!-- TOP UTILITY BAR -->
+  <!-- <div class="bod-top-bar">
+    <div class="bod-container">
+      <div class="bod-top-bar-inner">
+        <div class="bod-ticker-group">
+          <span class="bod-ticker-pulse"></span>
+          <span>BSE: 526668 | NSE: KAMATHOTEL</span>
+          <span class="bod-ticker-badge">₹284.50 (+1.85%)</span>
+          <span class="bod-top-bar-divider">|</span>
+          <span>Pioneers in Eco-Hospitality (Asia's First Ecotel Certification)</span>
+        </div>
+        <div class="bod-top-bar-links">
+          <a href="csr.html">CSR</a>
+          <a href="media.html">Media</a>
+          <a href="careers.html">Careers</a>
+          <a href="contact.html">Contact</a>
+          <span class="bod-top-bar-divider">|</span>
+          <a href="employee-login.html">Employer Login</a>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- PRIMARY NAVIGATION HEADER -->
+  <script src="components/header.js"></script>
+
+      <!-- KHIL Inner Page Banner -->
+    <section class="khil-inner-banner" aria-label="Page Banner">
+ <div class="container">
+ <div class="khil-inner-banner-content">
+ <nav class="khil-inner-breadcrumb" aria-label="Breadcrumb">
+ <a href="index.html">Home</a>
+ <span class="khil-bc-sep" aria-hidden="true">/</span>
+ <span>Who We Are</span>
+ <span class="khil-bc-sep" aria-hidden="true">/</span>
+ <span class="khil-bc-current" aria-current="page">Board of Directors</span>
+ </nav>
+ <h1 class="khil-inner-banner-title">Visionary Leadership &amp; Governance Steering Our Sustainable Future!</h1>
+ <p class="khil-inner-banner-desc">
+ Distinguished leaders, environmental pioneers, and industry visionaries steering Kamat Hotels (India) Limited towards lasting stakeholder value.
+ </p>
+ </div>
+ </div>
+ </section>
+
+  <!-- MAIN DIRECTORS DIRECTORY -->
+  <main class="bod-main">
+    <div class="bod-container">
+      <section class="bod-section" id="board-members">
+        <div class="bod-directors-grid">
+          <!-- Member 1: Dr. Vithal Venkatesh Kamat -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Vithal Venkatesh Kamat.png" alt="Dr. Vithal Venkatesh Kamat - Chairman and Managing Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Dr. Vithal Venkatesh Kamat</div>
+                <h3 class="bod-member-headline">Chairman &amp; Managing Director</h3>
+                <p class="bod-member-bio">
+                  Pioneered Asia's first Ecotel certification. Renowned environmentalist, author, antiquarian, and visionary leader steering KHIL's green hospitality journey for over 35 years.
+                </p>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Member 2: Mr. Vishal Vithal Kamat -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Vishal Vithal Kamat.png" alt="Mr. Vishal Vithal Kamat - Executive Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Vishal Vithal Kamat</div>
+                <h3 class="bod-member-headline">Executive Director</h3>
+                <p class="bod-member-bio">
+                  Hotel management graduate from IHMCTAN Mumbai. Driving strategic brand modernization, agile operational systems, and nationwide portfolio expansion across all KHIL hospitality brands.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 3: Miss. Vidita Vithal Kamat -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Vidita Vithal Kamat.png" alt="Miss. Vidita Vithal Kamat - Non-Executive Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Miss. Vidita Vithal Kamat</div>
+                <h3 class="bod-member-headline">Non-Executive Director</h3>
+                <p class="bod-member-bio">
+                  B.Com from Mumbai University with Craft Course diploma. Brings over a decade of specialized culinary leadership and operational mastery in the confectionery and bakery industries.
+                </p>
+              </div>
+            
+            </div>
+          </article>
+
+          <!-- Member 4: Mr. Sanjeev Rajgarhia -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Sanjeev Rajgarhia.png" alt="Mr. Sanjeev Rajgarhia - Independent Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Sanjeev Rajgarhia</div>
+                <h3 class="bod-member-headline">Independent Director</h3>
+                <p class="bod-member-bio">
+                  Over 37 years steering active pharmaceutical ingredient supply chains. Expert in international shipping logistics, commercial governance, patents, and intellectual property legal frameworks.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 5: Mrs. Harinder Pal Kaur -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Harinder Pal Kaur.png" alt="Mrs. Harinder Pal Kaur - Independent Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mrs. Harinder Pal Kaur</div>
+                <h3 class="bod-member-headline">Independent Director</h3>
+                <p class="bod-member-bio">
+                  M.A. in Economics from Mumbai University with 20+ years coordinating environmentally sustainable hospitality projects, ecological design guidelines, and natural holistic wellness.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 6: Mr. Vilas Ramchandra Koranne -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Vilas Ramchandra Koranne.png" alt="Mr. Vilas Ramchandra Koranne - Independent Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Vilas Ramchandra Koranne</div>
+                <h3 class="bod-member-headline">Independent Director</h3>
+                <p class="bod-member-bio">
+                  B.E. (Civil) from Bombay University (1976). Distinguished 33-year career across Municipal Corporation of Greater Mumbai (M.C.G.M.), retiring as Deputy Chief Engineer before joining KHIL.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 7: Mr. Ajit Naik -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Ajit Naik.png" alt="Mr. Ajit Naik - Independent Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Ajit Naik</div>
+                <h3 class="bod-member-headline">Independent Director</h3>
+                <p class="bod-member-bio">
+                  MBA from University of Pune with 30+ years across ICICI Bank, Aditya Birla Financial Services, and 5 years as MD of Entity Developers, specializing in strategic finance and realty advisory.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 8: Mr. Tej Mayur Contractor -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Tej Mayur Contractor.png" alt="Mr. Tej Mayur Contractor - Independent Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Tej Mayur Contractor</div>
+                <h3 class="bod-member-headline">Independent Director</h3>
+                <p class="bod-member-bio">
+                  MBA from SP Jain. Chairman of Advisory Body IT &amp; Legal Matters at FIATA Geneva, President of Indian Institute of Freight Forwarders (FFFAI), and multimodal logistics authority.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 9: Mr. Ramnath P. Sarang -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/Ramnath P. Sarang.png" alt="Mr. Ramnath P. Sarang - Independent Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Ramnath P. Sarang</div>
+                <h3 class="bod-member-headline">Independent Director</h3>
+                <p class="bod-member-bio">
+                  B.Com (Hons) with an extensive hospitality management career spanning over 25 years. Guides operations benchmarking, service excellence, and corporate fiduciary stewardship.
+                </p>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Member 10: Mr. Kaushal K. Biyani -->
+          <article class="bod-member-card">
+            <div class="bod-member-photo-wrap">
+              <img src="assets/img/HD images/kaushal.png" alt="Mr. Kaushal K. Biyani - Non-Executive Director" class="bod-member-photo"/>
+            </div>
+            <div class="bod-member-info">
+              <div>
+                <div class="bod-member-top-name">Mr. Kaushal K. Biyani</div>
+                <h3 class="bod-member-headline">Non-Executive Director</h3>
+                <p class="bod-member-bio">
+                  Chartered Accountant earning All India Rank 22 (AIR-22) and Narsee Monjee alumnus. 16+ years leading structured credit, treasury, and corporate finance, formerly with EY and Essar Group.
+                </p>
+              </div>
+            
+            </div>
+          </article>
+        </div>
+
+       
+       
+      </section>
+    </div>
+  </main>
+
+  <!-- DIRECTOR DETAIL MODAL DIALOG -->
+  <div class="bod-modal-backdrop" id="bodDirectorModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="bod-modal-container">
+      <button type="button" class="bod-modal-close" id="bodModalClose" aria-label="Close details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="bod-modal-grid">
+        <div class="bod-modal-photo-col">
+          <img id="bodModalImg" src="" alt=""/>
+        </div>
+        <div class="bod-modal-body-col">
+          <span class="bod-modal-category" id="bodModalCategory">Leadership</span>
+          <h3 class="bod-modal-title" id="bodModalName">Director Name</h3>
+          <p class="bod-modal-subtitle" id="bodModalRole">Designation / DIN</p>
+          <div class="bod-modal-quote" id="bodModalQuote" style="display: none;"></div>
+          <p class="bod-modal-text" id="bodModalBio">Full biography text goes here.</p>
+          <div class="bod-modal-badges" id="bodModalBadges"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared KHIL Footer Component -->
+  <script src="components/footer.js"></script>
+
+  <!-- Director Detail Modal Vanilla Script -->
+  <script>
+    (function() {
+      const directors = {
+        'dr-vithal-kamat': {
+          name: 'Dr. Vithal Venkatesh Kamat',
+          role: 'Chairman & Managing Director | DIN: 00196211',
+          category: 'Promoter & Founder',
+        photo: 'assets/img/HD images/Vithal Venkatesh Kamat.png',
+          quote: '"Sustainable hospitality is not an option; it is our sacred responsibility toward future generations and planet Earth."',
+          bio: 'Dr. Vithal Venkatesh Kamat, a second-generation restaurateur, pioneer in green hotels, environmentalist, entrepreneur, educationalist, antiquarian, ornithologist, author, globetrotter, and a black belt holder in karate, is a versatile personality. Having begun his journey in a small, family-owned vegetarian restaurant, Dr. Vithal Kamat today is Chairman and Managing Director of Kamat Hotels (India) Limited, pioneering Asia\'s First Ecotel Certification.',
+          badges: ['Pioneer in Green Ecotels', 'Renowned Author & Antiquarian', 'Karate Black Belt', '35+ Years Leadership']
+        },
+        'mr-vishal-kamat': {
+          name: 'Mr. Vishal Vithal Kamat',
+          role: 'Executive Director | Inducted w.e.f. 27th May, 2023',
+          category: 'Executive Leadership',
+          photo: 'assets/img/HD images/Vishal Vithal Kamat.png',
+          quote: '"Blending heritage Indian warmth with agile, contemporary hospitality systems and eco-forward guest experiences."',
+          bio: 'Mr. Vishal Vithal Kamat has been inducted on the Board w.e.f. 27th May, 2023. Mr. Vishal Vithal Kamat is a science graduate (BSc) with specialisation in Hotel Management from the premier Institute of Hotel Management and Catering Technology and Applied Nutrition (IHMCTAN), Mumbai. He has extensive experience in the Hotel Industry and has been closely associated with the operations and brand expansion of the Company.',
+          badges: ['B.Sc Hotel Management (IHMCTAN Mumbai)', 'Hospitality Operations & Expansion', 'Strategic Brand Transformation']
+        },
+        'miss-vidita-kamat': {
+          name: 'Miss. Vidita Vithal Kamat',
+          role: 'Non-Executive Non-Independent Director | Inducted 29th Sept 2020',
+          category: 'Non-Executive Leadership',
+          photo: 'assets/img/HD images/Vidita Vithal Kamat.png',
+          quote: '',
+          bio: 'Miss. Vidita Vithal Kamat was inducted on the Board w.e.f. 29th September 2020. She has a B.Com graduate from Mumbai University and Diploma in Craft Course. She brings an extensive experience of about 10 years in the Bakery and Confectionery industry.',
+          badges: ['B.Com (Mumbai University)', 'Diploma in Craft Course', '10+ Years F&B Expertise']
+        },
+        'mr-sanjeev-rajgarhia': {
+          name: 'Mr. Sanjeev Rajgarhia',
+          role: 'Independent Director | Inducted 28th Aug 2020',
+          category: 'Independent Leadership',
+          photo: 'assets/img/HD images/Sanjeev Rajgarhia.png',
+          quote: '',
+          bio: 'Mr. Sanjeev Badriprasad Rajgarhia was inducted w.e.f. 28th August 2020. He holds a B.Com from Mumbai University, Diplomas in Pharmaceutical Business Management, Shipping Management, and Patents Law & IPR Laws. Engaged in Pharmaceuticals Active Ingredient Supply Business since 1983.',
+          badges: ['37+ Years Enterprise Experience', 'Patents & IPR Law Specialist', 'Pharma Supply Chain Leader']
+        },
+        'mrs-harinder-kaur': {
+          name: 'Mrs. Harinder Pal Kaur',
+          role: 'Independent Director',
+          category: 'Independent Leadership',
+          photo: 'assets/img/HD images/Harinder Pal Kaur.png',
+          quote: '',
+          bio: 'Mrs. Harinder Pal Kaur completed M.A (Economics) from Mumbai University. She has experience over two decades in coordinating hospitality projects for environmentally sustainable design and operational practices. Currently pioneering holistic healing and nutritionally dense produce natural practices in Punjab.',
+          badges: ['M.A. (Economics)', '20+ Years ESG Experience', 'Sustainable Hospitality Specialist']
+        },
+        'mr-vilas-koranne': {
+          name: 'Mr. Vilas Ramchandra Koranne',
+          role: 'Independent Director | Inducted 29th June 2021',
+          category: 'Independent Leadership',
+          photo: 'assets/img/HD images/Vilas Ramchandra Koranne.png',
+          quote: '',
+          bio: 'Mr. Koranne holds a B.E. (Civil) from Bombay University (1976). He served in Municipal Corporation of Greater Mumbai (M.C.G.M.) as Sub Engineer, Assistant Engineer, and Deputy Chief Engineer over a legendary 33-year career before joining KHIL board w.e.f. 29th June 2021.',
+          badges: ['B.E. Civil (Bombay University)', 'M.C.G.M. Veteran', '33+ Years Infrastructure Governance']
+        },
+        'mr-ajit-naik': {
+          name: 'Mr. Ajit Naik',
+          role: 'Independent Director | Inducted 27th May 2023',
+          category: 'Independent Leadership',
+          photo: 'assets/img/HD images/Ajit Naik.png',
+          quote: '',
+          bio: 'Brings 25 years across leading financial conglomerates including ICICI Bank, Aditya Birla Financial Services / Birla Sun Life, and Gramophone Co, and 5 years as MD of Entity Developers Pvt Ltd. Holds MBA from University of Pune, specializing in customer lifecycle, strategy, and corporate advisory.',
+          badges: ['MBA (Univ of Pune)', 'Ex-ICICI & Aditya Birla', '30+ Years Financial Advisory']
+        },
+        'mr-tej-contractor': {
+          name: 'Mr. Tej Mayur Contractor',
+          role: 'Independent Director | Inducted 27th May 2023',
+          category: 'Independent Leadership',
+          photo: 'assets/img/HD images/Tej Mayur Contractor.png',
+          quote: '',
+          bio: 'B.Com (H.R. College), MBA (SP Jain). Chairman of Advisory Body IT & Legal Matters at FIATA Geneva. President of Indian Institute of Freight Forwarders (FFFAI) and Shipping Line Committee Chairman of Brihanmumbai Customs Brokers Association.',
+          badges: ['FIATA Geneva Advisory', 'President FFFAI', 'Global Logistics Authority']
+        },
+        'mr-ramnath-sarang': {
+          name: 'Mr. Ramnath P. Sarang',
+          role: 'Independent Director | Inducted 27th May 2019',
+          category: 'Independent Leadership',
+          photo: 'assets/img/HD images/Ramnath P. Sarang.png',
+          quote: '',
+          bio: 'B.Com Graduate (Hons) with varied and rich professional hospitality management background spanning over 25 years. Appointed Non-Executive Independent Director w.e.f. 27th May, 2019, providing operational guidance and industry benchmarking.',
+          badges: ['B.Com (Hons)', '25+ Years Hospitality Management', 'Operations & Governance']
+        },
+        'mr-kaushal-biyani': {
+          name: 'Mr. Kaushal K. Biyani',
+          role: 'Non-Executive Non-Independent Director',
+          category: 'Audit & Financial Governance',
+          photo: 'assets/img/HD images/kaushal.png',
+          quote: '',
+          bio: 'Chartered Accountant earning All India Rank 22 (AIR-22) and B.Com from Narsee Monjee College. Over 16 years of distinguished leadership in structured credit and corporate finance; previously associated with Ernst & Young (EY) and Essar Group.',
+          badges: ['CA (AIR-22)', 'Ex-EY & Essar Group', '16+ Years Structured Finance']
+        }
+      };
+
+      const modal = document.getElementById('bodDirectorModal');
+      const closeBtn = document.getElementById('bodModalClose');
+      const modalImg = document.getElementById('bodModalImg');
+      const modalCategory = document.getElementById('bodModalCategory');
+      const modalName = document.getElementById('bodModalName');
+      const modalRole = document.getElementById('bodModalRole');
+      const modalQuote = document.getElementById('bodModalQuote');
+      const modalBio = document.getElementById('bodModalBio');
+      const modalBadges = document.getElementById('bodModalBadges');
+
+      function openModal(id) {
+        const d = directors[id];
+        if (!d) return;
+
+        modalImg.src = d.photo;
+        modalImg.alt = d.name;
+        modalCategory.textContent = d.category;
+        modalName.textContent = d.name;
+        modalRole.textContent = d.role;
+        modalBio.textContent = d.bio;
+
+        if (d.quote) {
+          modalQuote.textContent = d.quote;
+          modalQuote.style.display = 'block';
+        } else {
+          modalQuote.style.display = 'none';
+        }
+
+        modalBadges.innerHTML = '';
+        if (d.badges && d.badges.length) {
+          d.badges.forEach(badge => {
+            const span = document.createElement('span');
+            span.className = 'bod-modal-pill';
+            span.textContent = badge;
+            modalBadges.appendChild(span);
+          });
+        }
+
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.bod-member-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          const dirId = this.getAttribute('data-director');
+          openModal(dirId);
+        });
+      });
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', closeModal);
+      }
+
+      if (modal) {
+        modal.addEventListener('click', function(e) {
+          if (e.target === modal) {
+            closeModal();
+          }
+        });
+      }
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+
+  <!-- Shared KHIL Layout Scripts -->
+  <script defer src="assets/js/plugins/jquery.js"></script>
+  <script defer src="assets/js/plugins/metismenu.js"></script>
+  <script defer src="assets/js/vendor/bootstrap.min.js"></script>
+  <script defer src="assets/js/shared-layout.js" data-main="true"></script>
+</body>
+</html>

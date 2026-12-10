@@ -1,0 +1,4485 @@
+@font-face {
+  font-family: 'Boldonse';
+  src: url('../fonts/boldonse.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /*--font-heading: "Boldonse", sans-serif;*/
+  /*--font-heading: "Familjen Grotesk", sans-serif;*/
+  --font-inter: "Inter","Inter Fallback";
+  --font-heading: var(--font-inter), sans-serif;
+  --font-primary: var(--font-inter), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+/* ==========================================================================
+   KAMAT HOTELS (INDIA) LTD. (KHIL) - CUSTOM STYLES
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   IRA by Orchid Hotels Banner (using assets/images/about/irabann.jpg)
+   -------------------------------------------------------------------------- */
+.banner-bg-attach-agency {
+  position: relative;
+  background-color: #ffffff;
+  min-height: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Dedicated Parallax Viewport & Image Layer */
+.ira-parallax-wrap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ira-parallax-img {
+  position: absolute;
+  top: -45px;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 90px);
+  object-fit: cover;
+  object-position: center right;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.banner-bg-attach-agency::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: white;
+  width: 50%;
+}
+
+.rts-contact-us-strip{
+  background: #fff !important;
+}
+
+.banner-bg-attach-agency .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1620px !important;
+  margin: 0 auto !important;
+  padding-left: 36px !important;
+  padding-right: 36px !important;
+  box-sizing: border-box !important;
+}
+
+.banner-bg-attach-agency .ira-banner-content {
+  max-width: 600px;
+  margin-left: 0;
+  margin-right: auto;
+  text-align: left;
+}
+
+.banner-bg-attach-agency .ira-banner-logo {
+  display: block;
+  width: 165px;
+  height: auto;
+  margin-bottom: 51px;
+}
+
+.banner-bg-attach-agency .hero-title {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #111111;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+.banner-bg-attach-agency .hero-desc {
+  font-size: 15.5px;
+line-height: 1.2;
+  color: #2b2b2b;
+  margin: 0 0 38px 0;
+  font-weight: 400;
+}
+
+.banner-bg-attach-agency .hero-desc p {
+  margin-bottom: 12px;
+  color: #2b2b2b;
+      line-height: 1.2;
+}
+
+.banner-bg-attach-agency .hero-intro strong {
+  color: #111111;
+  font-weight: 700;
+}
+
+.banner-bg-attach-agency .hero-values-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 10px 0 16px 0;
+}
+
+.banner-bg-attach-agency .hero-values-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+.banner-bg-attach-agency .hero-values-list li::before {
+  content: "•";
+  position: absolute;
+  left: 3px;
+  top: 0;
+  color: #7d007d;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.banner-bg-attach-agency .hero-values-list li strong {
+  color: #111111;
+  font-weight: 700;
+}
+
+.banner-bg-attach-agency .hero-action {
+  margin-top: 22px;
+}
+
+.banner-bg-attach-agency .khil-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  border-radius: 6px;
+  background: transparent !important;
+  border: 1.5px solid #111111 !important;
+  color: #111111;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+}
+
+.banner-bg-attach-agency .khil-btn-outline,
+.banner-bg-attach-agency .khil-btn-outline * {
+  color: #111111 !important;
+  transition: color 0.25s ease !important;
+}
+
+.banner-bg-attach-agency .khil-btn-outline:hover {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+}
+
+.banner-bg-attach-agency .khil-btn-outline:hover * {
+  color: #ffffff !important;
+}
+
+.banner-bg-attach-agency .khil-btn-outline:hover i {
+  transform: translateX(3px) !important;
+}
+
+@media (max-width: 991px) {
+  .banner-bg-attach-agency {
+    padding: 60px 0;
+    min-height: auto;
+  }
+
+  .banner-bg-attach-agency::before {
+    display: none;
+  }
+
+  .ira-parallax-img {
+    object-position: center center;
+  }
+
+  .banner-bg-attach-agency .ira-banner-content {
+    max-width: 100%;
+    margin-left: 0;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 30px 22px;
+    border-radius: 16px;
+  }
+
+  .banner-bg-attach-agency .hero-title {
+    font-size: 24px;
+    margin-bottom: 14px;
+  }
+
+  .banner-bg-attach-agency .hero-desc {
+    font-size: 15px;
+  }
+}
+
+body.demo-cybersecurity .rts-btn,
+body.demo-cybersecurity a.btn-line,
+body.demo-cybersecurity .custom-submit-btn {
+  border-radius: 6px !important;
+}
+
+.rts-blog-area.rts-section-gap {
+  padding: 38px 0;
+  background: #ffffff;
+}
+
+/* Home Page Pill Badges - Harmonized with About Section Pill Badge */
+body.home-three-page .khil-bento-pill,
+body.home-three-page .khil-blog-pill {
+  display: inline-flex;
+    align-items: center;
+    gap: 8px;
+       padding: 8px 20px;
+    background: #ffffff;
+    border: 1px solid rgb(63 63 63 / 35%);
+    border-radius: 999px;
+    margin-bottom: 20px;
+    font-size: 16px !important;
+    font-weight: 200 !important;
+    color: #828282 !important;
+    letter-spacing: 0.01em;
+}
+
+body.home-three-page .khil-bento-pill i,
+body.home-three-page .khil-blog-pill i {
+      color: #494949;
+  font-size: 13px;
+}
+
+@media (max-width: 767px) {
+  body.home-three-page .khil-bento-pill,
+  body.home-three-page .khil-blog-pill {
+    font-size: 11.5px !important;
+  }
+}
+
+body.home-three-page .khil-blog-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.khil-brand-strip,
+.khil-brand-strip-fullwidth {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 24px 0 28px !important;
+  background: #ffffff !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  overflow: hidden !important;
+  position: relative !important;
+  margin: 0 !important;
+}
+
+.khil-brand-strip .khil-brand-strip-list,
+.khil-brand-strip-fullwidth .khil-brand-strip-list,
+.khil-brand-strip-list {
+  overflow: hidden !important;
+  width: 90% !important;
+  max-width: 90% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.khil-brand-strip .container,
+.khil-brand-strip .khil-about-container,
+.khil-brand-strip-fullwidth .container,
+.khil-brand-strip-fullwidth .khil-about-container {
+  width: 90% !important;
+  max-width: 90% !important;
+  padding: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+.khil-brand-strip h2 {
+  margin: 0 0 22px;
+  color: #252525;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.khil-brand-strip .container {
+  max-width: 1280px;
+  padding: 0 20px;
+}
+
+.khil-brand-strip-list {
+  overflow: hidden;
+  width: 100%;
+ max-width: 1367px;
+  margin: 0 auto;
+}
+
+.khil-brand-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: khilBrandMarquee 28s linear infinite;
+}
+
+.khil-brand-strip-list:hover .khil-brand-marquee-track {
+  animation-play-state: paused;
+}
+
+.khil-brand-marquee-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 3.8vw;
+  padding-right: 3.8vw;
+}
+
+@keyframes khilBrandMarquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.khil-brand-wordmark {
+  display: flex;
+  flex: 0 0 160px;
+  width: 160px;
+  min-width: 160px;
+  min-height: 72px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.khil-brand-wordmark img {
+  display: block;
+  width: 148%;
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+}
+
+body.home-three-page .khil-hero-btn,
+body.home-three-page .khil-direct-book-btn,
+body.home-three-page .btn-line,
+body.home-three-page .back-book-btn,
+body.home-three-page .feat-btn,
+body.home-three-page .custom-submit-btn,
+body.home-three-page .rts-btn {
+  border-radius: 6px !important;
+}
+
+@media (max-width: 991px) {
+  .rts-blog-area.rts-section-gap {
+    padding: 30px 0;
+  }
+}
+
+.blog-read-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1843fe!important;
+  margin-top: 10px;
+  text-decoration: none;
+  transition: gap 0.25s ease, color 0.25s ease;
+  width: fit-content;
+}
+
+.blog-read-btn i {
+  font-size: 10.5px;
+  transition: transform 0.25s ease;
+}
+
+.blog-read-btn:hover {
+  color: #1236cc !important;
+  gap: 10px;
+}
+
+.blog-read-btn:hover i {
+  transform: translateX(3px);
+}
+
+@media (max-width: 767px) {
+  .khil-brand-strip {
+    padding: 26px 0;
+  }
+
+  .khil-brand-strip h2 {
+    margin-bottom: 18px;
+  }
+
+  .khil-brand-strip-list {
+    width: 100%;
+  }
+
+  .khil-brand-wordmark {
+    min-height: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .khil-brand-marquee-track {
+    animation: none;
+    transform: none;
+  }
+
+  .khil-brand-marquee-group[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Founder's Legacy Section (about.html)
+   ========================================================================== */
+.khil-legacy-hero-section {
+  padding: 80px 0 75px;
+  background: #fff;
+  border-bottom: 1px solid rgba(231, 225, 218, 0.9);
+}
+
+.khil-legacy-photo-card {
+  background: #ffffff;
+  border-radius: 20px;
+
+  border: 1px solid rgba(184, 155, 105, 0.35);
+
+  position: sticky;
+
+}
+
+.legacy-photo-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 4px solid #ffffff;
+
+  background: #252525;
+}
+
+.legacy-photo-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.khil-legacy-photo-card:hover .legacy-photo-img {
+  transform: scale(1.02);
+}
+
+.legacy-photo-seal {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #7d007d;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+ 
+}
+
+.legacy-photo-caption {
+  padding-top: 18px;
+  text-align: center;
+}
+
+.legacy-photo-caption h4 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #252525;
+  margin: 0 0 4px;
+}
+
+.legacy-photo-caption .founder-role {
+  font-size: 13px;
+  color: #6B6560;
+  margin: 0 0 14px;
+  font-weight: 500;
+}
+
+.legacy-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.legacy-pill {
+  font-size: 11px;
+  font-weight: 600;
+  color: #7d007d;
+  background: rgba(143, 32, 43, 0.08);
+  border: 1px solid rgba(143, 32, 43, 0.18);
+  padding: 4px 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.khil-legacy-content {
+  padding-left: 10px;
+}
+
+.legacy-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #7d007d;
+  background: rgba(184, 155, 105, 0.18);
+  padding: 6px 16px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.legacy-main-title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #252525;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin: 0 0 24px;
+}
+
+.legacy-quote-box {
+  background: #ffffff;
+  border-left: 4px solid #7d007d;
+  border-radius: 0 14px 14px 0;
+  padding: 22px 26px;
+  margin-bottom: 28px;
+}
+
+.legacy-quote-box .quote-icon {
+  color: #7d007d;
+  font-size: 24px;
+  opacity: 0.4;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.legacy-quote-box .quote-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #252525;
+  line-height: 1.55;
+ 
+  
+  margin: 0;
+}
+
+.legacy-body-narrative p {
+  font-size: 15.5px;
+  line-height: 1.2;
+  color: #4a4540;
+  margin-bottom: 20px;
+}
+
+.legacy-body-narrative strong {
+  color: #252525;
+  font-weight: 600;
+}
+
+.legacy-conclusion-highlight {
+  border: 1px solid rgba(184, 155, 105, 0.4);
+  border-radius: 12px;
+  padding: 22px 26px;
+  margin-top: 28px;
+  background: linear-gradient(135deg, #ffffff 0%, #FAF7F2 100%);
+ 
+}
+
+.legacy-conclusion-highlight p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #7d007d;
+  line-height: 1.2;
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .khil-legacy-hero-section {
+    padding: 50px 0;
+  }
+  .khil-legacy-photo-card {
+    position: static;
+    max-width: 480px;
+    margin: 0 auto 30px;
+  }
+  .khil-legacy-content {
+    padding-left: 0;
+  }
+}
+
+/* ==========================================================================
+   Who We Are - Overlapping Leadership Photos Layout
+   ========================================================================== */
+.khil-who-we-are-area {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.khil-who-we-are-content {
+  max-width: 580px;
+}
+
+.khil-who-we-are-content .pre {
+  color: #7d007d;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 13px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.khil-who-we-are-content .title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #252525;
+  margin-bottom: 24px;
+  line-height: 1.15;
+}
+
+.khil-who-we-are-content .disc p {
+  font-size: 15.5px;
+  line-height: 1.8;
+  color: #4a4540;
+  margin-bottom: 18px;
+}
+
+.khil-who-we-are-content .disc p strong {
+  color: #252525;
+  font-weight: 600;
+}
+
+.khil-leaders-overlap-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  height: 480px;
+  margin: 0 auto;
+}
+
+.leader-photo-box {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #e8e3dc;
+  transition: transform 0.35s ease;
+}
+
+.leader-photo-box .leader-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Dr. Vithal Venkatesh Kamat (Top-Right) */
+.leader-photo-box.leader-senior {
+  top: 0;
+  right: 0;
+  width: 63%;
+  height: 72%;
+  z-index: 1;
+}
+
+/* Mr. Vishal Kamat (Bottom-Left Overlap) */
+.leader-photo-box.leader-junior {
+  bottom: 0;
+  left: 0;
+  width: 58%;
+  height: 76%;
+  z-index: 2;
+  border: 4px solid #ffffff;
+}
+
+.khil-leaders-overlap-wrapper:hover .leader-photo-box.leader-junior {
+  transform: translateY(-4px);
+}
+
+.khil-leaders-overlap-wrapper:hover .leader-photo-box.leader-senior {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+  .khil-who-we-are-area {
+    padding: 50px 0;
+  }
+  .khil-leaders-overlap-wrapper {
+    margin-top: 40px;
+    height: 440px;
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 575px) {
+  .khil-leaders-overlap-wrapper {
+    height: 360px;
+    max-width: 340px;
+  }
+  .leader-photo-box {
+    border-radius: 18px;
+  }
+  .leader-photo-box.leader-junior {
+    border-width: 3px;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   SHARED FOOTER (LUXURY DARK THEME - MATCHING REFERENCE DESIGN)
+   -------------------------------------------------------------------------- */
+.khil-shared-footer {
+    width: 100%;
+    padding: 65px 0 0;
+    background: #232121 !important;
+    background-color: #232121 !important;
+    background-image: none !important;
+    overflow: hidden;
+}
+
+.khil-shared-footer .container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+/* =========================================
+   KHIL FOOTER - MAIN
+========================================= */
+
+.khil-shared-footer {
+    width: 100%;
+    padding: 65px 0 0;
+    background: #232121 !important;
+    background-color: #232121 !important;
+    background-image: none !important;
+    overflow: hidden;
+}
+
+.khil-shared-footer .container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+/* =========================================
+   FOOTER GRID
+========================================= */
+
+.khil-shared-footer .khil-footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1.5fr 1.15fr 1fr;
+    gap: 28px;
+    align-items: start;
+    padding-bottom: 40px;
+}
+
+.khil-shared-footer .khil-footer-brand-col,
+.khil-shared-footer .khil-footer-column {
+    min-width: 0;
+}
+
+.khil-shared-footer .khil-footer-brand-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.khil-shared-footer .khil-footer-brand {
+    display: inline-block;
+    margin-bottom: 22px;
+}
+
+.khil-shared-footer .khil-footer-brand img {
+    display: block;
+    width: 100%;
+    max-width: 125px;
+    height: auto;
+}
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.khil-shared-footer .khil-footer-social {
+    display: flex !important;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 2px;
+}
+
+.khil-shared-footer .khil-footer-social-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 34px;
+    width: 34px !important;
+    height: 34px !important;
+    border-radius: 50% !important;
+    background: rgba(255,255,255,0.06) !important;
+    border: 1px solid rgba(255,255,255,0.18) !important;
+    color: #fff !important;
+    text-decoration: none !important;
+    transition: all 0.25s ease;
+}
+
+.khil-shared-footer .khil-footer-social-link svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+.khil-shared-footer .khil-footer-social-link:hover {
+    background: #fff !important;
+    border-color: #fff !important;
+    color: #111 !important;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   FOOTER HEADINGS
+========================================= */
+
+.khil-shared-footer .khil-footer-heading,
+.khil-shared-footer .khil-footer-subheading {
+    color: #ffffff !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    line-height: 1.45 !important;
+    margin: 0 0 16px !important;
+}
+
+.khil-shared-footer .khil-footer-subheading {
+    margin-top: 22px !important;
+}
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.khil-shared-footer ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.khil-shared-footer li {
+    margin: 0 0 7px !important;
+    padding: 0 !important;
+}
+
+.khil-shared-footer .khil-footer-column a {
+    color: #fff !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+    line-height: 1.7 !important;
+    padding: 0 !important;
+    display: inline-block !important;
+    text-decoration: none !important;
+    transition: opacity 0.2s ease;
+}
+
+.khil-shared-footer .khil-footer-column a:hover {
+   color: #e92b2a !important;
+    opacity: 0.7;
+}
+
+/* =========================================
+   BRAND LOGO MARQUEE
+========================================= */
+
+.khil-shared-footer .khil-footer-brands-bar {
+    width: 100%;
+    overflow: hidden;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    padding: 25px 0;
+    margin: 0;
+    display: block !important;
+}
+
+.khil-shared-footer .khil-footer-brands-track {
+    display: flex;
+    width: max-content;
+    animation: khilLogoMarquee 28s linear infinite;
+    will-change: transform;
+}
+
+.khil-shared-footer .khil-footer-brands-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 0 0 auto;
+    gap: 55px;
+    padding-right: 55px;
+}
+
+.khil-shared-footer .khil-footer-brand-logo {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    opacity: 0.85;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.khil-shared-footer .khil-footer-brand-logo:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
+.khil-shared-footer .khil-footer-brand-logo img {
+    display: block !important;
+    width: auto !important;
+    max-width: 135px !important;
+    max-height: 65px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    filter: brightness(0) invert(1) !important;
+}
+
+.khil-shared-footer .khil-footer-brands-bar:hover .khil-footer-brands-track {
+    animation-play-state: paused;
+}
+
+@keyframes khilLogoMarquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* =========================================
+   FOOTER BOTTOM (Always 100% visible, overrides any scroll or AOS opacity)
+========================================= */
+
+.khil-shared-footer .khil-footer-bottom,
+.khil-shared-footer .khil-footer-bottom[data-aos],
+footer .khil-footer-bottom {
+    padding: 22px 0 25px !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 15px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+.khil-shared-footer .khil-footer-copy,
+.khil-shared-footer .khil-footer-copy * {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.khil-shared-footer .khil-footer-copy a {
+    font-size: inherit !important;
+    color: #ffffff !important;
+    text-decoration: underline !important;
+}
+
+.khil-shared-footer .khil-footer-bottom-links {
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 22px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.khil-shared-footer .khil-footer-bottom-links a {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.khil-shared-footer .khil-footer-bottom-links a:hover,
+.khil-shared-footer .khil-footer-copy a:hover {
+    color: #ffffff !important;
+}
+
+/* =========================================
+   LAPTOP - 1200px
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .khil-shared-footer .khil-footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 35px 30px;
+    }
+
+    .khil-shared-footer .khil-footer-brand-col {
+        grid-column: span 3;
+    }
+
+    .khil-shared-footer .khil-footer-brand img {
+        max-width: 125px;
+    }
+
+    .khil-shared-footer .khil-footer-heading,
+    .khil-shared-footer .khil-footer-subheading {
+        font-size: 18px !important;
+    }
+
+    .khil-shared-footer .khil-footer-column a {
+        font-size: 15px !important;
+    }
+
+    .khil-shared-footer {
+        background-size: 100% 100% !important;
+    }
+}
+
+/* =========================================
+   TABLET - 768px
+========================================= */
+
+@media (max-width: 767px) {
+
+    .khil-shared-footer {
+        padding-top: 45px;
+    }
+
+    .khil-shared-footer .khil-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 22px;
+    }
+
+    .khil-shared-footer .khil-footer-brand-col {
+        grid-column: span 2;
+    }
+
+    .khil-shared-footer .khil-footer-heading,
+    .khil-shared-footer .khil-footer-subheading {
+        font-size: 17px !important;
+    }
+
+    .khil-shared-footer .khil-footer-column a {
+        font-size: 14px !important;
+    }
+
+    .khil-shared-footer .khil-footer-brands-bar {
+        padding: 22px 0;
+    }
+
+    .khil-shared-footer .khil-footer-brands-group {
+        gap: 38px;
+        padding-right: 38px;
+    }
+
+    .khil-shared-footer .khil-footer-brand-logo img {
+        max-width: 110px !important;
+        max-height: 48px !important;
+    }
+
+    .khil-shared-footer .khil-footer-bottom {
+        align-items: flex-start !important;
+    }
+}
+
+/* =========================================
+   MOBILE - 575px
+========================================= */
+
+@media (max-width: 575px) {
+
+    .khil-shared-footer {
+        padding-top: 38px;
+        background-position: center center !important;
+        background-size: 100% 100% !important;
+    }
+
+    .khil-shared-footer .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .khil-shared-footer .khil-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 18px;
+        padding-bottom: 30px;
+    }
+
+    .khil-shared-footer .khil-footer-brand-col {
+        grid-column: span 2;
+    }
+
+    .khil-shared-footer .khil-footer-brand img {
+        max-width: 115px;
+    }
+
+    .khil-shared-footer .khil-footer-heading,
+    .khil-shared-footer .khil-footer-subheading {
+        font-size: 16px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .khil-shared-footer .khil-footer-column a {
+        font-size: 13px !important;
+        line-height: 1.7 !important;
+    }
+
+    .khil-shared-footer .khil-footer-brands-bar {
+        padding: 18px 0;
+    }
+
+    .khil-shared-footer .khil-footer-brands-group {
+        gap: 28px;
+        padding-right: 28px;
+    }
+
+    .khil-shared-footer .khil-footer-brand-logo img {
+        max-width: 90px !important;
+        max-height: 38px !important;
+    }
+
+    .khil-shared-footer .khil-footer-bottom {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        padding: 20px 0 !important;
+    }
+
+    .khil-shared-footer .khil-footer-bottom-links {
+        gap: 12px 18px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE - 380px
+========================================= */
+
+@media (max-width: 380px) {
+
+    .khil-shared-footer .khil-footer-grid {
+        gap: 25px 14px;
+    }
+
+    .khil-shared-footer .khil-footer-heading,
+    .khil-shared-footer .khil-footer-subheading {
+        font-size: 15px !important;
+    }
+
+    .khil-shared-footer .khil-footer-column a {
+        font-size: 12px !important;
+    }
+
+    .khil-shared-footer .khil-footer-brands-group {
+        gap: 22px;
+        padding-right: 22px;
+    }
+
+    .khil-shared-footer .khil-footer-brand-logo img {
+        max-width: 78px !important;
+        max-height: 32px !important;
+    }
+}
+
+/* Respect reduced-motion accessibility settings */
+@media (prefers-reduced-motion: reduce) {
+    .khil-shared-footer .khil-footer-brands-track {
+        animation: none;
+    }
+}
+
+/* Bento Hotel Card with Right-Side Brand Logo */
+.bento-card-main-row {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  flex: 1;
+}
+
+.bento-card-text-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.bento-card-text-side .bento-card-title {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.bento-card-text-side .bento-card-desc {
+  font-size: 17px;
+    line-height: 1.1;
+    color: #393939;
+    margin-bottom: 14px;
+    min-height: 2.8em;
+    text-wrap: pretty;
+}
+
+.bento-card-text-side .bento-card-action {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+}
+
+.bento-card-brand-side {
+  flex: 0 0 200px;
+  width: 200px;
+  max-width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  padding-left: 12px;
+  padding-top: 0;
+}
+
+.bento-brand-logo-img {
+  display: block;
+      max-width: 240px;
+    max-height: 120px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.khil-bento-hotel-card:hover .bento-brand-logo-img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 575px) {
+  .bento-card-main-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .bento-card-text-side .bento-card-desc {
+    min-height: auto;
+  }
+
+  .bento-card-brand-side {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+    padding-left: 0;
+    align-self: flex-start;
+  }
+
+  .bento-brand-logo-img {
+    max-width: 155px;
+    max-height: 75px;
+  }
+}
+
+.bento-card-link {
+      color: #4e144f !important;
+  transition: all 0.25s ease !important;
+}
+
+.bento-card-link:hover,
+.khil-bento-hotel-card:hover .bento-card-link {
+  color: #111111 !important;
+}
+
+/* ==========================================================================
+   KHIL Home Page Founders Section (Only Name & Designation)
+   ========================================================================== */
+.khil-founders-section {
+  position: relative;
+  background-color: #f7f6f3;
+  padding: 85px 0 95px;
+  border-top: 1px solid #E8DED1;
+  border-bottom: 1px solid #E8DED1;
+  overflow: hidden;
+}
+
+.khil-founders-header {
+  max-width: 760px;
+  margin: 0 auto 48px;
+}
+
+.khil-founders-header .khil-bento-pill {
+  margin-bottom: 14px;
+}
+
+.khil-founders-title {
+  font-family: var(--font-primary, 'Familjen Grotesk', sans-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #252525;
+
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.khil-founders-subtitle {
+  font-size: 1rem;
+  color: #555555;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+.khil-founders-grid {
+  margin-top: 10px;
+}
+
+.khil-founder-card {
+  border-radius: 18px;
+  padding: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease;
+}
+
+.khil-founder-card:hover {
+  transform: translateY(-6px);
+  border-color: #B8945A;
+}
+
+.khil-founder-photo-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 4.85;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #EDE6DD;
+}
+
+.khil-founder-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.khil-founder-card:hover .khil-founder-photo {
+  transform: scale(1.035);
+}
+
+.khil-founder-info {
+  padding: 18px 8px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.khil-founder-name {
+  font-family: var(--font-primary, 'Familjen Grotesk', sans-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #252525;
+  line-height: 1.25;
+  margin: 0 0 6px 0;
+  
+}
+
+.khil-founder-designation {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #8e257e;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0;
+  line-height: 1.3;
+}
+
+@media (max-width: 767px) {
+  .khil-founders-section {
+    padding: 60px 0 65px;
+  }
+  
+  .khil-founders-header {
+    margin-bottom: 35px;
+  }
+
+  .khil-founder-name {
+    font-size: 1.15rem;
+  }
+}
+
+/* ==========================================================================
+   GLOBAL OUTLINE BUTTONS - HOVER FILL FROM LEFT TO RIGHT
+   ========================================================================== */
+.khil-btn-outline,
+.btn-outline,
+[class*="btn-outline"],
+.khil-hero-btn.khil-btn-outline,
+.banner-bg-attach-agency .khil-btn-outline {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  z-index: 1 !important;
+  background: transparent !important;
+  transition: color 0.35s ease, border-color 0.35s ease, transform 0.25s ease;
+}
+
+/* Sliding Gradient Fill Layer */
+.khil-btn-outline::before,
+.btn-outline::before,
+[class*="btn-outline"]::before,
+.khil-hero-btn.khil-btn-outline::before,
+.banner-bg-attach-agency .khil-btn-outline::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(274.79deg, #7d007d -141.06%, #7d007d 8.92%, #6a213e 106.13%) !important;
+  border-radius: inherit !important;
+  z-index: -1 !important;
+  transform: translateX(-101%) !important;
+  transition: transform 0.45s cubic-bezier(0.25, 1, 0.5, 1) !important;
+  pointer-events: none !important;
+}
+
+/* Hover: Fill Smoothly From Left to Right */
+.khil-btn-outline:hover::before,
+.khil-btn-outline:focus-visible::before,
+.btn-outline:hover::before,
+.btn-outline:focus-visible::before,
+[class*="btn-outline"]:hover::before,
+[class*="btn-outline"]:focus-visible::before,
+.khil-hero-btn.khil-btn-outline:hover::before,
+.khil-hero-btn.khil-btn-outline:focus-visible::before,
+.banner-bg-attach-agency .khil-btn-outline:hover::before,
+.banner-bg-attach-agency .khil-btn-outline:focus-visible::before {
+  transform: translateX(0) !important;
+}
+
+.khil-btn-outline:hover,
+.khil-btn-outline:focus-visible,
+.btn-outline:hover,
+.btn-outline:focus-visible,
+[class*="btn-outline"]:hover,
+[class*="btn-outline"]:focus-visible,
+.khil-hero-btn.khil-btn-outline:hover,
+.banner-bg-attach-agency .khil-btn-outline:hover {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Ensure Text & Icons Remain on Top of the Sliding Background */
+.khil-btn-outline > *,
+.khil-btn-outline i,
+.khil-btn-outline span,
+.btn-outline > *,
+[class*="btn-outline"] > *,
+.khil-hero-btn.khil-btn-outline > *,
+.banner-bg-attach-agency .khil-btn-outline > * {
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease, transform 0.25s ease !important;
+}
+
+.khil-btn-outline:hover *,
+.khil-btn-outline:focus-visible *,
+.btn-outline:hover *,
+.btn-outline:focus-visible *,
+[class*="btn-outline"]:hover *,
+[class*="btn-outline"]:focus-visible *,
+.khil-hero-btn.khil-btn-outline:hover *,
+.banner-bg-attach-agency .khil-btn-outline:hover * {
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   UNIFIED SECTION HEADINGS AND PARAGRAPHS TYPOGRAPHY (Global & Inner Pages)
+   Standardizes all main section headings across Home and all Inner Pages
+   ========================================================================== */
+.khil-about-headline,
+.khil-about-showcase-section .khil-about-headline,
+.khil-founders-title,
+.khil-founders-section .khil-founders-title,
+.khil-bento-title,
+.khil-hotels-bento .khil-bento-title,
+.banner-bg-attach-agency .hero-title,
+.khil-gallery-title,
+.khil-gallery-section .khil-gallery-title,
+.khil-blog-title,
+.khil-blog-news-section .khil-blog-title,
+.contact-main-title,
+.rts-contact-us-strip .contact-main-title,
+.contact-main-heading,
+.section-title,
+.rts-about-area .title,
+.csr-main-title,
+.csr-subheading,
+.csr-eco-title,
+.csr-initiatives-title,
+.csr-foundation-title,
+.csr-gallery-title,
+.achievement-title,
+.legacy-main-title,
+.client-title,
+.khil-sec-title,
+.careers-openings-heading #careers-openings-title,
+.careers-section-title,
+.careers-section-heading h2,
+.inv-section-title,
+.bod-section-title,
+.cob-section-title,
+.dir-section-title,
+.reg46-intro-title,
+.inc-section-title,
+.notice-title,
+.notices-dispute-title,
+.notices-dispute-text h2,
+.usd-intro-title,
+.media-section-title,
+.milestone-section-title {
+  font-family: var(--font-heading, "Familjen Grotesk", sans-serif) !important;
+  font-size: 42px !important;
+  font-weight: 700 !important;
+  line-height: 50px !important;
+  letter-spacing: -0.01em !important;
+  text-transform: uppercase !important;
+  color: #141312 !important;
+}
+
+.khil-about-subdesc,
+.khil-about-showcase-section .khil-about-subdesc,
+.khil-founders-subtitle,
+.khil-founders-section .khil-founders-subtitle,
+.khil-bento-desc,
+.khil-hotels-bento .khil-bento-desc,
+.banner-bg-attach-agency .hero-desc,
+.banner-bg-attach-agency .hero-desc p,
+.banner-bg-attach-agency .hero-intro,
+.khil-gallery-desc,
+.khil-gallery-section .khil-gallery-desc,
+.khil-blog-desc,
+.khil-blog-news-section .khil-blog-desc,
+.contact-subtitle,
+.rts-contact-us-strip .contact-subtitle,
+.rts-about-area .disc,
+.csr-foundation-desc {
+   font-family: var(--font-primary) !important;
+    font-size: 22px !important;
+    font-weight: 400 !important;
+}
+
+@media (max-width: 1199px) {
+  .khil-about-headline,
+  .khil-about-showcase-section .khil-about-headline,
+  .khil-founders-title,
+  .khil-founders-section .khil-founders-title,
+  .khil-bento-title,
+  .khil-hotels-bento .khil-bento-title,
+  .banner-bg-attach-agency .hero-title,
+  .khil-gallery-title,
+  .khil-gallery-section .khil-gallery-title,
+  .khil-blog-title,
+  .khil-blog-news-section .khil-blog-title,
+  .contact-main-title,
+  .rts-contact-us-strip .contact-main-title,
+  .contact-main-heading,
+  .section-title,
+  .rts-about-area .title,
+  .csr-main-title,
+  .csr-subheading,
+  .csr-eco-title,
+  .csr-initiatives-title,
+  .csr-foundation-title,
+  .csr-gallery-title,
+  .achievement-title,
+  .legacy-main-title,
+  .client-title,
+  .khil-sec-title,
+  .careers-openings-heading #careers-openings-title,
+  .careers-section-title,
+  .careers-section-heading h2,
+  .inv-section-title,
+  .bod-section-title,
+  .cob-section-title,
+  .dir-section-title,
+  .reg46-intro-title,
+  .inc-section-title,
+  .notice-title,
+  .notices-dispute-title,
+  .notices-dispute-text h2,
+  .usd-intro-title,
+  .media-section-title,
+  .milestone-section-title {
+    font-size: 42px !important;
+    line-height: 46px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .khil-about-headline,
+  .khil-about-showcase-section .khil-about-headline,
+  .khil-founders-title,
+  .khil-founders-section .khil-founders-title,
+  .khil-bento-title,
+  .khil-hotels-bento .khil-bento-title,
+  .banner-bg-attach-agency .hero-title,
+  .khil-gallery-title,
+  .khil-gallery-section .khil-gallery-title,
+  .khil-blog-title,
+  .khil-blog-news-section .khil-blog-title,
+  .contact-main-title,
+  .rts-contact-us-strip .contact-main-title,
+  .contact-main-heading,
+  .section-title,
+  .rts-about-area .title,
+  .csr-main-title,
+  .csr-subheading,
+  .csr-eco-title,
+  .csr-initiatives-title,
+  .csr-foundation-title,
+  .csr-gallery-title,
+  .achievement-title,
+  .legacy-main-title,
+  .client-title,
+  .khil-sec-title,
+  .careers-openings-heading #careers-openings-title,
+  .careers-section-title,
+  .careers-section-heading h2,
+  .inv-section-title,
+  .bod-section-title,
+  .cob-section-title,
+  .dir-section-title,
+  .reg46-intro-title,
+  .inc-section-title,
+  .notice-title,
+  .notices-dispute-title,
+  .notices-dispute-text h2,
+  .usd-intro-title,
+  .media-section-title,
+  .milestone-section-title {
+    font-size: 36px !important;
+    line-height: 40px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .khil-about-headline,
+  .khil-about-showcase-section .khil-about-headline,
+  .khil-founders-title,
+  .khil-founders-section .khil-founders-title,
+  .khil-bento-title,
+  .khil-hotels-bento .khil-bento-title,
+  .banner-bg-attach-agency .hero-title,
+  .khil-gallery-title,
+  .khil-gallery-section .khil-gallery-title,
+  .khil-blog-title,
+  .khil-blog-news-section .khil-blog-title,
+  .contact-main-title,
+  .rts-contact-us-strip .contact-main-title,
+  .contact-main-heading,
+  .section-title,
+  .rts-about-area .title,
+  .csr-main-title,
+  .csr-subheading,
+  .csr-eco-title,
+  .csr-initiatives-title,
+  .csr-foundation-title,
+  .csr-gallery-title,
+  .achievement-title,
+  .legacy-main-title,
+  .client-title,
+  .khil-sec-title,
+  .careers-openings-heading #careers-openings-title,
+  .careers-section-title,
+  .careers-section-heading h2,
+  .inv-section-title,
+  .bod-section-title,
+  .cob-section-title,
+  .dir-section-title,
+  .reg46-intro-title,
+  .inc-section-title,
+  .notice-title,
+  .notices-dispute-title,
+  .notices-dispute-text h2,
+  .usd-intro-title,
+  .media-section-title,
+  .milestone-section-title {
+    font-size: 28px !important;
+    line-height: 34px !important;
+  }
+
+  .khil-about-subdesc,
+  .khil-about-showcase-section .khil-about-subdesc,
+  .khil-founders-subtitle,
+  .khil-founders-section .khil-founders-subtitle,
+  .khil-bento-desc,
+  .khil-hotels-bento .khil-bento-desc,
+  .banner-bg-attach-agency .hero-desc,
+  .banner-bg-attach-agency .hero-desc p,
+  .banner-bg-attach-agency .hero-intro,
+  .khil-gallery-desc,
+  .khil-gallery-section .khil-gallery-desc,
+  .khil-blog-desc,
+  .khil-blog-news-section .khil-blog-desc,
+  .contact-subtitle,
+  .rts-contact-us-strip .contact-subtitle,
+  .rts-about-area .disc,
+  .csr-foundation-desc {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .khil-about-headline,
+  .khil-about-showcase-section .khil-about-headline,
+  .khil-founders-title,
+  .khil-founders-section .khil-founders-title,
+  .khil-bento-title,
+  .khil-hotels-bento .khil-bento-title,
+  .banner-bg-attach-agency .hero-title,
+  .khil-gallery-title,
+  .khil-gallery-section .khil-gallery-title,
+  .khil-blog-title,
+  .khil-blog-news-section .khil-blog-title,
+  .contact-main-title,
+  .rts-contact-us-strip .contact-main-title,
+  .contact-main-heading,
+  .section-title,
+  .rts-about-area .title,
+  .csr-main-title,
+  .csr-subheading,
+  .csr-eco-title,
+  .csr-initiatives-title,
+  .csr-foundation-title,
+  .csr-gallery-title,
+  .achievement-title,
+  .legacy-main-title,
+  .client-title,
+  .khil-sec-title,
+  .careers-openings-heading #careers-openings-title,
+  .careers-section-title,
+  .careers-section-heading h2,
+  .inv-section-title,
+  .bod-section-title,
+  .cob-section-title,
+  .dir-section-title,
+  .reg46-intro-title,
+  .inc-section-title,
+  .notice-title,
+  .notices-dispute-title,
+  .notices-dispute-text h2,
+  .usd-intro-title,
+  .media-section-title,
+  .milestone-section-title {
+    font-size: 24px !important;
+    line-height: 30px !important;
+  }
+}
+
+/* ==========================================================================
+   BLOG / NEWS CARD HEADING CUSTOM CLASS (20px)
+   ========================================================================== */
+.blog-card-heading,
+.khil-blog-card-heading,
+.card-heading-20,
+.khil-blog-card-title,
+h3.blog-card-heading,
+h3.khil-blog-card-heading,
+.khil-blog-card .blog-card-heading,
+.blog-card-heading a,
+.khil-blog-card-heading a,
+.card-heading-20 a,
+.khil-blog-card-title a {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.6 !important;
+  color: #111827 !important;
+  letter-spacing: normal !important;
+}
+
+.blog-card-heading a:hover,
+.khil-blog-card-heading a:hover,
+.khil-blog-card-title a:hover,
+.khil-blog-card:hover .blog-card-heading a,
+.khil-blog-card:hover .khil-blog-card-heading a {
+  color: #7d007d !important;
+}
+
+/* ==========================================================================
+   AOS Fade-Up Smooth Luxury Animations
+   ========================================================================== */
+html, body {
+  overflow-x: hidden;
+}
+
+[data-aos="fade-up"] {
+  transform: translate3d(0, 36px, 0);
+  opacity: 0;
+  transition-property: transform, opacity;
+  will-change: transform, opacity;
+}
+
+[data-aos="fade-up"].aos-animate {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-aos] {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ==========================================================================
+   KHIL HEADER NAVIGATION HOVER UNDERLINE (#76088f) & WORD COLOR (#ff060a)
+   ========================================================================== */
+.header-one .nav-area ul.khil-nav > li.main-nav > a::before {
+  background: #76088f !important;
+}
+
+.header-one .nav-area ul.khil-nav > li.main-nav:hover > a,
+.header-one .nav-area ul.khil-nav > li.main-nav.khil-dropdown-open > a,
+.header-one .nav-area ul.khil-nav > li.main-nav > a:hover,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.main-nav:hover > a,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.main-nav.khil-dropdown-open > a,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.main-nav > a:hover {
+  color: #ff060a !important;
+}
+
+.header-one .nav-area ul.khil-nav > li.main-nav:hover > a::before,
+.header-one .nav-area ul.khil-nav > li.main-nav.khil-dropdown-open > a::before,
+.header-one .nav-area ul.khil-nav > li.main-nav > a:hover::before,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.main-nav:hover > a::before,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.main-nav.khil-dropdown-open > a::before {
+  width: 100% !important;
+  background: #76088f !important;
+}
+
+.header-one .nav-area ul.khil-nav > li.has-dropdown:hover > a::after,
+.header-one .nav-area ul.khil-nav > li.has-dropdown.khil-dropdown-open > a::after,
+.header-one .nav-area ul.khil-nav > li.has-dropdown > a:hover::after,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.has-dropdown:hover > a::after,
+body.home-three-page .header-one .nav-area ul.khil-nav > li.has-dropdown.khil-dropdown-open > a::after {
+  color: #ff060a !important;
+}
+
+/* ==========================================================================
+   OUR PROCESS / FOUNDATION SECTION (Vision, Principles & Philosophy)
+   ========================================================================== */
+html {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+body.demo-cybersecurity {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+.our-process {
+  position: relative;
+  background-color: #ffffff;
+  padding: 0;
+  overflow: visible !important;
+}
+
+.our-process .section-title-wrap {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.our-process .subtitle-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.our-process .subtitle-text {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #7d007d;
+  background: rgba(125, 0, 125, 0.08);
+  border: 1px solid rgba(125, 0, 125, 0.18);
+  padding: 6px 20px;
+  border-radius: 50px;
+}
+
+.our-process .section-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.our-process .section-title-color {
+  color: #7d007d;
+}
+
+.our-process-wrap {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 960px;
+  margin: 0 auto;
+  gap: 36px;
+  align-items: stretch;
+  position: relative;
+}
+
+.single-our-process-wrap {
+  position: relative;
+  display: flex;
+  will-change: transform;
+  opacity: 1 !important;
+}
+
+.our-process-card {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  background: #F4F4F6;
+  border-radius: 18px;
+  padding: 44px 34px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  z-index: 1;
+}
+
+
+.our-process-number-wrap {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.35s ease;
+}
+
+.our-process-number {
+  font-size: 68px;
+  font-weight: 800;
+  line-height: 1;
+  color: #111111;
+  letter-spacing: -0.03em;
+  /* font-family: 'Familjen Grotesk', sans-serif; */
+  font-family: var(--font-inter), sans-serif;
+  transition: color 0.35s ease;
+}
+
+.our-process-contant {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  transition: transform 0.35s ease;
+}
+
+.our-process-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111111;
+  margin: 0 0 14px 0;
+  transition: color 0.35s ease;
+}
+
+.our-process-details {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555555;
+  margin: 0;
+  transition: color 0.35s ease;
+}
+
+/* Hover Expanding Shape */
+.our-process-hover-shape {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7d007d 0%, #3e0040 100%);
+  transform: translate(-50%, -50%);
+  transition: width 0.55s cubic-bezier(0.16, 1, 0.3, 1), height 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.our-process-card:hover .our-process-hover-shape {
+  width: 260%;
+  height: 260%;
+}
+
+.our-process-card:hover .our-process-number,
+.our-process-card:hover .our-process-title,
+.our-process-card:hover .our-process-details {
+  color: #ffffff !important;
+}
+
+.our-process-card:hover .our-process-number-wrap,
+.our-process-card:hover .our-process-contant {
+  transform: translate3d(0, -4px, 0);
+}
+
+/* Pinned Stage and Track (Sequential Parallax) */
+@media (min-width: 992px) {
+  .our-process-pin-track {
+    position: relative !important;
+    height: 260vh !important;
+    background-color: #ffffff !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  .our-process-sticky-stage {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+    top: 75px !important;
+    height: calc(84vh - 75px) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    overflow: visible !important;
+    padding: 30px 0 !important;
+    box-sizing: border-box !important;
+    z-index: 5 !important;
+  }
+  .single-our-process-wrap {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform-style: preserve-3d;
+    will-change: transform;
+    opacity: 1 !important;
+  }
+  .our-process-card {
+    min-height: 440px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .our-process-pin-track {
+    height: auto !important;
+  }
+  .our-process-sticky-stage {
+    position: static !important;
+    height: auto !important;
+  }
+  .our-process {
+    padding: 60px 0 80px;
+  }
+  .our-process-wrap {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .our-process-card {
+    min-height: auto;
+    padding: 32px 24px;
+    gap: 32px;
+  }
+  .our-process .section-title {
+    font-size: 32px;
+  }
+  .our-process-number {
+    font-size: 52px;
+  }
+  .our-process-title {
+    font-size: 24px;
+  }
+  .single-our-process-wrap {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+.khil-hero-01-text-gradient {
+    -webkit-text-fill-color: #141312 !important;
+    color: #141312 !important;
+    background-image: none !important;
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    display: inline-block;
+}
+.title-font
+{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif !important;
+}
+
+/* ==========================================================================
+   UNIFIED LUXURY BUTTON SPECIFICATION (Global)
+   - Height: 63px across all buttons (Banner, Sections, and Header)
+   - Width: Dynamic / fit-content according to text content with 0 32px padding
+   - Strictly No arrows on buttons
+   - Fill Wipe: Expands from Left to Right on hover, and exits to Right on unhover
+   ========================================================================== */
+.replica-button,
+.replica-button-lgr,
+.replica-button-lgr2,
+.btn-employer-login,
+.btn-book-now,
+.header-action-buttons .replica-button,
+.header-action-buttons .btn-employer-login,
+.header-action-buttons .btn-book-now {
+  position: relative !important;
+  font-size: 17px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.8px !important;
+  line-height: 63px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  width: auto !important;
+  width: fit-content !important;
+  min-width: auto !important;
+  max-width: max-content !important;
+  height: 60px !important;
+  min-height: 60px !important;
+  max-height: 60px !important;
+  padding: 0 32px !important;
+  border-radius: 6px !important;
+  background-color: #ffffff !important;
+  color: #7d007d !important;
+  border: 1px solid #7d007d !important;
+  box-sizing: border-box !important;
+  cursor: pointer !important;
+  overflow: hidden !important;
+  z-index: 1 !important;
+  transition: border-color 350ms cubic-bezier(0.16, 1, 0.3, 1),
+              color 350ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 350ms cubic-bezier(0.16, 1, 0.3, 1)
+             ;
+  will-change: transform, box-shadow;
+}
+
+.replica-button::before,
+.replica-button-lgr::before,
+.replica-button-lgr2::before,
+.btn-employer-login::before,
+.btn-book-now::before,
+.khil-btn-outline::before,
+.khil-hero-btn::before,
+.khil-about-btn-primary::before,
+.khil-about-btn-story::before,
+.khil-bento-btn-primary::before,
+.careers-button::before,
+.careers-job-btn::before,
+.custom-submit-btn::before,
+.contact-form-btn::before,
+.csr-btn-donate::before,
+.csr-btn-read-more::before,
+.bod-member-btn::before,
+.rts-btn::before,
+.btn-primary::before,
+.button-group a::before,
+.button-group button::before,
+.header-action-buttons a::before,
+.header-action-buttons button::before,
+.header-action-buttons .replica-button::before,
+.header-action-buttons .btn-employer-login::before,
+.header-action-buttons .btn-book-now::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: #7d007d !important;
+  border-radius: inherit !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  transform: scaleX(0) !important;
+  transform-origin: right center !important;
+  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+  will-change: transform;
+}
+
+/* Hover: Fill expands smoothly from Left to Right */
+.replica-button:hover::before,
+.replica-button:focus-visible::before,
+.replica-button-lgr:hover::before,
+.replica-button-lgr:focus-visible::before,
+.replica-button-lgr2:hover::before,
+.replica-button-lgr2:focus-visible::before,
+.btn-employer-login:hover::before,
+.btn-employer-login:focus-visible::before,
+.btn-book-now:hover::before,
+.btn-book-now:focus-visible::before,
+.khil-btn-outline:hover::before,
+.khil-btn-outline:focus-visible::before,
+.khil-hero-btn:hover::before,
+.khil-hero-btn:focus-visible::before,
+.khil-about-btn-primary:hover::before,
+.khil-about-btn-primary:focus-visible::before,
+.khil-about-btn-story:hover::before,
+.khil-about-btn-story:focus-visible::before,
+.khil-bento-btn-primary:hover::before,
+.khil-bento-btn-primary:focus-visible::before,
+.careers-button:hover::before,
+.careers-button:focus-visible::before,
+.careers-job-btn:hover::before,
+.careers-job-btn:focus-visible::before,
+.custom-submit-btn:hover::before,
+.custom-submit-btn:focus-visible::before,
+.contact-form-btn:hover::before,
+.contact-form-btn:focus-visible::before,
+.csr-btn-donate:hover::before,
+.csr-btn-donate:focus-visible::before,
+.csr-btn-read-more:hover::before,
+.csr-btn-read-more:focus-visible::before,
+.bod-member-btn:hover::before,
+.bod-member-btn:focus-visible::before,
+.rts-btn:hover::before,
+.rts-btn:focus-visible::before,
+.btn-primary:hover::before,
+.btn-primary:focus-visible::before,
+.button-group a:hover::before,
+.button-group a:focus-visible::before,
+.button-group button:hover::before,
+.button-group button:focus-visible::before,
+.header-action-buttons a:hover::before,
+.header-action-buttons a:focus-visible::before,
+.header-action-buttons button:hover::before,
+.header-action-buttons button:focus-visible::before,
+.header-action-buttons .replica-button:hover::before,
+.header-action-buttons .replica-button:focus-visible::before,
+.header-action-buttons .btn-employer-login:hover::before,
+.header-action-buttons .btn-employer-login:focus-visible::before,
+.header-action-buttons .btn-book-now:hover::before,
+.header-action-buttons .btn-book-now:focus-visible::before {
+  transform: scaleX(1) !important;
+  transform-origin: left center !important;
+}
+
+/* Text and children sit cleanly above the fill overlay */
+.replica-button .button-label,
+.replica-button-lgr .button-label,
+.replica-button-lgr2 .button-label,
+.replica-button > *,
+.replica-button-lgr > *,
+.replica-button-lgr2 > *,
+.btn-employer-login span,
+.btn-employer-login i,
+.btn-employer-login > *,
+.btn-book-now span,
+.btn-book-now i,
+.btn-book-now > *,
+.khil-btn-outline > *,
+.khil-hero-btn > *,
+.khil-about-btn-primary > *,
+.khil-about-btn-story > *,
+.khil-bento-btn-primary > *,
+.careers-button > *,
+.careers-job-btn > *,
+.custom-submit-btn > *,
+.contact-form-btn > *,
+.csr-btn-donate > *,
+.csr-btn-read-more > *,
+.bod-member-btn > *,
+.rts-btn > *,
+.btn-primary > *,
+.button-group a > *,
+.button-group button > *,
+.header-action-buttons a > *,
+.header-action-buttons button > *,
+.header-action-buttons .replica-button .button-label {
+  position: relative !important;
+  z-index: 2 !important;
+  transition: color 300ms ease !important;
+}
+
+.btn-employer-login i {
+  margin-right: 8px !important;
+  font-size: 16px !important;
+}
+
+/* Interactive Elevation and Shadow on Hover */
+.replica-button:hover,
+.replica-button:focus-visible,
+.replica-button-lgr:hover,
+.replica-button-lgr:focus-visible,
+.replica-button-lgr2:hover,
+.replica-button-lgr2:focus-visible,
+.btn-employer-login:hover,
+.btn-employer-login:focus-visible,
+.btn-book-now:hover,
+.btn-book-now:focus-visible,
+.khil-btn-outline:hover,
+.khil-btn-outline:focus-visible,
+.khil-hero-btn:hover,
+.khil-hero-btn:focus-visible,
+.khil-about-btn-primary:hover,
+.khil-about-btn-primary:focus-visible,
+.khil-about-btn-story:hover,
+.khil-about-btn-story:focus-visible,
+.khil-bento-btn-primary:hover,
+.khil-bento-btn-primary:focus-visible,
+.careers-button:hover,
+.careers-button:focus-visible,
+.careers-job-btn:hover,
+.careers-job-btn:focus-visible,
+.custom-submit-btn:hover,
+.custom-submit-btn:focus-visible,
+.contact-form-btn:hover,
+.contact-form-btn:focus-visible,
+.csr-btn-donate:hover,
+.csr-btn-donate:focus-visible,
+.csr-btn-read-more:hover,
+.csr-btn-read-more:focus-visible,
+.bod-member-btn:hover,
+.bod-member-btn:focus-visible,
+.rts-btn:hover,
+.rts-btn:focus-visible,
+.btn-primary:hover,
+.btn-primary:focus-visible,
+.button-group a:hover,
+.button-group a:focus-visible,
+.button-group button:hover,
+.button-group button:focus-visible,
+.header-action-buttons a:hover,
+.header-action-buttons a:focus-visible,
+.header-action-buttons button:hover,
+.header-action-buttons button:focus-visible,
+.header-action-buttons .replica-button:hover,
+.header-action-buttons .btn-employer-login:hover,
+.header-action-buttons .btn-book-now:hover {
+  border-color: transparent !important;
+  color: #ffffff !important;
+  background-color: transparent !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+.replica-button:hover > *,
+.replica-button:focus-visible > *,
+.replica-button-lgr:hover > *,
+.replica-button-lgr:focus-visible > *,
+.replica-button-lgr2:hover > *,
+.replica-button-lgr2:focus-visible > *,
+.btn-employer-login:hover > *,
+.btn-employer-login:focus-visible > *,
+.btn-book-now:hover > *,
+.btn-book-now:focus-visible > *,
+.khil-btn-outline:hover > *,
+.khil-btn-outline:focus-visible > *,
+.khil-hero-btn:hover > *,
+.khil-hero-btn:focus-visible > *,
+.khil-about-btn-primary:hover > *,
+.khil-about-btn-primary:focus-visible > *,
+.khil-about-btn-story:hover > *,
+.khil-about-btn-story:focus-visible > *,
+.khil-bento-btn-primary:hover > *,
+.khil-bento-btn-primary:focus-visible > *,
+.careers-button:hover > *,
+.careers-button:focus-visible > *,
+.careers-job-btn:hover > *,
+.careers-job-btn:focus-visible > *,
+.custom-submit-btn:hover > *,
+.custom-submit-btn:focus-visible > *,
+.contact-form-btn:hover > *,
+.contact-form-btn:focus-visible > *,
+.csr-btn-donate:hover > *,
+.csr-btn-donate:focus-visible > *,
+.csr-btn-read-more:hover > *,
+.csr-btn-read-more:focus-visible > *,
+.bod-member-btn:hover > *,
+.bod-member-btn:focus-visible > *,
+.rts-btn:hover > *,
+.rts-btn:focus-visible > *,
+.btn-primary:hover > *,
+.btn-primary:focus-visible > *,
+.button-group a:hover > *,
+.button-group button:hover > *,
+.header-action-buttons a:hover > *,
+.header-action-buttons button:hover > *,
+.replica-button:hover .button-label,
+.replica-button:focus-visible .button-label,
+.replica-button-lgr:hover .button-label,
+.replica-button-lgr2:hover .button-label,
+.btn-employer-login:hover span,
+.btn-employer-login:hover i,
+.header-action-buttons .replica-button:hover .button-label {
+  color: #ffffff !important;
+  transform: none !important;
+}
+
+
+.replica-button:focus-visible,
+.btn-employer-login:focus-visible {
+  outline: 3px solid rgba(201, 75, 75, 0.35);
+  outline-offset: 4px;
+}
+
+/* Hide all arrows on buttons */
+.replica-button .button-arrow,
+.replica-button svg,
+.replica-button::after,
+.replica-button-lgr .button-arrow,
+.replica-button-lgr2 .button-arrow,
+.replica-button-lgr svg,
+.replica-button-lgr2 svg,
+.btn-employer-login .fa-arrow-right,
+.btn-employer-login i[class*="arrow"],
+.btn-book-now i[class*="arrow"],
+.careers-job-btn .fa-arrow-right,
+.careers-job-btn i[class*="arrow"] {
+  display: none !important;
+  content: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Filled Button Variant (e.g. CSR) */
+.replica-button.replica-btn-filled {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border-color: #7d007d !important;
+}
+
+.replica-button.replica-btn-filled::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: #7d007d !important;
+  border-radius: inherit !important;
+  z-index: 0 !important;
+}
+
+.replica-button.replica-btn-filled::before {
+  background: #6a213e !important;
+  z-index: 1 !important;
+}
+
+.replica-button.replica-btn-filled:hover {
+  border-color: #6a213e !important;
+  color: #ffffff !important;
+}
+
+/* Outline Variant */
+.replica-button.replica-btn-outline {
+  background-color: #ffffff !important;
+  color: #7d007d !important;
+  border: 1px solid #7d007d !important;
+}
+
+/* Other site action buttons */
+.careers-job-btn,
+.khil-bento-btn-primary {
+  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+
+
+/* Responsive Mobile Standard */
+@media (max-width: 768px) {
+  .replica-button,
+  .replica-button-lgr,
+  .replica-button-lgr2,
+  .btn-employer-login,
+  .header-action-buttons .replica-button,
+  .header-action-buttons .btn-employer-login {
+    height: 52px !important;
+    min-height: 52px !important;
+    max-height: 52px !important;
+    line-height: 52px !important;
+    font-size: 14.5px !important;
+    padding: 0 22px !important;
+  }
+  .replica-button .button-label,
+  .btn-employer-login span {
+    font-size: 14.5px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .replica-button,
+  .replica-button-lgr,
+  .replica-button-lgr2,
+  .button-label,
+  .btn-employer-login,
+  .btn-book-now {
+    transition: none !important;
+    transform: none !important;
+  }
+  .replica-button::before,
+  .replica-button-lgr::before,
+  .replica-button-lgr2::before,
+  .btn-employer-login::before {
+    transition: none !important;
+  }
+}
+	
+	/*BLOG CSS*/
+	.blog-section {
+      width: 100%;
+      max-width: 1620px;
+      margin: 0 auto;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      padding-left: 36px;
+      padding-right: 36px;
+      box-sizing: border-box;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 36px;
+      align-items: start;
+    }
+
+    .blog-card {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-image {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 6px;
+      background: #f0f0f0;
+    }
+
+    .blog-card:nth-child(1) .blog-image {
+      height: 376px;
+    }
+
+    .blog-card:nth-child(2) .blog-image {
+      height: 500px;
+    }
+
+    .blog-card:nth-child(3) .blog-image {
+      height: 313px;
+    }
+
+    .blog-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .blog-card:hover .blog-image img {
+      transform: scale(1.04);
+    }
+
+    .category {
+      position: absolute;
+      top: 19px;
+      right: 19px;
+      padding: 11px 25px;
+      min-width: 115px;
+      text-align: center;
+      background: #fff;
+      color: #080808;
+      border-radius: 50px;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    .blog-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 20px;
+      margin-bottom: 14px;
+      font-size: 17px;
+      line-height: 1.4;
+    }
+
+    .blog-author {
+      font-weight: 600;
+    }
+
+    .meta-divider {
+      width: 25px;
+      height: 1px;
+      background: #888;
+    }
+
+    .blog-date {
+      color: #5e5e5e;
+      font-weight: 600;
+    }
+
+    .blog-title {
+      font-family: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+      font-size: 22px !important;
+      line-height: 1.25 !important;
+      letter-spacing: 0px !important;
+      font-weight: 600 !important;
+      margin-bottom: 0 !important;
+    }
+
+    .blog-title a {
+      font-family: inherit !important;
+      font-size: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+      letter-spacing: inherit !important;
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .blog-title a:hover {
+/*      color: #777;*/
+    }
+
+    .blog-footer {
+       margin-top: 27px;
+    padding-top: 21px;
+    border-top: 1px solid #d1d1d1;
+    }
+
+    .read-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #080808;
+      text-decoration: underline;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.5;
+      border-bottom: none !important;
+      padding-bottom: 0 !important;
+      transition: opacity 0.2s ease;
+    }
+
+    .read-more:hover {
+      opacity: 0.55;
+    }
+
+    .read-more svg {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      fill: none;
+    }
+
+    /* Tablet */
+    @media (max-width: 1100px) {
+      .blog-section {
+        padding: 24px 36px;
+      }
+
+      .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 25px;
+      }
+
+      .blog-card:nth-child(n) .blog-image {
+        height: 360px;
+      }
+
+      .blog-title {
+        font-size: 22px;
+      }
+
+      .blog-footer {
+        margin-top: 40px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 650px) {
+      .blog-section {
+        padding: 18px 16px;
+      }
+
+      .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 42px;
+      }
+
+      .blog-card:nth-child(n) .blog-image {
+        height: auto;
+        aspect-ratio: 1.25 / 1;
+      }
+
+      .blog-card:nth-child(2) .blog-image {
+        aspect-ratio: 1 / 1;
+      }
+
+      .category {
+        top: 13px;
+        right: 13px;
+        min-width: 95px;
+        padding: 9px 18px;
+        font-size: 14px;
+      }
+
+      .blog-meta {
+        margin-top: 23px;
+        margin-bottom: 14px;
+        gap: 10px;
+        font-size: 14px;
+      }
+
+      .blog-title {
+        font-size: 20px;
+        line-height: 1.25;
+        letter-spacing: 0px !important;
+      }
+
+      .blog-footer {
+        margin-top: 28px;
+        padding-top: 17px;
+      }
+
+      .read-more {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .blog-section {
+        padding: 2vh 10px;
+      }
+      .blog-title {
+        font-size: 18px;
+        line-height: 1.25;
+      }
+      .category {
+        font-size: 12px;
+        padding: 6px 12px;
+        min-width: 75px;
+        top: 10px;
+        right: 10px;
+      }
+      .blog-meta {
+        font-size: 12px;
+        margin-top: 16px;
+        margin-bottom: 10px;
+        gap: 8px;
+      }
+      .blog-footer {
+        margin-top: 20px;
+        padding-top: 14px;
+      }
+      .read-more {
+        font-size: 14px;
+      }
+      .khil-brand-wordmark {
+        flex: 0 0 110px;
+        width: 110px;
+        min-width: 110px;
+        min-height: 44px;
+      }
+      .khil-brand-wordmark img {
+        max-width: 150px;
+        height: auto;
+      }
+      .khil-brand-strip h2 {
+        font-size: 17px;
+        margin-bottom: 14px;
+      }
+    }
+	.post-card .post-content h3:hover a {
+    color: #030303;
+    background-size: 100% calc(100% - 2px);
+}
+.post-card .post-content h3 a {
+    background-image: linear-gradient(transparent calc(100% - 2px), #030303 2px);
+    background-repeat: no-repeat;
+    background-size: 0 calc(100% - 2px);
+    color: #030303;
+    transition: all .5s cubic-bezier(.30, .50, .05, .95);
+}
+
+/* Animate.css bounceInLeft Scroll Trigger with AOS - Slow & Smooth Luxury Pacing */
+@keyframes bounceInLeft {
+    0% {
+        opacity: 0;
+        transform: translate3d(-120px, 0, 0);
+    }
+    60% {
+        opacity: 1;
+        transform: translate3d(16px, 0, 0);
+    }
+    75% {
+        transform: translate3d(-6px, 0, 0);
+    }
+    90% {
+        transform: translate3d(2px, 0, 0);
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+[data-aos="animate__bounceInLeft"]:not(.aos-animate),
+[data-aos="bounceInLeft"]:not(.aos-animate) {
+    opacity: 0 !important;
+    animation: none !important;
+}
+
+[data-aos="animate__bounceInLeft"].aos-animate,
+[data-aos="bounceInLeft"].aos-animate {
+    opacity: 1 !important;
+    animation-name: bounceInLeft !important;
+    animation-duration: 1.4s !important;
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1) !important;
+    animation-fill-mode: both !important;
+    will-change: transform, opacity;
+}
+
+[data-aos="animate__bounceInLeft"][data-aos-delay="50"].aos-animate { animation-delay: 50ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="100"].aos-animate { animation-delay: 100ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="150"].aos-animate { animation-delay: 150ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="200"].aos-animate { animation-delay: 200ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="250"].aos-animate { animation-delay: 250ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="300"].aos-animate { animation-delay: 300ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="350"].aos-animate { animation-delay: 350ms; }
+[data-aos="animate__bounceInLeft"][data-aos-delay="400"].aos-animate { animation-delay: 400ms; }
+
+/* Animate.css fadeInDown Scroll Trigger with AOS - Slow & Smooth Luxury Pacing */
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, -45px, 0);
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+[data-aos="animate__fadeInDown"]:not(.aos-animate),
+[data-aos="fadeInDown"]:not(.aos-animate) {
+    opacity: 0 !important;
+    animation: none !important;
+}
+
+[data-aos="animate__fadeInDown"].aos-animate,
+[data-aos="fadeInDown"].aos-animate {
+    opacity: 1 !important;
+    animation-name: fadeInDown !important;
+    animation-duration: 1.4s !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+    animation-fill-mode: both !important;
+    will-change: transform, opacity;
+}
+
+[data-aos="animate__fadeInDown"][data-aos-delay="50"].aos-animate { animation-delay: 50ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="100"].aos-animate { animation-delay: 100ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="150"].aos-animate { animation-delay: 150ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="200"].aos-animate { animation-delay: 200ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="250"].aos-animate { animation-delay: 250ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="300"].aos-animate { animation-delay: 300ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="350"].aos-animate { animation-delay: 350ms; }
+[data-aos="animate__fadeInDown"][data-aos-delay="400"].aos-animate { animation-delay: 400ms; }
+
+/* ==========================================================================
+   UNIFIED GLOBAL CONTAINER SYSTEM (Consistent Max-Width & Side Alignment)
+   Enforces identical 1620px max-width & side padding across all sections:
+   - Header, Hero Banner, About Showcase, Brand Strip, Hotels Bento,
+     IRA Banner, Gallery Header, Blog/News Section, Shared Footer
+   ========================================================================== */
+.khil-hero-slideshow-section .wheel-banner-stage,
+.khil-about-container,
+.khil-brand-strip .container,
+.khil-brand-strip .khil-about-container,
+.khil-hotels-bento-container,
+.banner-bg-attach-agency .container,
+.khil-gallery-section .khil-gallery-container,
+.blog-section {
+
+  width: 100% !important;
+  max-width: 1620px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 36px !important;
+  padding-right: 36px !important;
+  box-sizing: border-box !important;
+}
+
+@media only screen and (max-width: 1100px) {
+  .khil-header-container,
+  .khil-hero-slideshow-section .wheel-banner-stage,
+  .khil-about-container,
+  .khil-brand-strip .container,
+  .khil-brand-strip .khil-about-container,
+  .khil-hotels-bento-container,
+  .banner-bg-attach-agency .container,
+  .khil-gallery-section .khil-gallery-container,
+  .blog-section,
+  .khil-shared-footer .container {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .khil-header-container,
+  .khil-hero-slideshow-section .wheel-banner-stage,
+  .khil-about-container,
+  .khil-brand-strip .container,
+  .khil-brand-strip .khil-about-container,
+  .khil-hotels-bento-container,
+  .banner-bg-attach-agency .container,
+  .khil-gallery-section .khil-gallery-container,
+  .blog-section,
+  .khil-shared-footer .container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
+/* KHIL Bento Description - Responsive Typography */
+
+/* Desktop - Default */
+.khil-bento-desc,
+.khil-hotels-bento .khil-bento-desc {
+    font-family: var(--font-primary) !important;
+    font-size: 22px !important;
+    font-weight: 400 !important;
+    line-height: 1.1 !important;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .khil-bento-desc,
+    .khil-hotels-bento .khil-bento-desc {
+        font-size: 16px !important;
+        line-height: 1.2 !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .khil-bento-desc,
+    .khil-hotels-bento .khil-bento-desc {
+        font-size: 12px !important;
+        line-height: 1.3 !important;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .khil-bento-desc,
+    .khil-hotels-bento .khil-bento-desc {
+        font-size: 10px !important;
+        line-height: 1.4 !important;
+    }
+}
+
+/* ==========================================================================
+   UNIFIED LUXURY SECTION HEADINGS & SIGNATURE GRADIENT COLOR COMBINATION
+   - Base Color: #141312 (Deep Slate/Dark Ink Navy)
+   - Highlight Color: #141312 (Deep Slate/Dark Ink Navy)
+   - Font Family: "Familjen Grotesk", sans-serif
+   - Font Weight: 900
+   - Text Transform: uppercase
+   ========================================================================== */
+.khil-hero-01-text-gradient,
+h1 .khil-hero-01-text-gradient,
+h2 .khil-hero-01-text-gradient,
+h3 .khil-hero-01-text-gradient,
+.legacy-main-title .khil-hero-01-text-gradient,
+.bod-section-title .khil-hero-01-text-gradient,
+.cob-section-title .khil-hero-01-text-gradient,
+.client-title .khil-hero-01-text-gradient,
+.khil-sec-title .khil-hero-01-text-gradient,
+.khil-bento-title .khil-hero-01-text-gradient,
+.achievement-title .khil-hero-01-text-gradient,
+.dir-section-title .khil-hero-01-text-gradient,
+.reg46-intro-title .khil-hero-01-text-gradient,
+.inv-section-title .khil-hero-01-text-gradient,
+.inc-section-title .khil-hero-01-text-gradient,
+.notice-title .khil-hero-01-text-gradient,
+.notices-dispute-title .khil-hero-01-text-gradient,
+.usd-intro-title .khil-hero-01-text-gradient,
+.careers-section-title .khil-hero-01-text-gradient,
+.contact-main-heading .khil-hero-01-text-gradient,
+.csr-main-title .khil-hero-01-text-gradient,
+.csr-subheading .khil-hero-01-text-gradient,
+.csr-eco-title .khil-hero-01-text-gradient,
+.csr-initiatives-title .khil-hero-01-text-gradient,
+.csr-foundation-title .khil-hero-01-text-gradient,
+.csr-gallery-title .khil-hero-01-text-gradient,
+.media-section-title .khil-hero-01-text-gradient,
+.milestone-section-title .khil-hero-01-text-gradient {
+  background-image: none !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  -webkit-text-fill-color: #141312 !important;
+  color: #141312 !important;
+  display: inline-block !important;
+  text-transform: uppercase !important;
+  font-weight: 700 !important;
+}
+
+.legacy-main-title,
+.bod-section-title,
+.cob-section-title,
+.client-title,
+.khil-sec-title,
+.khil-bento-title,
+.achievement-title,
+.dir-section-title,
+.reg46-intro-title,
+.inv-section-title,
+.inc-section-title,
+.notice-title,
+.notices-dispute-title,
+.usd-intro-title,
+.careers-section-title,
+.contact-main-heading,
+.csr-main-title,
+.csr-subheading,
+.csr-eco-title,
+.csr-initiatives-title,
+.csr-foundation-title,
+.csr-gallery-title,
+.media-section-title,
+.milestone-section-title {
+  font-family: var(--font-heading, "Familjen Grotesk", sans-serif) !important;
+  font-size: 46px !important;
+  font-weight: 700 !important;
+  line-height: 50px !important;
+  letter-spacing: -0.01em !important;
+  text-transform: uppercase !important;
+  color: #141312 !important;
+}
+
+@media (max-width: 1199px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 38px !important;
+    line-height: 44px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 32px !important;
+    line-height: 38px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 28px !important;
+    line-height: 34px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+  .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+  .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+  .notices-dispute-title, .usd-intro-title, .careers-section-title,
+  .contact-main-heading, .csr-main-title, .csr-subheading, .csr-eco-title,
+  .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+  .media-section-title, .milestone-section-title {
+    font-size: 24px !important;
+    line-height: 30px !important;
+  }
+}
+
+/* ==========================================================================
+   GLOBAL UNIFIED LUXURY CONTAINER & ALIGNMENT SYSTEM
+   Standardizes all container widths to 1620px with 36px horizontal padding
+   across the entire website (Home and all 15 inner pages).
+   ========================================================================== */
+.container,
+.container-fluid.khil-container,
+.khil-header-container,
+.khil-about-container,
+.khil-hotels-bento-container,
+.khil-gallery-container,
+.bod-container,
+.cob-container,
+.dir-container,
+.reg46-container,
+.inv-container,
+.inc-container,
+.notices-container,
+.usd-container,
+.csr-container,
+.csr-eco-container,
+.contact-layout-container,
+.careers-openings,
+.careers-section,
+.media-content,
+.milestone-main,
+.desktop-snake-container,
+.khil-achievement-wrapper,
+.client-wrapper,
+.khil-who-we-are-container,
+.our-process-container,
+.footer-main-area .container,
+.khil-footer-container {
+    width: 100% !important;
+    max-width: 1620px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 36px !important;
+    padding-right: 36px !important;
+    box-sizing: border-box !important;
+}
+
+/* Ensure inner wrappers expand cleanly within the 1620px parent */
+.khil-achievement-wrapper,
+.client-wrapper,
+.seedball-collage-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+@media (max-width: 1199px) {
+    .container,
+    .container-fluid.khil-container,
+    .khil-header-container,
+    .khil-about-container,
+    .khil-hotels-bento-container,
+    .khil-gallery-container,
+    .bod-container,
+    .cob-container,
+    .dir-container,
+    .reg46-container,
+    .inv-container,
+    .inc-container,
+    .notices-container,
+    .usd-container,
+    .csr-container,
+    .csr-eco-container,
+    .contact-layout-container,
+    .careers-openings,
+    .careers-section,
+    .media-content,
+    .milestone-main,
+    .desktop-snake-container,
+    .khil-achievement-wrapper,
+    .client-wrapper,
+    .khil-who-we-are-container,
+    .our-process-container,
+    .footer-main-area .container,
+    .khil-footer-container {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .container,
+    .container-fluid.khil-container,
+    .khil-header-container,
+    .khil-about-container,
+    .khil-hotels-bento-container,
+    .khil-gallery-container,
+    .bod-container,
+    .cob-container,
+    .dir-container,
+    .reg46-container,
+    .inv-container,
+    .inc-container,
+    .notices-container,
+    .usd-container,
+    .csr-container,
+    .csr-eco-container,
+    .contact-layout-container,
+    .careers-openings,
+    .careers-section,
+    .media-content,
+    .milestone-main,
+    .desktop-snake-container,
+    .khil-achievement-wrapper,
+    .client-wrapper,
+    .khil-who-we-are-container,
+    .our-process-container,
+    .footer-main-area .container,
+    .khil-footer-container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+}
+
+/* ==========================================================================
+   GLOBAL UNIFIED SECTION VERTICAL SPACING & SECTION HEADER ALIGNMENT
+   Standardizes section vertical breathing room: 80px desktop, 60px tablet, 45px mobile.
+   ========================================================================== */
+.bod-main,
+.cob-main,
+.dir-main,
+.reg46-main,
+.inv-main,
+.inc-main,
+.notices-main,
+.usd-main,
+.careers-section,
+.contact-layout-section,
+.milestone-main,
+.media-content,
+.khil-achievement-section,
+.khil-legacy-hero-section,
+.client#brands,
+.khil-who-we-are-area,
+.our-process,
+.khil-founders-section,
+.khil-hotels-bento-section,
+.khil-blog-news-section,
+.blog-section,
+.csr-page section,
+.csr-pillars-section,
+.csr-eco-parallax-section,
+.csr-seedball-section,
+.csr-initiatives-section,
+.csr-foundation-section {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+@media (max-width: 1199px) {
+    .bod-main,
+    .cob-main,
+    .dir-main,
+    .reg46-main,
+    .inv-main,
+    .inc-main,
+    .notices-main,
+    .usd-main,
+    .careers-section,
+    .contact-layout-section,
+    .milestone-main,
+    .media-content,
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process,
+    .khil-founders-section,
+    .khil-hotels-bento-section,
+    .khil-blog-news-section,
+    .blog-section,
+    .csr-page section,
+    .csr-pillars-section,
+    .csr-eco-parallax-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .csr-foundation-section {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .bod-main,
+    .cob-main,
+    .dir-main,
+    .reg46-main,
+    .inv-main,
+    .inc-main,
+    .notices-main,
+    .usd-main,
+    .careers-section,
+    .contact-layout-section,
+    .milestone-main,
+    .media-content,
+    .khil-achievement-section,
+    .khil-legacy-hero-section,
+    .client#brands,
+    .khil-who-we-are-area,
+    .our-process,
+    .khil-founders-section,
+    .khil-hotels-bento-section,
+    .khil-blog-news-section,
+    .blog-section,
+    .csr-page section,
+    .csr-pillars-section,
+    .csr-eco-parallax-section,
+    .csr-seedball-section,
+    .csr-initiatives-section,
+    .csr-foundation-section {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+}
+
+/* ==========================================================================
+   GLOBAL UNIFIED SECTION HEADINGS (46PX) & BELOW SPACING (46PX)
+   Section heading font size: 46px on desktop, scaling below 46px on smaller screens.
+   Spacing below the heading / heading block: 46px all over website.
+   ========================================================================== */
+
+/* Signature Two-Tone Gradient Text Accent */
+.khil-hero-01-text-gradient,
+h1 .khil-hero-01-text-gradient,
+h2 .khil-hero-01-text-gradient,
+h3 .khil-hero-01-text-gradient,
+.legacy-main-title .khil-hero-01-text-gradient,
+.bod-section-title .khil-hero-01-text-gradient,
+.cob-section-title .khil-hero-01-text-gradient,
+.client-title .khil-hero-01-text-gradient,
+.khil-sec-title .khil-hero-01-text-gradient,
+.khil-bento-title .khil-hero-01-text-gradient,
+.khil-founders-title .khil-hero-01-text-gradient,
+.khil-gallery-title .khil-hero-01-text-gradient,
+.khil-blog-title .khil-hero-01-text-gradient,
+.achievement-title .khil-hero-01-text-gradient,
+.dir-section-title .khil-hero-01-text-gradient,
+.reg46-intro-title .khil-hero-01-text-gradient,
+.inv-section-title .khil-hero-01-text-gradient,
+.inc-section-title .khil-hero-01-text-gradient,
+.notice-title .khil-hero-01-text-gradient,
+.notices-dispute-title .khil-hero-01-text-gradient,
+.usd-intro-title .khil-hero-01-text-gradient,
+.careers-section-title .khil-hero-01-text-gradient,
+.contact-main-heading .khil-hero-01-text-gradient,
+.csr-main-title .khil-hero-01-text-gradient,
+.csr-subheading .khil-hero-01-text-gradient,
+.csr-eco-title .khil-hero-01-text-gradient,
+.csr-initiatives-title .khil-hero-01-text-gradient,
+.csr-foundation-title .khil-hero-01-text-gradient,
+.csr-gallery-title .khil-hero-01-text-gradient,
+.media-section-title .khil-hero-01-text-gradient,
+.milestone-section-title .khil-hero-01-text-gradient {
+        background-image: none !important;
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: #141312 !important;
+    color: #141312 !important;
+    display: inline-block !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+}
+
+/* Standardized 46px Section Headings Across Entire Website */
+.legacy-main-title,
+.bod-section-title,
+.cob-section-title,
+.client-title,
+.khil-sec-title,
+.khil-bento-title,
+.khil-founders-title,
+.khil-gallery-title,
+.khil-blog-title,
+.khil-about-headline,
+.achievement-title,
+.dir-section-title,
+.reg46-intro-title,
+.inv-section-title,
+.inc-section-title,
+.notice-title,
+.notices-dispute-title,
+.usd-intro-title,
+.careers-section-title,
+.contact-main-heading,
+.contact-main-title,
+.csr-main-title,
+.csr-subheading,
+.csr-eco-title,
+.csr-initiatives-title,
+.csr-foundation-title,
+.csr-gallery-title,
+.media-section-title,
+.milestone-section-title,
+.title.rts-text-anime-style-1 {
+    font-family: var(--font-heading, "Familjen Grotesk", sans-serif) !important;
+    font-size: 46px !important;
+    line-height: 50px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.01em !important;
+    text-transform: uppercase !important;
+    color: #141312 !important;
+    margin-top: 0 !important;
+    margin-bottom: 14px !important;
+}
+
+/* Standalone Section Headings (Without Subtitle): 46px Space Below */
+.legacy-main-title:only-child,
+.bod-section-title:only-child,
+.cob-section-title:only-child,
+.dir-section-title:only-child,
+.reg46-intro-title:only-child,
+.inv-section-title:only-child,
+.inc-section-title:only-child,
+.notice-title:only-child,
+.notices-dispute-title:only-child,
+.usd-intro-title:only-child,
+.careers-section-title:only-child,
+.contact-main-heading:only-child,
+.csr-main-title:only-child,
+.media-section-title:only-child,
+.milestone-section-title:only-child {
+    margin-bottom: 46px !important;
+}
+
+/* SECTION HEADER BLOCK AND SUBTITLE PARAGRAPH: 46PX BELOW SPACING */
+.bod-section-heading,
+.cob-section-heading,
+.dir-section-heading,
+.reg46-section-heading,
+.inv-section-heading,
+.inc-section-heading,
+.notices-section-heading,
+.careers-openings-heading,
+.media-section-header,
+.milestone-section-header,
+.title-center-wrapper,
+.khil-founders-header,
+.khil-bento-header-block {
+    margin-bottom: 46px !important;
+}
+
+/* Subtitle Paragraphs under Section Headings: 46px Below Margin */
+.bod-section-subtitle,
+.cob-section-subtitle,
+.dir-section-subtitle,
+.reg46-intro-desc,
+.inv-section-subtitle,
+.inc-section-subtitle,
+.usd-intro-desc,
+.careers-section-subtitle,
+.media-section-subtitle,
+.milestone-section-subtitle,
+.csr-gallery-subtitle,
+.contact-lead-desc,
+.contact-subtitle,
+.client-description,
+.achievement-desc,
+.khil-founders-subtitle,
+.khil-bento-desc,
+.khil-gallery-disc,
+.khil-blog-desc,
+.csr-section-desc,
+.notices-intro-desc {
+    font-size: 19px !important;
+    line-height: 1.6 !important;
+    color: #686663 !important;
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+    font-weight: 400 !important;
+}
+
+/* Centered Section Subtitle Max Width and Auto Margins */
+.text-center .bod-section-subtitle,
+.text-center .careers-section-subtitle,
+.text-center .media-section-subtitle,
+.text-center .milestone-section-subtitle,
+.text-center .reg46-intro-desc,
+.text-center .usd-intro-desc,
+.client-description,
+.achievement-desc {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+    max-width: 820px !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE SCALING - STRICTLY BELOW 46PX ACROSS ALL SMALLER SCREENS
+   ========================================================================== */
+@media (max-width: 1199px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 38px !important;
+        line-height: 44px !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 32px !important;
+        line-height: 38px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 26px !important;
+        line-height: 32px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .legacy-main-title, .bod-section-title, .cob-section-title, .client-title,
+    .khil-sec-title, .khil-bento-title, .achievement-title, .dir-section-title,
+    .reg46-intro-title, .inv-section-title, .inc-section-title, .notice-title,
+    .notices-dispute-title, .usd-intro-title, .careers-section-title,
+    .contact-main-heading, .contact-main-title, .csr-main-title, .csr-subheading,
+    .csr-eco-title, .csr-initiatives-title, .csr-foundation-title, .csr-gallery-title,
+    .media-section-title, .milestone-section-title, .khil-founders-title,
+    .khil-gallery-title, .khil-blog-title, .khil-about-headline,
+    .title.rts-text-anime-style-1 {
+        font-size: 22px !important;
+        line-height: 28px !important;
+    }
+}
+.innernobanner{
+
+    margin: 0 auto;
+    margin-top: 150px;
+}
+/* Center Intro Heading and Description   page unclaimed-shares-dividend */
+.usd-tabs-wrapper .usd-intro-title {
+    text-align: center;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.usd-tabs-wrapper .usd-intro-desc {
+    text-align: center;
+    max-width: 900px;
+    margin: 15px auto 35px;
+    line-height: 1.7;
+}
+.khil-blog-desc {
+  font-size: 22px !important;
+    font-weight: 400 !important;
+    line-height: normal !important;
+    color: #1a1a1a !important;
+    letter-spacing: normal !important;
+}
+.khil-bento-pill .khil-pill-icon {
+/*  width: 16px;*/
+  height: 26px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  .khil-bento-pill .khil-pill-icon {
+    width: 12px;
+    height: 17px;
+  }
+}
+.khil-blog-pill .khil-pill-icon {
+/*  width: 16px;*/
+  height: 26px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  .khil-blog-pill .khil-pill-icon {
+    width: 12px;
+    height: 17px;
+  }
+}
+
+.khil-about-pill-badge .khil-pill-icon {
+/*  width: 16px;*/
+  height: 22px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  .khil-about-pill-badge .khil-pill-icon {
+    width: 12px;
+    height: 17px;
+  }
+}
+
+/* ==========================================================================
+   KHIL OUR BRANDS RIGHT-SIDE CARD SLIDER
+   ========================================================================== */
+.khil-bento-slider-col {
+  width: 100%;
+  min-width: 0;
+  position: relative;
+  padding: 0 62px !important;
+  box-sizing: border-box !important;
+}
+
+.khil-brands-swiper {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  padding: 10px 4px 14px 4px;
+  margin: -10px -4px -14px -4px;
+}
+
+.khil-brands-swiper .swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+.khil-brands-swiper .swiper-slide {
+  width: 100% !important;
+  height: auto !important;
+  display: flex;
+  box-sizing: border-box;
+}
+
+.khil-brands-swiper .swiper-slide .khil-bento-hotel-card,
+.khil-bento-hotel-card {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+  transform: none !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 25px !important;
+  box-shadow: none !important;
+  background: #ffffff !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+.khil-brands-swiper .swiper-slide .khil-bento-hotel-card:hover,
+.khil-brands-swiper .khil-bento-hotel-card:hover,
+.khil-bento-hotel-card:hover {
+  transform: none !important;
+  border-color: #cbd5e1 !important;
+}
+
+.khil-bento-slider-col .khil-brands-slider-nav {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  margin: 0;
+  padding: 0;
+  z-index: 20;
+}
+
+.khil-brands-slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid rgba(125, 0, 125, 0.35);
+  color: #7d007d;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+  box-shadow: none !important;
+  outline: none;
+  pointer-events: auto;
+  z-index: 25;
+}
+
+.khil-brands-slider-btn.prev {
+  left: 0 !important;
+}
+
+.khil-brands-slider-btn.next {
+  right: 0 !important;
+}
+
+.khil-brands-slider-btn:hover {
+  background: #7d007d;
+  border-color: transparent;
+  color: #ffffff;
+  transform: translateY(-50%) scale(1.06);
+  box-shadow: none !important;
+}
+
+.khil-brands-slider-btn:active {
+  transform: translateY(-50%) scale(0.96);
+  box-shadow: none !important;
+}
+
+.khil-brands-slider-btn.swiper-button-disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+  box-shadow: none !important;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 767px) {
+  .khil-bento-slider-col {
+    padding: 0 44px !important;
+  }
+  .khil-brands-slider-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 13px;
+    background: rgba(255, 255, 255, 0.95);
+  }
+  .khil-brands-slider-btn.prev {
+    left: 0 !important;
+  }
+  .khil-brands-slider-btn.next {
+    right: 0 !important;
+  }
+}
+
+
+/* ==========================================================================
+   HEADER, FOOTER & MARQUEE STRIP: 90% CONTAINER SIZE
+   ========================================================================== */
+.khil-header-container,
+header.header-one .khil-header-container,
+.header-one .khil-header-container {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+.khil-brand-strip .khil-brand-strip-list,
+.khil-brand-strip-fullwidth .khil-brand-strip-list,
+.khil-brand-strip-list {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+.khil-shared-footer .container,
+footer.khil-shared-footer .container,
+footer .container {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+}
+
+/* ==========================================================================
+   HEADER ALL CONTENT: INTER FONT FAMILY
+   ========================================================================== */
+header,
+header *,
+.header-one,
+.header-one *,
+.khil-header-container,
+.khil-header-container *,
+.khil-nav,
+.khil-nav *,
+.khil-nav-link,
+.khil-dropdown,
+.khil-dropdown *,
+.khil-submenu,
+.khil-submenu *,
+.investor-group-title,
+.investor-nav-item,
+.investor-nav-item *,
+.header-action-buttons,
+.header-action-buttons *,
+.btn-employer-login,
+.btn-employer-login *,
+.btn-book-now,
+.btn-book-now *,
+.header-action-buttons .replica-button,
+.header-action-buttons .replica-button *,
+.khil-mobile-menu,
+.khil-mobile-menu *,
+.side-bar,
+.side-bar * {
+  font-family: var(--font-inter, "Inter", "Inter Fallback", sans-serif) !important;
+}
+
+header i,
+header svg,
+header [class*="fa-"],
+header [class^="fa-"],
+.header-one i,
+.header-one svg,
+.header-one [class*="fa-"],
+.header-one [class^="fa-"],
+.side-bar i,
+.side-bar svg,
+.side-bar [class*="fa-"],
+.side-bar [class^="fa-"] {
+  font-family: "Font Awesome 6 Pro", "Font Awesome 5 Pro", "FontAwesome" !important;
+}
+
+/* ==========================================================================
+   ABOUT US SECTION: BLACK PLUS SYMBOLS
+   ========================================================================== */
+.khil-about-stat-side .stat-number .stat-plus,
+.khil-about-showcase-section .stat-plus,
+.khil-about-hero-grid .stat-plus,
+.stat-plus {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  background: none !important;
+  font-weight: 600 !important;
+}
+
+
+/* ==========================================================================
+   GLOBAL REMOVAL OF SHADOWS ON HEADER AND ALL BUTTONS
+   ========================================================================== */
+header,
+header.header-one,
+.header-one,
+.header-one.header-relative,
+header.header--sticky,
+header.header-sticky,
+.header-sticky,
+body .header-one,
+body.radious-4 .header-one.header-relative,
+body.home-three-page .header-one.header-relative,
+body.brands-page .header-one.header-relative {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+/* All Buttons (Default, Hover, Focus, Active, and Pseudo-Elements) */
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.btn,
+.rts-btn,
+.replica-button,
+.replica-button-lgr,
+.replica-button-lgr2,
+.btn-employer-login,
+.btn-book-now,
+.khil-btn-outline,
+.khil-brands-slider-btn,
+.khil-banner-nav-btn,
+.gallery-nav-btn,
+.khil-hero-btn,
+.khil-about-btn-primary,
+.khil-about-btn-story,
+.khil-bento-btn-primary,
+.custom-submit-btn,
+.careers-button,
+.careers-job-btn,
+.search-btn,
+.csr-btn-donate,
+.csr-btn-read-more,
+.bod-member-btn,
+.btn-primary,
+.button-group a,
+.button-group button,
+.header-action-buttons a,
+.header-action-buttons button,
+.khil-hero-text-col .replica-button,
+.khil-hero-text-col a.replica-button {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+    text-shadow: none !important;
+}
+
+button:hover,
+button:focus,
+button:active,
+button:focus-visible,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.btn:hover,
+.btn:focus,
+.btn:active,
+.rts-btn:hover,
+.rts-btn:focus,
+.replica-button:hover,
+.replica-button:focus,
+.replica-button:active,
+.replica-button:focus-visible,
+.replica-button-lgr:hover,
+.replica-button-lgr2:hover,
+.btn-employer-login:hover,
+.btn-employer-login:focus,
+.btn-book-now:hover,
+.btn-book-now:focus,
+.khil-btn-outline:hover,
+.khil-brands-slider-btn:hover,
+.khil-brands-slider-btn:focus,
+.khil-banner-nav-btn:hover,
+.khil-banner-nav-btn:focus,
+.gallery-nav-btn:hover,
+.gallery-nav-btn:focus,
+.khil-hero-btn:hover,
+.khil-about-btn-primary:hover,
+.khil-about-btn-story:hover,
+.khil-bento-btn-primary:hover,
+.custom-submit-btn:hover,
+.careers-button:hover,
+.careers-job-btn:hover,
+.search-btn:hover,
+.csr-btn-donate:hover,
+.csr-btn-read-more:hover,
+.bod-member-btn:hover,
+.btn-primary:hover,
+.button-group a:hover,
+.button-group button:hover,
+.header-action-buttons a:hover,
+.header-action-buttons button:hover,
+.khil-hero-text-col .replica-button:hover,
+.khil-hero-text-col a.replica-button:hover,
+.replica-button::before,
+.replica-button:hover::before,
+.replica-button-lgr::before,
+.replica-button-lgr:hover::before,
+.btn-employer-login::before,
+.btn-employer-login:hover::before {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+/* ==========================================================================
+   HEADER "BOOK NOW" BUTTON: FIT TO CONTENT & SAME DESIGN AS EMPLOYER LOGIN
+   ========================================================================== */
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button,
+body header.header-one .header-action-buttons .btn-book-now,
+body header.header-one .header-action-buttons .replica-button,
+header.header-one .header-action-buttons .btn-book-now,
+header.header-one .header-action-buttons .replica-button,
+.header-action-buttons .btn-book-now,
+.header-action-buttons .replica-button,
+.header-action-buttons a[aria-label="Book Now"] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #7d007d !important;
+  border: 1px solid #7d007d !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  text-transform: uppercase !important;
+  font-family: var(--font-inter), sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.8px !important;
+  width: auto !important;
+  width: -moz-fit-content !important;
+  width: fit-content !important;
+  min-width: auto !important;
+  max-width: max-content !important;
+  padding-left: 28px !important;
+  padding-right: 28px !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  z-index: 1 !important;
+  box-sizing: border-box !important;
+  transition: border-color 350ms cubic-bezier(0.16, 1, 0.3, 1),
+              color 350ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 350ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now *,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button *,
+.header-action-buttons .btn-book-now *,
+.header-action-buttons .replica-button *,
+.header-action-buttons a[aria-label="Book Now"] * {
+  color: #7d007d !important;
+  transition: color 0.25s ease !important;
+  position: relative;
+  z-index: 2;
+}
+
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now::before,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button::before,
+.header-action-buttons .btn-book-now::before,
+.header-action-buttons .replica-button::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: #7d007d !important;
+  border-radius: inherit !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  transform: scaleX(0) !important;
+  transform-origin: right center !important;
+  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:hover::before,
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:focus-visible::before,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button:hover::before,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button:focus-visible::before,
+.header-action-buttons .btn-book-now:hover::before,
+.header-action-buttons .replica-button:hover::before {
+  transform: scaleX(1) !important;
+  transform-origin: left center !important;
+}
+
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:hover,
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:focus-visible,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button:hover,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button:focus-visible,
+.header-action-buttons .btn-book-now:hover,
+.header-action-buttons .replica-button:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-color: #7d007d !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:hover *,
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now:focus-visible *,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button:hover *,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button:focus-visible *,
+.header-action-buttons .btn-book-now:hover *,
+.header-action-buttons .replica-button:hover * {
+  color: #ffffff !important;
+}
+
+@media only screen and (min-width: 1440px) and (max-width: 1600px) {
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button,
+  body header.header-one .header-action-buttons .btn-book-now,
+  body header.header-one .header-action-buttons .replica-button,
+  .header-action-buttons .btn-book-now,
+  .header-action-buttons .replica-button {
+    width: auto !important;
+    width: -moz-fit-content !important;
+    width: fit-content !important;
+    min-width: auto !important;
+    max-width: max-content !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1439px) {
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button,
+  body header.header-one .header-action-buttons .btn-book-now,
+  body header.header-one .header-action-buttons .replica-button,
+  .header-action-buttons .btn-book-now,
+  .header-action-buttons .replica-button {
+    width: auto !important;
+    width: -moz-fit-content !important;
+    width: fit-content !important;
+    min-width: auto !important;
+    max-width: max-content !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1199px) {
+  body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now,
+  body header.header-one .header-wrapper-main .header-action-buttons .replica-button,
+  body header.header-one .header-action-buttons .btn-book-now,
+  body header.header-one .header-action-buttons .replica-button,
+  .header-action-buttons .btn-book-now,
+  .header-action-buttons .replica-button {
+    width: auto !important;
+    width: -moz-fit-content !important;
+    width: fit-content !important;
+    min-width: auto !important;
+    max-width: max-content !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+
+
+/* ==========================================================================
+   USER CUSTOMIZATION UPDATES:
+   1. Inter Font Enforcement
+   2. Menu Content Justified to Right Side, Logo Left Side
+   3. Unified Hover Color #7d007d
+   4. News Section "View More" button styled as "Read More" without underline
+   ========================================================================== */
+
+/* 1. Global Inter font enforcement */
+html, body, :root,
+h1, h2, h3, h4, h5, h6,
+p, span, a, button, input, select, textarea,
+header, nav, footer,
+.header-wrapper-main, .nav-area, .khil-nav,
+.replica-button, .btn-employer-login, .btn-book-now,
+.khil-footer-wrap {
+  font-family: var(--font-inter, "Inter", "Inter Fallback", sans-serif) !important;
+}
+
+/* 2. Header: Logo Left, Menu Content Justified Right */
+body header.header-one .header-wrapper-main,
+header.header-one .header-wrapper-main {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+}
+
+body header.header-one .header-wrapper-main .logo-area,
+header.header-one .logo-area {
+  margin-right: auto !important;
+  flex-shrink: 0 !important;
+}
+
+body header.header-one .header-wrapper-main .nav-area,
+header.header-one .nav-area {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+  justify-content: flex-end !important;
+  flex: 0 1 auto !important;
+}
+
+body header.header-one .header-wrapper-main .nav-area ul.khil-nav,
+header.header-one .nav-area ul.khil-nav {
+  justify-content: flex-end !important;
+}
+
+body header.header-one .header-wrapper-main .header-right-group,
+header.header-one .header-right-group {
+  margin-left: 28px !important;
+  flex-shrink: 0 !important;
+}
+
+/* 3. Color #7d007d hover / wipe background */
+body header.header-one .header-wrapper-main .header-action-buttons .btn-employer-login::before,
+body header.header-one .header-wrapper-main .header-action-buttons .btn-book-now::before,
+body header.header-one .header-wrapper-main .header-action-buttons .replica-button::before,
+.replica-button::before,
+.replica-button-lgr::before,
+.btn-employer-login::before,
+.btn-book-now::before,
+.header-action-buttons .replica-button::before,
+.header-action-buttons .btn-employer-login::before,
+.header-action-buttons .btn-book-now::before {
+  background: #7d007d !important;
+}
+
+/* 4. News Section: View More (No underline) & Read More (Underline) */
+.khil-news-view-more,
+.khil-news-view-more:hover,
+.khil-news-view-more:focus,
+.khil-news-view-more:active,
+.khil-blog-header-right .read-more,
+.khil-blog-header-right a.read-more,
+.khil-blog-header-right .read-more:hover,
+.khil-blog-header-right a.read-more:hover,
+.khil-blog-header-right .read-more:focus,
+.khil-blog-header-right a.read-more:focus {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.khil-news-view-more,
+.khil-blog-header-right a.read-more {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  color: #080808 !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  margin-top: 16px !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: auto !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.khil-news-view-more:hover,
+.khil-blog-header-right a.read-more:hover {
+  opacity: 0.55 !important;
+  background: transparent !important;
+  color: #080808 !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+
+.khil-news-view-more svg,
+.khil-blog-header-right a.read-more svg {
+  width: 17px !important;
+  height: 17px !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  fill: none !important;
+  display: inline-block !important;
+}
+
+/* Underline for Read More buttons in cards */
+.blog-footer .read-more,
+.blog-card .read-more,
+.blog-footer .read-more:hover,
+.blog-card .read-more:hover,
+.blog-footer .read-more:focus,
+.blog-card .read-more:focus,
+.read-more:not(.khil-news-view-more):not(.khil-blog-header-right a):not(.khil-blog-header-right .read-more) {
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  text-decoration-thickness: 1.5px !important;
+  border-bottom: none !important;
+  color: #080808 !important;
+}
+
+.blog-footer .read-more:hover,
+.blog-card .read-more:hover,
+.read-more:not(.khil-news-view-more):not(.khil-blog-header-right a):not(.khil-blog-header-right .read-more):hover {
+  opacity: 0.6 !important;
+  text-decoration: underline !important;
+}
+
+/* ==========================================================================
+   UNIFIED WEBSITE SECTION TAG / PILL ICON & BADGES
+   ========================================================================== */
+.khil-pill-icon {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.khil-sec-pill,
+.khil-about-pill-badge,
+.khil-bento-pill,
+.khil-blog-pill,
+.csr-eyebrow,
+.careers-section-heading .eyebrow,
+.bod-section-eyebrow,
+.cob-section-eyebrow,
+.dir-section-eyebrow,
+.reg46-eyebrow,
+.inv-section-eyebrow,
+.inc-section-eyebrow,
+.notice-eyebrow,
+.usd-eyebrow {
+  margin-bottom: 20px !important;
+}
+
+.khil-sec-pill,
+.khil-about-pill-badge,
+.khil-bento-pill,
+.khil-blog-pill,
+.csr-eyebrow,
+.careers-section-heading .eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 8px 20px !important;
+  background: #ffffff !important;
+  border: 1px solid rgb(63 63 63 / 35%) !important;
+  border-radius: 999px !important;
+  font-size: 16px !important;
+  font-weight: 200 !important;
+  color: #828282 !important;
+  letter-spacing: 0.01em !important;
+  box-shadow: none !important;
+}
+
+.khil-sec-pill span,
+.khil-about-pill-badge span,
+.khil-bento-pill span,
+.khil-blog-pill span,
+.csr-eyebrow span,
+.careers-section-heading .eyebrow span {
+  font-size: 16px !important;
+  font-weight: 200 !important;
+  color: #828282 !important;
+  letter-spacing: 0.01em !important;
+}
+
+@media (max-width: 767px) {
+  .khil-pill-icon {
+    height: 18px;
+  }
+  .khil-sec-pill,
+  .khil-about-pill-badge,
+  .khil-bento-pill,
+  .khil-blog-pill,
+  .csr-eyebrow,
+  .careers-section-heading .eyebrow {
+    font-size: 12px !important;
+    padding: 6px 14px !important;
+  }
+  .khil-sec-pill span,
+  .khil-about-pill-badge span,
+  .khil-bento-pill span,
+  .khil-blog-pill span,
+  .csr-eyebrow span,
+  .careers-section-heading .eyebrow span {
+    font-size: 12px !important;
+  }
+}
+
+/* ==========================================================================
+   UNIFIED BLOG CARD HEADING (Consistent across Home, About, and All Pages)
+   ========================================================================== */
+section.blog-section .blog-card h2.blog-title,
+section.blog-section .blog-card .blog-title,
+.blog-card h2.blog-title,
+.blog-card .blog-title {
+  font-family: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 22px !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0px !important;
+  font-weight: 600 !important;
+  margin-bottom: 0 !important;
+}
+
+section.blog-section .blog-card h2.blog-title a,
+section.blog-section .blog-card .blog-title a,
+.blog-card h2.blog-title a,
+.blog-card .blog-title a {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  letter-spacing: inherit !important;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+/* Remove box-shadow on all buttons across all pages */
+button,
+button:hover,
+button:focus,
+button:active,
+.btn,
+.btn:hover,
+.btn:focus,
+.btn:active,
+.rts-btn,
+.rts-btn:hover,
+.rts-btn:focus,
+.rts-btn:active,
+.replica-button,
+.replica-button:hover,
+.replica-button:focus,
+.replica-button:active,
+[class*="-btn"],
+[class*="-btn"]:hover,
+[class*="-btn"]:focus,
+[class*="-btn"]:active {
+  box-shadow: none !important;
+}
