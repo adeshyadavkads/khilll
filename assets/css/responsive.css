@@ -2008,7 +2008,7 @@ body:not(.home-three-page) h4,
     color: #7d007d !important;
 }
 
-/* Unified crisp corporate cards (1px #e5e3dc border, 8px radius, flat) */
+/* Unified premium corporate cards (subtle lavender hairline, soft depth, plum hover glow) */
 .achievement-card,
 .bod-member-card,
 .cob-card,
@@ -2024,19 +2024,24 @@ body:not(.home-three-page) h4,
 .reg46-table-card,
 .usd-table-card {
     background: #ffffff !important;
-    border: 1px solid #e5e3dc !important;
-    border-radius: 8px !important;
-    box-shadow: none !important;
-    -webkit-box-shadow: none !important;
+    border: 1px solid #ebe4eb !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px -8px rgba(20, 19, 18, 0.06) !important;
+    -webkit-box-shadow: 0 4px 20px -8px rgba(20, 19, 18, 0.06) !important;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease !important;
 }
 
 .achievement-card:hover,
 .bod-member-card:hover,
+.cob-card:hover,
+.dir-card:hover,
 .inc-card:hover,
 .careers-opening-card:hover,
 .csr-seedball-qa-card:hover {
-    border-color: #7d007d !important;
-    box-shadow: none !important;
+    border-color: rgba(125, 0, 125, 0.38) !important;
+    box-shadow: 0 16px 36px -12px rgba(125, 0, 125, 0.14), 0 4px 12px -4px rgba(20, 19, 18, 0.04) !important;
+    -webkit-box-shadow: 0 16px 36px -12px rgba(125, 0, 125, 0.14), 0 4px 12px -4px rgba(20, 19, 18, 0.04) !important;
+    transform: translateY(-2px);
 }
 
 /* Unified corporate tables */
@@ -2047,9 +2052,11 @@ body:not(.home-three-page) h4,
 .usd-table thead th {
     background: #fcf9fc !important;
     color: #141312 !important;
-    border-bottom: 1px solid #e5e3dc !important;
+    border-bottom: 2px solid rgba(125, 0, 125, 0.2) !important;
     font-family: Inter, system-ui, sans-serif !important;
     font-weight: 600 !important;
+    font-size: 12.5px !important;
+    letter-spacing: 0.03em !important;
 }
 
 .cob-table td,
@@ -2057,17 +2064,25 @@ body:not(.home-three-page) h4,
 .reg46-table td,
 .inv-table td,
 .usd-table td {
-    border-bottom: 1px solid #e5e3dc !important;
+    border-bottom: 1px solid #f0eaf0 !important;
     color: #141312 !important;
+}
+
+.cob-table tbody tr:hover td,
+.dir-table tbody tr:hover td,
+.reg46-table tbody tr:hover td,
+.inv-table tbody tr:hover td,
+.usd-table tbody tr:hover td {
+    background-color: #fcf9fc !important;
 }
 
 .cob-card-header,
 .dir-card-header {
-    background: #ffffff !important;
-    border-bottom: 1px solid #e5e3dc !important;
+    background: #fcf9fc !important;
+    border-bottom: 1px solid #ebe4eb !important;
 }
 
-/* Unified corporate buttons matching indexnew.html .btn */
+/* Unified corporate buttons with #7d007d -> #a81ca8 hover accent */
 .replica-button,
 .csr-btn-donate,
 .careers-job-btn,
@@ -2080,11 +2095,12 @@ body:not(.home-three-page) h4,
     background: #7d007d !important;
     border: 1px solid #7d007d !important;
     color: #ffffff !important;
-    border-radius: 6px !important;
+    border-radius: 8px !important;
     font-family: Inter, system-ui, sans-serif !important;
     font-weight: 500 !important;
     text-transform: none !important;
     letter-spacing: 0 !important;
+    transition: background 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease !important;
 }
 
 .replica-button:hover,
@@ -2099,6 +2115,8 @@ body:not(.home-three-page) h4,
     background: #a81ca8 !important;
     border-color: #a81ca8 !important;
     color: #ffffff !important;
+    box-shadow: 0 8px 20px -6px rgba(168, 28, 168, 0.45) !important;
+    transform: translateY(-1px);
 }
 
 .replica-button.replica-btn-outline,
@@ -2107,12 +2125,13 @@ body:not(.home-three-page) h4,
 .inv-toggle-btn,
 .usd-tab-btn {
     background: #ffffff !important;
-    border: 1px solid #e5e3dc !important;
+    border: 1px solid #e6dce6 !important;
     color: #141312 !important;
-    border-radius: 6px !important;
+    border-radius: 8px !important;
     font-family: Inter, system-ui, sans-serif !important;
     font-weight: 500 !important;
     text-transform: none !important;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
 }
 
 .replica-button.replica-btn-outline:hover,
@@ -2120,16 +2139,17 @@ body:not(.home-three-page) h4,
 .inc-btn-action.outline:hover,
 .inv-toggle-btn:hover,
 .usd-tab-btn:hover {
-    background: #ffffff !important;
-    border-color: #7d007d !important;
+    background: #fcf9fc !important;
+    border-color: #a81ca8 !important;
     color: #7d007d !important;
 }
 
 .inv-toggle-btn.active,
 .usd-tab-btn.active {
-    background: #7d007d !important;
+    background: linear-gradient(135deg, #7d007d 0%, #a81ca8 100%) !important;
     border-color: #7d007d !important;
     color: #ffffff !important;
+    box-shadow: 0 6px 16px -4px rgba(125, 0, 125, 0.35) !important;
 }
 
 /* ==========================================================================
@@ -2635,21 +2655,71 @@ body footer .container,
     border-radius: 8px !important;
 }
 
-/* Uniform corporate form inputs & focus states */
-.contact-form-card input,
-.contact-form-card textarea,
+/* Uniform corporate form inputs, textareas, placeholders & focus states */
+.contact-v2-form-card input[type="text"],
+.contact-v2-form-card input[type="email"],
+.contact-v2-form-card input[type="tel"],
+.contact-v2-form-card input[type="number"],
+.contact-v2-form-card input[type="password"],
+.contact-v2-form-card select,
+.contact-form-card input[type="text"],
+.contact-form-card input[type="email"],
+.contact-form-card input[type="tel"],
+.contact-form-card input[type="number"],
 .contact-form-card select,
-.careers-search-wrapper input,
-.inv-search-box input,
+.careers-search-wrapper input[type="text"],
+.inv-search-box input[type="text"],
 .reg46-search-input {
-    font-family: 'Inter', system-ui, sans-serif !important;
-    border: 1px solid #e5e3dc !important;
-    border-radius: 6px !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    height: 46px !important;
+    padding: 10px 14px !important;
+    border: 1px solid #e2d8e2 !important;
+    border-radius: 8px !important;
     background: #ffffff !important;
     color: #141312 !important;
     box-shadow: none !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
 }
 
+.contact-v2-form-card textarea,
+.contact-form-card textarea {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    line-height: 1.55 !important;
+    height: auto !important;
+    min-height: 124px !important;
+    padding: 12px 14px !important;
+    border: 1px solid #e2d8e2 !important;
+    border-radius: 8px !important;
+    background: #ffffff !important;
+    color: #141312 !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.contact-v2-form-card input::placeholder,
+.contact-v2-form-card textarea::placeholder,
+.contact-form-card input::placeholder,
+.contact-form-card textarea::placeholder,
+.careers-search-wrapper input::placeholder,
+.inv-search-box input::placeholder,
+.reg46-search-input::placeholder {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #9b959b !important;
+    opacity: 1 !important;
+}
+
+.contact-v2-form-card input:focus,
+.contact-v2-form-card textarea:focus,
+.contact-v2-form-card select:focus,
 .contact-form-card input:focus,
 .contact-form-card textarea:focus,
 .contact-form-card select:focus,
@@ -2658,7 +2728,7 @@ body footer .container,
 .reg46-search-input:focus {
     border-color: #7d007d !important;
     outline: none !important;
-    box-shadow: none !important;
+    box-shadow: 0 0 0 3px rgba(125, 0, 125, 0.12) !important;
 }
 
 /* Uniform year tabs & media filter pills */

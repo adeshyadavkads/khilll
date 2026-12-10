@@ -9,8 +9,8 @@
   --media-ink: #252525;
   --media-muted: #6B6560;
   --media-plum: #7d007d;
-  --media-plum-dark: #6a213e;
-  --media-pale: #f7f6f3;
+  --media-plum-dark: #a81ca8;
+  --media-pale: #fcf9fc;
   --media-border: #E7E1DA;
   background: #ffffff;
   color: var(--media-ink);
@@ -30,7 +30,7 @@
   align-items: center;
   justify-content: center;
   padding: 48px 28px;
-  background: radial-gradient(ellipse at 50% 110%, #7d007d 0%, transparent 55%), #6a213e;
+  background: radial-gradient(ellipse at 50% 110%, #7d007d 0%, transparent 55%), #a81ca8;
   color: #ffffff;
   text-align: center;
   box-sizing: border-box;
@@ -93,8 +93,8 @@
 
 .media-hero-actions a:hover,
 .media-hero-actions a:last-child:hover {
-  background: #f7f6f3;
-  color: #6a213e;
+  background: #fcf9fc;
+  color: #a81ca8;
 }
 
 /* ==========================================================================
@@ -171,7 +171,7 @@
   position: relative;
   height: 220px;
   overflow: hidden;
-  background: #f7f6f3;
+  background: #fcf9fc;
 }
 
 .media-card-image img {
@@ -297,7 +297,7 @@
   padding: 22px;
   border: 1px solid rgba(231, 225, 218, 0.85);
   border-radius: 12px;
-  background: #f7f6f3;
+  background: #fcf9fc;
   scroll-margin-top: 30px;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }

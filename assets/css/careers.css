@@ -2,7 +2,7 @@
   --career-ink: #141312;
   --career-muted: #686663;
   --career-blue: #7d007d;
-  background: #f7f6f3;
+  background: #fcf9fc;
   color: var(--career-ink);
 }
 
@@ -113,7 +113,7 @@
 }
 
 .careers-value-card:nth-child(2) {
-  background: #f7f6f3;
+  background: #fcf9fc;
 }
 
 .careers-value-card:nth-child(3) {
@@ -194,7 +194,7 @@
 .careers-button:hover,
 .careers-button:focus-visible {
   transform: translateY(-2px);
-  background: #6a213e;
+  background: #a81ca8;
   color: #fff;
 }
 
@@ -311,7 +311,7 @@
   min-height: 142px;
   margin-bottom: 16px;
   padding: 14px 15px;
-  background: #f7f6f3;
+  background: #fcf9fc;
   border-radius: 10px;
   align-content: space-between;
   box-sizing: border-box;
@@ -434,7 +434,7 @@
   overflow: hidden;
   border: 1px solid rgba(231, 225, 218, 0.8);
   border-radius: 18px;
-  background: #f7f6f3;
+  background: #fcf9fc;
 }
 
 .careers-cta p {
@@ -542,8 +542,8 @@
 .replica-button:focus-visible,
 .csr-btn-group .replica-button:hover,
 .csr-btn-group .replica-button:focus-visible {
-  background: #6a213e !important;
-  border-color: #6a213e !important;
+  background: #a81ca8 !important;
+  border-color: #a81ca8 !important;
   color: #ffffff !important;
   transform: translateY(-2px) !important;
 }
@@ -576,8 +576,8 @@
 
 .careers-job-btn:hover,
 .careers-job-btn:focus-visible {
-  background: #6a213e !important;
-  border-color: #6a213e !important;
+  background: #a81ca8 !important;
+  border-color: #a81ca8 !important;
   color: #ffffff !important;
   transform: translateY(-2px) !important;
   box-shadow: 0 8px 24px rgba(75, 19, 79, 0.28) !important;
