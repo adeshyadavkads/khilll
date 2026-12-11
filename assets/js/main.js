@@ -41,7 +41,7 @@
       rtsJs.fonklsAnimation();
       // rtsJs.preloader(); // Handled by KHIL Classic Luxury Preloader
       rtsJs.swiperActivation();
-      rtsJs.splitText();
+      // rtsJs.splitText(); // Disabled horizontal split-text heading animation
       rtsJs.backtoTop();
       rtsJs.vedioActivation();
       rtsJs.odoMeter();
@@ -661,40 +661,7 @@
     },
 
     splitText: function (e) {
-      if (typeof gsap === 'undefined' || typeof SplitText === 'undefined') return;
-      if ($('.rts-text-anime-style-1').length) {
-        let animatedTextElements = document.querySelectorAll('.rts-text-anime-style-1');
-
-        animatedTextElements.forEach((element) => {
-          //Reset if needed
-          if (element.animation) {
-            element.animation.progress(1).kill();
-            element.split.revert();
-          }
-
-          element.split = new SplitText(element, {
-            type: "lines,words,chars",
-            linesClass: "split-line",
-          });
-          gsap.set(element, { perspective: 400 });
-
-          gsap.set(element.split.chars, {
-            opacity: 0,
-            x: "50",
-          });
-
-          element.animation = gsap.to(element.split.chars, {
-            scrollTrigger: { trigger: element, start: "top 95%" },
-            x: "0",
-            y: "0",
-            rotateX: "0",
-            opacity: 1,
-            duration: 1,
-            ease: Back.easeOut,
-            stagger: 0.02,
-          });
-        });
-      }
+      return;
     },
 
     backtoTop: function () {

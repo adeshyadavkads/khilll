@@ -12,10 +12,10 @@
   position: relative;
   width: 100%;
   height: auto;
-  min-height: 460px;
+  min-height: 70vh;
   background-color: #fcf9fc;
   background-image: url('../../ineerbanner.png');
-  background-size: auto 100%;
+  background-size: cover;
   background-position: right center;
   background-repeat: no-repeat;
   border-bottom: 1px solid #e5e3dc;
@@ -128,14 +128,14 @@
 /* Responsive Breakpoints */
 @media (max-width: 1600px) {
   .khil-inner-banner {
-    min-height: 400px;
+    min-height: 70vh;
     padding: 44px 0;
   }
 }
 
 @media (max-width: 1439.98px) {
   .khil-inner-banner {
-    min-height: 340px;
+    min-height: 70vh;
     padding: 36px 0;
   }
 }
@@ -157,7 +157,7 @@
 
 @media (max-width: 991.98px) {
   .khil-inner-banner {
-    min-height: 280px;
+    min-height: 70vh;
     padding: 32px 0;
     background-size: auto 76%;
     background-position: right bottom;
@@ -210,7 +210,7 @@
 
 @media (max-width: 575.98px) {
   .khil-inner-banner {
-    min-height: 230px;
+    min-height: 70vh;
     padding: 28px 0 96px;
     background-size: 115% auto;
     background-position: right bottom;

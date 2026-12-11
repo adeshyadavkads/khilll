@@ -276,7 +276,7 @@
   :root {
     --r-container-max: 1320px;
     --r-container-pad: 32px;
-    --r-banner-minh: 420px;
+    --r-banner-minh: 70vh;
     --r-banner-pt: 48px;
     --r-banner-pb: 48px;
     --r-fs-eyebrow: 15px;
@@ -895,7 +895,7 @@
   :root {
     --r-container-max: 1280px;
     --r-container-pad: 30px;
-    --r-banner-minh: 400px;
+    --r-banner-minh: 70vh;
     --r-banner-pt: 116px;
     --r-banner-pb: 54px;
     --r-fs-eyebrow: 13.5px;
@@ -1184,7 +1184,7 @@
   :root {
     --r-container-max: 100%;
     --r-container-pad: 24px;
-    --r-banner-minh: 380px;
+    --r-banner-minh: 70vh;
     --r-banner-pt: 150px;
     --r-banner-pb: 60px;
     --r-fs-eyebrow: 14px;
@@ -1257,7 +1257,7 @@
 @media (max-width: 991.98px) {
   :root {
     --r-container-pad: 20px;
-    --r-banner-minh: 350px;
+    --r-banner-minh: 70vh;
     --r-banner-pt: 148px;
     --r-banner-pb: 54px;
     --r-fs-eyebrow: 13px;
@@ -1328,7 +1328,7 @@
 @media (max-width: 767.98px) {
   :root {
     --r-container-pad: 16px;
-    --r-banner-minh: 320px;
+    --r-banner-minh: 70vh;
     --r-banner-pt: 146px;
     --r-banner-pb: 48px;
     --r-fs-eyebrow: 12.5px;
@@ -1411,7 +1411,7 @@
 @media (max-width: 575.98px) {
   :root {
     --r-container-pad: 14px;
-    --r-banner-minh: 300px;
+    --r-banner-minh: 70vh;
     --r-banner-pt: 142px;
     --r-banner-pb: 44px;
     --r-fs-eyebrow: 12px;
@@ -1706,7 +1706,7 @@ body section.khil-inner-banner,
 body.csr-page section.khil-inner-banner {
     display: flex !important;
     align-items: center !important;
-    min-height: 500px !important;
+    min-height: 70vh !important;
     height: auto !important;
     padding: 48px 0 !important;
 }
@@ -1715,7 +1715,7 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        min-height: 400px !important;
+        min-height: 70vh !important;
         padding: 44px 0 !important;
     }
 
@@ -1737,7 +1737,7 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        min-height: 340px !important;
+        min-height: 70vh !important;
         padding: 36px 0 !important;
     }
 
@@ -1759,7 +1759,7 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        min-height: 280px !important;
+        min-height: 70vh !important;
         padding: 32px 0 !important;
     }
 }
@@ -1768,7 +1768,7 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        min-height: 230px !important;
+        min-height: 70vh !important;
         padding: 28px 0 !important;
     }
 }
@@ -1825,7 +1825,7 @@ body.csr-page section.khil-inner-banner {
     position: relative !important;
     background-color: #fcf9fc !important;
     background-image: url('../../ineerbanner.png') !important;
-    background-size: auto 100% !important;
+    background-size: cover !important;
     background-position: right center !important;
     background-repeat: no-repeat !important;
     border-bottom: 1px solid #e5e3dc !important;
@@ -1972,6 +1972,54 @@ body:not(.home-three-page) h3,
     letter-spacing: -0.03em !important;
     line-height: 1.12 !important;
     color: #141312 !important;
+}
+
+body:not(.home-three-page) h1 .khil-hero-01-text-gradient,
+body:not(.home-three-page) h2 .khil-hero-01-text-gradient,
+body:not(.home-three-page) h3 .khil-hero-01-text-gradient,
+body:not(.home-three-page) h1 span:not([class*="icon"]):not([class*="badge"]):not(.odometer),
+body:not(.home-three-page) h2 span:not([class*="icon"]):not([class*="badge"]):not(.odometer),
+body:not(.home-three-page) h3 span:not([class*="icon"]):not([class*="badge"]):not(.odometer),
+body:not(.home-three-page) h1 strong,
+body:not(.home-three-page) h2 strong,
+body:not(.home-three-page) h3 strong,
+.khil-sec-title .khil-hero-01-text-gradient,
+.khil-bento-title .khil-hero-01-text-gradient,
+.achievement-title .khil-hero-01-text-gradient,
+.bod-section-title .khil-hero-01-text-gradient,
+.cob-section-title .khil-hero-01-text-gradient,
+.dir-section-title .khil-hero-01-text-gradient,
+.inc-section-title .khil-hero-01-text-gradient,
+.inv-section-title .khil-hero-01-text-gradient,
+.reg46-intro-title .khil-hero-01-text-gradient,
+.usd-intro-title .khil-hero-01-text-gradient,
+.notices-dispute-title .khil-hero-01-text-gradient,
+.careers-section-title .khil-hero-01-text-gradient,
+.csr-main-title .khil-hero-01-text-gradient,
+.csr-subheading .khil-hero-01-text-gradient,
+.csr-eco-title .khil-hero-01-text-gradient,
+.csr-initiatives-title .khil-hero-01-text-gradient,
+.csr-foundation-title .khil-hero-01-text-gradient,
+.csr-gallery-title .khil-hero-01-text-gradient,
+.contact-main-title .khil-hero-01-text-gradient,
+.contact-main-heading .khil-hero-01-text-gradient,
+.contact-map-heading .khil-hero-01-text-gradient,
+.legacy-main-title .khil-hero-01-text-gradient,
+.client-title .khil-hero-01-text-gradient,
+.khil-blog-title .khil-hero-01-text-gradient,
+.media-section-title .khil-hero-01-text-gradient,
+.milestone-section-title .khil-hero-01-text-gradient,
+.notice-title .khil-hero-01-text-gradient {
+    font-family: inherit !important;
+    font-weight: inherit !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+    letter-spacing: inherit !important;
+    text-transform: inherit !important;
+    color: inherit !important;
+    -webkit-text-fill-color: currentColor !important;
+    background: none !important;
+    background-image: none !important;
 }
 
 body:not(.home-three-page) h4,

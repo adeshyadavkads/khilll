@@ -722,11 +722,56 @@
 
     /* Hero Section */
     .hero {
+      position: relative;
       padding: 112px 0 18px;
       display: flex;
       flex-direction: column;
       gap: 28px;
       overflow-x: hidden;
+      background-color: #fcf9f5;
+      background-image: none;
+      background-size: cover;
+      background-position: right center;
+      background-repeat: no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(252, 249, 245, 0.88) 0%, rgba(252, 249, 245, 0.65) 45%, rgba(252, 249, 245, 0.08) 78%, rgba(252, 249, 245, 0) 100%);
+    }
+
+    .hero > .w {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero .hl h1 {
+      color: #141312;
+    }
+
+    .hero .hl p.lead {
+      color: #4a4845;
+    }
+
+    .hero .hl .btn.l {
+      background: rgba(255, 255, 255, 0.88);
+    }
+
+    .hero .hb-stat .n {
+      color: #141312;
+    }
+
+    .hero .hb-stat .stat-label {
+      color: #4a4845;
+    }
+
+    .hero .hr > .img,
+    .hero .hr > .dk {
+      box-shadow: 0 12px 32px rgba(20, 19, 18, 0.14);
     }
 
     .hg {
@@ -900,10 +945,15 @@
     /* Brand Logos Marquee (Right to Left) */
     .brand-marquee-wrap {
       overflow: hidden;
-      padding: 14px 0 16px;
+      padding: 14px 18px;
       position: relative;
-      mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
-      -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(229, 227, 220, 0.85);
+      border-radius: 12px;
+      mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
     }
 
     .brand-marquee-track {

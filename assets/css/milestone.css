@@ -39,7 +39,9 @@ body.milestone-page {
   --khil-font-sans: 'Familjen Grotesk', sans-serif !important;
   --khil-font-serif: 'Familjen Grotesk', sans-serif !important;
   margin: 0;
-  padding: 0;
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0;
   background-color: var(--color-bg);
   color: var(--color-text-main);
   font-family: 'Familjen Grotesk', sans-serif !important;
