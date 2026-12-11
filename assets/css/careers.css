@@ -937,7 +937,13 @@
     gap: 10px;
   }
 
-  .hero-search-box .search-field,
+  .hero-search-box .search-field {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
   .hero-search-box .search-btn {
     width: 100%;
     max-width: 100%;

@@ -142,8 +142,8 @@
 
 @media (max-width: 1199.98px) {
   .khil-inner-banner {
-    background-size: auto 88%;
-    background-position: right bottom;
+    background-size: cover;
+    background-position: right center;
   }
 
   .khil-inner-banner::after {
@@ -159,8 +159,8 @@
   .khil-inner-banner {
     min-height: 70vh;
     padding: 32px 0;
-    background-size: auto 76%;
-    background-position: right bottom;
+    background-size: cover;
+    background-position: right center;
   }
 
   .khil-inner-banner::after {
@@ -184,8 +184,8 @@
 
 @media (max-width: 767px) {
   .khil-inner-banner {
-    background-size: 92% auto;
-    background-position: right bottom;
+    background-size: cover;
+    background-position: right center;
     padding-bottom: 112px;
   }
 
@@ -212,8 +212,8 @@
   .khil-inner-banner {
     min-height: 70vh;
     padding: 28px 0 96px;
-    background-size: 115% auto;
-    background-position: right bottom;
+    background-size: cover;
+    background-position: right center;
   }
 
   .khil-inner-breadcrumb {

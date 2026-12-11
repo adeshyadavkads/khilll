@@ -1123,6 +1123,23 @@
       /* box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12); */
     }
 
+    .brand-slide-card[data-aos="fade-up"] {
+      transform: translate3d(0, 80px, 0);
+      opacity: 0;
+      transition-property: transform, opacity, box-shadow;
+      transition-duration: 1.3s, 1.1s, 0.35s !important;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease, ease !important;
+    }
+
+    .brand-slide-card[data-aos="fade-up"].aos-animate {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+
+    .brand-slide-card[data-aos="fade-up"].aos-animate:hover {
+      transform: translateY(-5px);
+    }
+
     :root[data-theme="dark"] .brand-slide-card:hover {
       /* box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45); */
     }
@@ -3869,12 +3886,12 @@
       </div>
 
       <!-- Brand Portfolio Slider -->
-      <div class="brand-slider-wrapper" data-aos="fade-up" data-aos-delay="200">
+      <div class="brand-slider-wrapper">
         <div class="swiper brand-portfolio-slider" id="brandPortfolioSwiper">
           <div class="swiper-wrapper">
             <!-- Slide 1: The Orchid Hotels -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="The Orchid Hotels">
+              <a href="brands.html" class="brand-slide-card img" aria-label="The Orchid Hotels" data-aos="fade-up" data-aos-delay="100">
                 <img src="imgsnewindex/hotel-3.png" alt="The Orchid Hotels" loading="lazy">
                 <div class="tag ct">
                   <b>The Orchid Hotels</b>
@@ -3885,7 +3902,7 @@
 
             <!-- Slide 2: Fort JadhavGADH -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="Fort JadhavGADH">
+              <a href="brands.html" class="brand-slide-card img" aria-label="Fort JadhavGADH" data-aos="fade-up" data-aos-delay="250">
                 <img src="imgsnewindex/hotel-5.png" alt="Fort JadhavGADH" loading="lazy">
                 <div class="tag ct">
                   <b>Fort JadhavGADH</b>
@@ -3896,7 +3913,7 @@
 
             <!-- Slide 3: IRA by Orchid -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="IRA by Orchid">
+              <a href="brands.html" class="brand-slide-card img" aria-label="IRA by Orchid" data-aos="fade-up" data-aos-delay="400">
                 <img src="imgsnewindex/hotel-4.png" alt="IRA by Orchid" loading="lazy">
                 <div class="tag ct">
                   <b>IRA by Orchid</b>
@@ -3907,7 +3924,7 @@
 
             <!-- Slide 4: Lotus Eco Resorts -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="Lotus Eco Resorts">
+              <a href="brands.html" class="brand-slide-card img" aria-label="Lotus Eco Resorts" data-aos="fade-up" data-aos-delay="550">
                 <img src="imgsnewindex/hotel-6.png" alt="Lotus Eco Resorts" loading="lazy">
                 <div class="tag ct">
                   <b>Lotus Eco Resorts</b>
@@ -3918,7 +3935,7 @@
 
             <!-- Slide 5: Mahodadhi Palace -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="Mahodadhi Palace">
+              <a href="brands.html" class="brand-slide-card img" aria-label="Mahodadhi Palace" data-aos="fade-up" data-aos-delay="100">
                 <img src="imgsnewindex/hotel-2.png" alt="Mahodadhi Palace" loading="lazy">
                 <div class="tag ct">
                   <b>Mahodadhi Palace</b>
@@ -3929,7 +3946,7 @@
 
             <!-- Slide 6: Toyam by Orchid -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="Toyam by Orchid">
+              <a href="brands.html" class="brand-slide-card img" aria-label="Toyam by Orchid" data-aos="fade-up" data-aos-delay="250">
                 <img src="imgsnewindex/hotel-7.png" alt="Toyam by Orchid" loading="lazy">
                 <div class="tag ct">
                   <b>Toyam by Orchid</b>
@@ -3940,7 +3957,7 @@
 
             <!-- Slide 7: The Orchid Passaros -->
             <div class="swiper-slide">
-              <a href="brands.html" class="brand-slide-card img" aria-label="The Orchid Passaros">
+              <a href="brands.html" class="brand-slide-card img" aria-label="The Orchid Passaros" data-aos="fade-up" data-aos-delay="400">
                 <img src="imgsnewindex/hotel-1.png" alt="The Orchid Passaros" loading="lazy">
                 <div class="tag ct">
                   <b>The Orchid Passaros</b>

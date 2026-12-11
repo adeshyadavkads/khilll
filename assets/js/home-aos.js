@@ -136,10 +136,84 @@
     setFadeUp(document.querySelector('.khil-shared-footer .khil-footer-brands-bar'), 200);
     // .khil-footer-bottom kept visible without AOS to prevent opacity: 0 at document end
 
-    // 11. Generic Page Content / Inner Pages (e.g. About, Directors, Careers)
-    staggerList(document.querySelectorAll('.khil-legacy-hero-section .row > div'), 100, 150);
-    staggerList(document.querySelectorAll('.board-card, .director-card, .single-team-area'), 100, 100);
-    staggerList(document.querySelectorAll('.milestone-card, .timeline-item'), 100, 100);
+    // Helper to apply staggered fade-up/zoom-in per grid row (caps delay per row)
+    function staggerGrid(elements, cols, step, anim) {
+      if (!elements || !elements.length) return;
+      var perRow = cols || 3;
+      var inc = step || 80;
+      var type = anim || 'fade-up';
+      elements.forEach(function (el, index) {
+        if (!el.getAttribute('data-aos')) {
+          el.setAttribute('data-aos', type);
+        }
+        if (!el.getAttribute('data-aos-delay')) {
+          el.setAttribute('data-aos-delay', String((index % perRow) * inc));
+        }
+      });
+    }
+
+    // 11. Inner Pages Shared Banner
+    setFade(document.querySelector('.khil-inner-banner .khil-inner-breadcrumb'), 0);
+    setFadeUp(document.querySelector('.khil-inner-banner .khil-inner-banner-title'), 80);
+    setFadeUp(document.querySelector('.khil-inner-banner .khil-inner-banner-desc'), 160);
+
+    // 12. About Page (about.html)
+    setFadeUp(document.querySelector('.achievement-header'), 50);
+    staggerGrid(document.querySelectorAll('.achievement-grid .achievement-card'), 4, 80, 'fade-up');
+    staggerList(document.querySelectorAll('.khil-legacy-hero-section .row > div'), 80, 120);
+    setFadeUp(document.querySelector('.khil-legacy-photo-card'), 80);
+    setFadeUp(document.querySelector('.legacy-quote-box'), 120);
+    setFadeUp(document.querySelector('.khil-brands-head'), 50);
+    staggerGrid(document.querySelectorAll('.khil-about-brands-grid .khil-about-brand-card'), 3, 80, 'fade-up');
+    document.querySelectorAll('.khil-sec-head').forEach(function (el) { setFadeUp(el, 50); });
+    setFadeUp(document.querySelector('.leader-photo-card'), 80);
+    setFadeUp(document.querySelector('.our-process-heading-col'), 50);
+    staggerGrid(document.querySelectorAll('.single-our-process-wrap'), 2, 100, 'fade-up');
+    setFadeUp(document.querySelector('.csr-eco-content-card'), 80);
+
+    // 13. Board of Directors, Committees, Directorships
+    staggerGrid(document.querySelectorAll('.bod-member-card, .board-card, .director-card, .single-team-area'), 3, 80, 'fade-up');
+    staggerGrid(document.querySelectorAll('.cob-card'), 2, 90, 'fade-up');
+    staggerGrid(document.querySelectorAll('.dir-card'), 2, 90, 'fade-up');
+
+    // 14. Careers Page (careers.html)
+    setFadeUp(document.querySelector('.careers-search-wrapper'), 50);
+    setFadeUp(document.querySelector('.careers-filter-layout .filters'), 80);
+    staggerGrid(document.querySelectorAll('.careers-opening-card'), 3, 80, 'fade-up');
+
+    // 15. CSR Page (csr.html)
+    staggerGrid(document.querySelectorAll('.csr-v2-impact-item'), 4, 80, 'fade-up');
+    document.querySelectorAll('.csr-v2-head').forEach(function (el) { setFadeUp(el, 50); });
+    staggerGrid(document.querySelectorAll('.csr-v2-ngo-card'), 3, 80, 'fade-up');
+    setFadeUp(document.querySelector('.csr-v2-found-header'), 50);
+    setFadeUp(document.querySelector('.csr-v2-found-frame'), 80);
+    setFadeUp(document.querySelector('.csr-v2-found-body'), 140);
+
+    // 16. Contact Page (contact.html)
+    staggerGrid(document.querySelectorAll('.contact-v2-info-card'), 2, 80, 'fade-up');
+    setFadeUp(document.querySelector('.contact-v2-form-card'), 120);
+    setFadeUp(document.querySelector('.contact-v2-map-head'), 50);
+    setFadeUp(document.querySelector('.contact-v2-map-frame'), 120);
+
+    // 17. Media & Milestone Pages (media.html, milestone.html)
+    staggerGrid(document.querySelectorAll('.media-card'), 3, 80, 'fade-up');
+    staggerGrid(document.querySelectorAll('.media-resource-card'), 3, 80, 'fade-up');
+    staggerGrid(document.querySelectorAll('.milestone-card, .timeline-item'), 3, 80, 'fade-up');
+    staggerGrid(document.querySelectorAll('.mobile-card'), 1, 0, 'fade-up');
+
+    // 18. Investor Pages (annual-reports, reg46, investor-contact, investor-notices, unclaimed-shares)
+    staggerGrid(document.querySelectorAll('.inv-highlight-item'), 3, 80, 'fade-up');
+    document.querySelectorAll('.inv-section-heading, .inc-section-heading').forEach(function (el) { setFadeUp(el, 50); });
+    setFadeUp(document.querySelector('.inv-years-bar-wrapper'), 60);
+    setFadeUp(document.querySelector('.inv-static-panes-wrapper'), 80);
+    setFadeUp(document.querySelector('.reg46-table-card'), 80);
+    setFadeUp(document.querySelector('.reg46-footnote-card'), 100);
+    staggerGrid(document.querySelectorAll('.inc-card'), 3, 80, 'fade-up');
+    setFadeUp(document.querySelector('.notices-dispute-card'), 50);
+    setFadeUp(document.querySelector('.notice-overview-card'), 80);
+    setFadeUp(document.querySelector('.forms-column'), 120);
+    staggerGrid(document.querySelectorAll('.notices-portal-card, .notices-kyc-alert-card'), 2, 90, 'fade-up');
+    setFadeUp(document.querySelector('.usd-tabs-wrapper'), 80);
   }
 
   // Execute element tagging

@@ -1857,8 +1857,8 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        background-size: auto 88% !important;
-        background-position: right bottom !important;
+        background-size: cover !important;
+        background-position: right center !important;
     }
 
     .khil-inner-banner::after {
@@ -1874,8 +1874,8 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        background-size: auto 76% !important;
-        background-position: right bottom !important;
+        background-size: cover !important;
+        background-position: right center !important;
     }
 
     .khil-inner-banner::after {
@@ -1891,8 +1891,8 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        background-size: 92% auto !important;
-        background-position: right bottom !important;
+        background-size: cover !important;
+        background-position: right center !important;
         padding-bottom: 112px !important;
     }
 
@@ -1909,8 +1909,8 @@ body.csr-page section.khil-inner-banner {
     .khil-inner-banner,
     body section.khil-inner-banner,
     body.csr-page section.khil-inner-banner {
-        background-size: 115% auto !important;
-        background-position: right bottom !important;
+        background-size: cover !important;
+        background-position: right center !important;
         padding-bottom: 96px !important;
     }
 }
